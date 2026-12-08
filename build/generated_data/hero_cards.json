@@ -1,0 +1,770 @@
+[
+  {
+    "id": "HC001",
+    "name": "待补充英雄001",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L001.png",
+    "cost": 100
+  },
+  {
+    "id": "HC002",
+    "name": "待补充英雄002",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L002.png",
+    "cost": 100
+  },
+  {
+    "id": "HC003",
+    "name": "待补充英雄003",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L003.png",
+    "cost": 100
+  },
+  {
+    "id": "HC004",
+    "name": "待补充英雄004",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L004.png",
+    "cost": 100
+  },
+  {
+    "id": "HC005",
+    "name": "待补充英雄005",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L005.png",
+    "cost": 100
+  },
+  {
+    "id": "HC006",
+    "name": "待补充英雄006",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L006.png",
+    "cost": 100
+  },
+  {
+    "id": "HC007",
+    "name": "待补充英雄007",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L007.png",
+    "cost": 100
+  },
+  {
+    "id": "HC008",
+    "name": "待补充英雄008",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L008.png",
+    "cost": 100
+  },
+  {
+    "id": "HC009",
+    "name": "待补充英雄009",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L009.png",
+    "cost": 100
+  },
+  {
+    "id": "HC010",
+    "name": "待补充英雄010",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L010.png",
+    "cost": 100
+  },
+  {
+    "id": "HC011",
+    "name": "待补充英雄011",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L011.png",
+    "cost": 100
+  },
+  {
+    "id": "HC012",
+    "name": "待补充英雄012",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L012.png",
+    "cost": 100
+  },
+  {
+    "id": "HC013",
+    "name": "待补充英雄013",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L013.png",
+    "cost": 100
+  },
+  {
+    "id": "HC014",
+    "name": "待补充英雄014",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L014.png",
+    "cost": 100
+  },
+  {
+    "id": "HC015",
+    "name": "待补充英雄015",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L015.png",
+    "cost": 100
+  },
+  {
+    "id": "HC016",
+    "name": "待补充英雄016",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L016.png",
+    "cost": 100
+  },
+  {
+    "id": "HC017",
+    "name": "待补充英雄017",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L017.png",
+    "cost": 100
+  },
+  {
+    "id": "HC018",
+    "name": "待补充英雄018",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L018.png",
+    "cost": 100
+  },
+  {
+    "id": "HC019",
+    "name": "待补充英雄019",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L019.png",
+    "cost": 100
+  },
+  {
+    "id": "HC020",
+    "name": "待补充英雄020",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L020.png",
+    "cost": 100
+  },
+  {
+    "id": "HC021",
+    "name": "待补充英雄021",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L021.png",
+    "cost": 100
+  },
+  {
+    "id": "HC022",
+    "name": "待补充英雄022",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L022.png",
+    "cost": 100
+  },
+  {
+    "id": "HC023",
+    "name": "待补充英雄023",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L023.png",
+    "cost": 100
+  },
+  {
+    "id": "HC024",
+    "name": "待补充英雄024",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L024.png",
+    "cost": 100
+  },
+  {
+    "id": "HC025",
+    "name": "待补充英雄025",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L025.png",
+    "cost": 100
+  },
+  {
+    "id": "HC026",
+    "name": "待补充英雄026",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L026.png",
+    "cost": 100
+  },
+  {
+    "id": "HC027",
+    "name": "待补充英雄027",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L027.png",
+    "cost": 100
+  },
+  {
+    "id": "HC028",
+    "name": "待补充英雄028",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L028.png",
+    "cost": 100
+  },
+  {
+    "id": "HC029",
+    "name": "待补充英雄029",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L029.png",
+    "cost": 100
+  },
+  {
+    "id": "HC030",
+    "name": "待补充英雄030",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L030.png",
+    "cost": 100
+  },
+  {
+    "id": "HC031",
+    "name": "待补充英雄031",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L031.png",
+    "cost": 100
+  },
+  {
+    "id": "HC032",
+    "name": "待补充英雄032",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L032.png",
+    "cost": 100
+  },
+  {
+    "id": "HC033",
+    "name": "待补充英雄033",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L033.png",
+    "cost": 100
+  },
+  {
+    "id": "HC034",
+    "name": "待补充英雄034",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L034.png",
+    "cost": 100
+  },
+  {
+    "id": "HC035",
+    "name": "待补充英雄035",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L035.png",
+    "cost": 100
+  },
+  {
+    "id": "HC036",
+    "name": "待补充英雄036",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L036.png",
+    "cost": 100
+  },
+  {
+    "id": "HC037",
+    "name": "待补充英雄037",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L037.png",
+    "cost": 100
+  },
+  {
+    "id": "HC038",
+    "name": "待补充英雄038",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L038.png",
+    "cost": 100
+  },
+  {
+    "id": "HC039",
+    "name": "待补充英雄039",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L039.png",
+    "cost": 100
+  },
+  {
+    "id": "HC040",
+    "name": "待补充英雄040",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L040.png",
+    "cost": 100
+  },
+  {
+    "id": "HC041",
+    "name": "待补充英雄041",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L041.png",
+    "cost": 100
+  },
+  {
+    "id": "HC042",
+    "name": "待补充英雄042",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L042.png",
+    "cost": 100
+  },
+  {
+    "id": "HC043",
+    "name": "待补充英雄043",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L043.png",
+    "cost": 100
+  },
+  {
+    "id": "HC044",
+    "name": "待补充英雄044",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L044.png",
+    "cost": 100
+  },
+  {
+    "id": "HC045",
+    "name": "待补充英雄045",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L045.png",
+    "cost": 100
+  },
+  {
+    "id": "HC046",
+    "name": "待补充英雄046",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L046.png",
+    "cost": 100
+  },
+  {
+    "id": "HC047",
+    "name": "待补充英雄047",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L047.png",
+    "cost": 100
+  },
+  {
+    "id": "HC048",
+    "name": "待补充英雄048",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L048.png",
+    "cost": 100
+  },
+  {
+    "id": "HC049",
+    "name": "待补充英雄049",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L049.png",
+    "cost": 100
+  },
+  {
+    "id": "HC050",
+    "name": "待补充英雄050",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L050.png",
+    "cost": 100
+  },
+  {
+    "id": "HC051",
+    "name": "待补充英雄051",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L051.png",
+    "cost": 100
+  },
+  {
+    "id": "HC052",
+    "name": "待补充英雄052",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L052.png",
+    "cost": 100
+  },
+  {
+    "id": "HC053",
+    "name": "待补充英雄053",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L053.png",
+    "cost": 100
+  },
+  {
+    "id": "HC054",
+    "name": "待补充英雄054",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L054.png",
+    "cost": 100
+  },
+  {
+    "id": "HC055",
+    "name": "待补充英雄055",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L055.png",
+    "cost": 100
+  },
+  {
+    "id": "HC056",
+    "name": "待补充英雄056",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L056.png",
+    "cost": 100
+  },
+  {
+    "id": "HC057",
+    "name": "待补充英雄057",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L057.png",
+    "cost": 100
+  },
+  {
+    "id": "HC058",
+    "name": "待补充英雄058",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L058.png",
+    "cost": 100
+  },
+  {
+    "id": "HC059",
+    "name": "待补充英雄059",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L059.png",
+    "cost": 100
+  },
+  {
+    "id": "HC060",
+    "name": "待补充英雄060",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L060.png",
+    "cost": 100
+  },
+  {
+    "id": "HC061",
+    "name": "待补充英雄061",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L061.png",
+    "cost": 100
+  },
+  {
+    "id": "HC062",
+    "name": "待补充英雄062",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L062.png",
+    "cost": 100
+  },
+  {
+    "id": "HC063",
+    "name": "待补充英雄063",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L063.png",
+    "cost": 100
+  },
+  {
+    "id": "HC064",
+    "name": "待补充英雄064",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L064.png",
+    "cost": 100
+  },
+  {
+    "id": "HC065",
+    "name": "待补充英雄065",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L065.png",
+    "cost": 100
+  },
+  {
+    "id": "HC066",
+    "name": "待补充英雄066",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L066.png",
+    "cost": 100
+  },
+  {
+    "id": "HC067",
+    "name": "待补充英雄067",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L067.png",
+    "cost": 100
+  },
+  {
+    "id": "HC068",
+    "name": "待补充英雄068",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L068.png",
+    "cost": 100
+  },
+  {
+    "id": "HC069",
+    "name": "待补充英雄069",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L069.png",
+    "cost": 100
+  },
+  {
+    "id": "HC070",
+    "name": "待补充英雄070",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L070.png",
+    "cost": 100
+  },
+  {
+    "id": "HC071",
+    "name": "待补充英雄071",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L071.png",
+    "cost": 100
+  },
+  {
+    "id": "HC072",
+    "name": "待补充英雄072",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L072.png",
+    "cost": 100
+  },
+  {
+    "id": "HC073",
+    "name": "待补充英雄073",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L073.png",
+    "cost": 100
+  },
+  {
+    "id": "HC074",
+    "name": "待补充英雄074",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L074.png",
+    "cost": 100
+  },
+  {
+    "id": "HC075",
+    "name": "待补充英雄075",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L075.png",
+    "cost": 100
+  },
+  {
+    "id": "HC076",
+    "name": "待补充英雄076",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L076.png",
+    "cost": 100
+  },
+  {
+    "id": "HC077",
+    "name": "待补充英雄077",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L077.png",
+    "cost": 100
+  },
+  {
+    "id": "HC078",
+    "name": "待补充英雄078",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L078.png",
+    "cost": 100
+  },
+  {
+    "id": "HC079",
+    "name": "待补充英雄079",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L079.png",
+    "cost": 100
+  },
+  {
+    "id": "HC080",
+    "name": "待补充英雄080",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L080.png",
+    "cost": 100
+  },
+  {
+    "id": "HC081",
+    "name": "待补充英雄081",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L081.png",
+    "cost": 100
+  },
+  {
+    "id": "HC082",
+    "name": "待补充英雄082",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L082.png",
+    "cost": 100
+  },
+  {
+    "id": "HC083",
+    "name": "待补充英雄083",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L083.png",
+    "cost": 100
+  },
+  {
+    "id": "HC084",
+    "name": "待补充英雄084",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L084.png",
+    "cost": 100
+  },
+  {
+    "id": "HC085",
+    "name": "待补充英雄085",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L085.png",
+    "cost": 100
+  },
+  {
+    "id": "HC086",
+    "name": "待补充英雄086",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L086.png",
+    "cost": 100
+  },
+  {
+    "id": "HC087",
+    "name": "待补充英雄087",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L087.png",
+    "cost": 100
+  },
+  {
+    "id": "HC088",
+    "name": "待补充英雄088",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L088.png",
+    "cost": 100
+  },
+  {
+    "id": "HC089",
+    "name": "待补充英雄089",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L089.png",
+    "cost": 100
+  },
+  {
+    "id": "HC090",
+    "name": "待补充英雄090",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L090.png",
+    "cost": 100
+  },
+  {
+    "id": "HC091",
+    "name": "待补充英雄091",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L091.png",
+    "cost": 100
+  },
+  {
+    "id": "HC092",
+    "name": "待补充英雄092",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L092.png",
+    "cost": 100
+  },
+  {
+    "id": "HC093",
+    "name": "待补充英雄093",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L093.png",
+    "cost": 100
+  },
+  {
+    "id": "HC094",
+    "name": "待补充英雄094",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L094.png",
+    "cost": 100
+  },
+  {
+    "id": "HC095",
+    "name": "待补充英雄095",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L095.png",
+    "cost": 100
+  },
+  {
+    "id": "HC096",
+    "name": "待补充英雄096",
+    "title": "【示例内容，待替换】",
+    "identityTag": "史实英雄",
+    "image": "assets/images/heroes/L096.png",
+    "cost": 100
+  }
+]
