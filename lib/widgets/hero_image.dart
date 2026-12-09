@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class HeroImage extends StatelessWidget {
   final String assetPath;
   final String name;
-  final double size;
+  final double? size; // null 表示撑满父容器
 
   const HeroImage({
     super.key,
@@ -15,9 +15,7 @@ class HeroImage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (assetPath.isEmpty) {
-      return _placeholder();
-    }
+    if (assetPath.isEmpty) return _placeholder();
     return Image.asset(
       assetPath,
       width: size,
@@ -28,17 +26,19 @@ class HeroImage extends StatelessWidget {
   }
 
   Widget _placeholder() {
-    return Container(
+    return SizedBox(
       width: size,
       height: size,
-      decoration: BoxDecoration(
-        color: const Color(0xFF6E8F7D).withOpacity(0.16),
-        borderRadius: BorderRadius.circular(12),
-      ),
-      alignment: Alignment.center,
-      child: Text(
-        name.isEmpty ? '英' : name.substring(0, 1),
-        style: const TextStyle(fontSize: 36, fontWeight: FontWeight.w500),
+      child: Container(
+        decoration: BoxDecoration(
+          color: const Color(0xFF6E8F7D).withOpacity(0.16),
+          borderRadius: BorderRadius.circular(12),
+        ),
+        alignment: Alignment.center,
+        child: Text(
+          name.isEmpty ? '英' : name.substring(0, 1),
+          style: const TextStyle(fontSize: 36, fontWeight: FontWeight.w500),
+        ),
       ),
     );
   }

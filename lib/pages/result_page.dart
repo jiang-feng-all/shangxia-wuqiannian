@@ -98,6 +98,14 @@ class _ResultPageState extends State<ResultPage> {
                 onPressed: () => Navigator.pushNamed(context, Routes.shop),
                 child: const Text('去英雄卡商店'),
               ),
+              TextButton(
+                onPressed: () => Navigator.pushNamed(context, Routes.summon),
+                child: const Text('去积分求贤'),
+              ),
+              TextButton(
+                onPressed: () => Navigator.pushNamed(context, Routes.daily),
+                child: const Text('每日任务与签到'),
+              ),
             ],
           ),
         ),

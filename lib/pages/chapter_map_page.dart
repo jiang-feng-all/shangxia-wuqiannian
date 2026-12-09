@@ -49,11 +49,37 @@ class _ChapterMapPageState extends State<ChapterMapPage> {
       body: _loading
           ? const Center(child: CircularProgressIndicator())
           : ListView.builder(
-              itemCount: _content!.chapters.length,
+              itemCount: _content!.chapters.length + 1,
               itemBuilder: (context, chapterIndex) {
-                final chapter = _content!.chapters[chapterIndex];
+                if (chapterIndex == 0) {
+                  return Padding(
+                    padding: const EdgeInsets.all(12),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: OutlinedButton.icon(
+                            onPressed: () => Navigator.pushNamed(
+                              context, Routes.newQuestion, arguments: 'timeline'),
+                            icon: const Icon(Icons.timeline),
+                            label: const Text('时间线排序'),
+                          ),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: OutlinedButton.icon(
+                            onPressed: () => Navigator.pushNamed(
+                              context, Routes.newQuestion, arguments: 'relic'),
+                            icon: const Icon(Icons.museum),
+                            label: const Text('文物配对'),
+                          ),
+                        ),
+                      ],
+                    ),
+                  );
+                }
+                final chapter = _content!.chapters[chapterIndex - 1];
                 return ExpansionTile(
-                  title: Text('第 ${chapterIndex + 1} 章 · ${chapter.title}'),
+                  title: Text('第 $chapterIndex 章 · ${chapter.title}'),
                   subtitle: Text('${chapter.era} · ${chapter.levelIds.length} 关'),
                   children: chapter.levelIds.asMap().entries.map((entry) {
                     final index = entry.key;
