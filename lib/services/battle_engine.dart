@@ -46,7 +46,10 @@ class BattleEngine {
   final BossConfig config;
   final Random _random = Random();
 
-  BattleEngine(this.config);
+  /// [fixedRoll] 用于校验时固定随机浮动为 1.0，与 simulate_boss.py 对齐。
+  final double? fixedRoll;
+
+  BattleEngine(this.config, {this.fixedRoll});
 
   BattleOutcome fight({
     required int mainAttr,
@@ -78,8 +81,8 @@ class BattleEngine {
         cooldown = skill.cooldown;
       } else if (normal != null) {
         damage = max(1, _calcDamage(mainAttr, normal.multiplier));
+        cooldown -= 1;
       }
-      if (cooldown > 0) cooldown--;
 
       dealt += damage;
       bossHp -= damage;
@@ -97,6 +100,9 @@ class BattleEngine {
       steps.add(step);
 
       if (bossHp <= 0) break;
+
+      // 与 simulate_boss.py 一致：每回合末尾统一递减冷却
+      if (cooldown > 0) cooldown--;
 
       // Boss 反击
       var mult = round % 3 == 0 ? 1.5 : 1.0;
@@ -128,6 +134,9 @@ class BattleEngine {
   }
 
   int _calcDamage(int mainAttr, double multiplier) {
+    if (fixedRoll != null) {
+      return ((mainAttr * multiplier - config.defense) * fixedRoll!).round();
+    }
     final low = config.randomRange.isEmpty ? 0.9 : config.randomRange[0];
     final high = config.randomRange.length > 1 ? config.randomRange[1] : 1.1;
     final roll = low + _random.nextDouble() * (high - low);
