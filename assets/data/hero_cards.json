@@ -766,5 +766,13 @@
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L096.png",
     "cost": 110
+  },
+  {
+    "id": "HC097",
+    "name": "吕布",
+    "title": "温侯·飞将",
+    "identityTag": "警示人物",
+    "image": "assets/images/heroes/L097.png",
+    "cost": 120
   }
 ]

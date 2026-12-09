@@ -13,6 +13,8 @@ sys.path.insert(0, str(SCRIPT_DIR))
 
 from content_part1 import CHAPTER_LEVELS as PART1
 from content_part2 import CHAPTER_LEVELS as PART2
+from content_lubu import LUBU_SPEC
+from era_years import ERA_BY_ID
 
 CHAPTER_META = [
     ("CH01", "远古传说", "约前3000—前2070", 6),
@@ -65,7 +67,7 @@ def main():
                 "id": level_id,
                 "chapterId": chapter_id,
                 "title": f"{spec['hero']}·{spec['battle'][0]}",
-                "era": spec["era"],
+                "era": ERA_BY_ID[level_id],
                 "heroName": spec["hero"],
                 "heroTitle": spec["title"],
                 "identityTag": spec["tag"],
@@ -92,7 +94,7 @@ def main():
             battles.append({
                 "id": battle_id,
                 "name": battle[0],
-                "year": battle[1],
+                "year": ERA_BY_ID[level_id],
                 "situation": battle[2],
                 "options": [
                     {"text": text, "feedback": feedback}
@@ -119,9 +121,55 @@ def main():
         })
 
     if level_no != 96:
-        raise SystemExit(f"总关卡数 {level_no} != 96")
-    if len(questions) != 288:
-        raise SystemExit(f"总题目数 {len(questions)} != 288")
+        raise SystemExit(f"基础关卡数 {level_no} != 96")
+
+    # ---- V2 新增：吕布第 97 关（追加，不改动 L001–L096 的编号/图片/存档）----
+    level_no += 1
+    level_id = f"L{level_no:03d}"
+    battle_id = f"B{level_no:03d}"
+    question_ids = [f"Q{level_no:03d}-{i}" for i in range(1, 4)]
+    spec = LUBU_SPEC
+    if spec["tag"] not in VALID_TAGS:
+        raise SystemExit(f"{level_id} 身份标签非法：{spec['tag']}")
+    levels.append({
+        "id": level_id,
+        "chapterId": "CH07",
+        "title": f"{spec['hero']}·{spec['battle'][0]}",
+        "era": ERA_BY_ID[level_id],
+        "heroName": spec["hero"],
+        "heroTitle": spec["title"],
+        "identityTag": spec["tag"],
+        "heroImage": f"assets/images/heroes/{level_id}.png",
+        "story": spec["story"],
+        "questionIds": question_ids,
+        "battleId": battle_id,
+    })
+    for index, (stem, options, answer_index, explanation) in enumerate(spec["questions"]):
+        questions.append({
+            "id": question_ids[index], "stem": stem, "options": options,
+            "answerIndex": answer_index, "explanation": explanation,
+        })
+    battle = spec["battle"]
+    battles.append({
+        "id": battle_id, "name": battle[0], "year": ERA_BY_ID[level_id], "situation": battle[2],
+        "options": [{"text": t, "feedback": f} for t, f in battle[3]],
+        "correctIndex": battle[4], "resultText": battle[5],
+    })
+    cards.append({
+        "id": f"HC{level_no:03d}", "name": spec["hero"], "title": spec["title"],
+        "identityTag": spec["tag"],
+        "image": f"assets/images/heroes/{level_id}.png",
+        "cost": 100 + (level_no % 5) * 10,
+    })
+    # 把 L097 挂进三国章的展示列表末尾（不影响其它章）
+    for chapter in chapters:
+        if chapter["id"] == "CH07":
+            chapter["levelIds"].append(level_id)
+
+    if level_no != 97:
+        raise SystemExit(f"总关卡数 {level_no} != 97")
+    if len(questions) != 291:
+        raise SystemExit(f"总题目数 {len(questions)} != 291")
 
     female_count = sum(1 for level in levels if level["heroName"] in FEMALE_HEROES)
     if female_count != 30:
@@ -141,7 +189,7 @@ def main():
             json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
         )
 
-    print(f"构建完成：{level_no} 关 / {len(questions)} 题 / {len(battles)} 战役 / {len(cards)} 英雄卡")
+    print(f"构建完成：{level_no} 关 / {len(questions)} 题 / {len(battles)} 战役 / {len(cards)} 英雄卡（含新增吕布 L097）")
     print(f"女英雄：{female_count} 位；身份标签：{sorted(VALID_TAGS)}")
     print(f"输出目录：{output}")
 

@@ -1,0 +1,2709 @@
+{
+  "tierSkillCount": {
+    "常见": 1,
+    "稀有": 2,
+    "史诗": 3,
+    "传说": 4
+  },
+  "tierUnlockStars": {
+    "常见": [
+      1
+    ],
+    "稀有": [
+      1,
+      3
+    ],
+    "史诗": [
+      1,
+      3,
+      5
+    ],
+    "传说": [
+      1,
+      3,
+      5,
+      1
+    ]
+  },
+  "notes": "技能数量按品质递增；传说第 4 技能为典故专属技。通用技能加成仅用于养成页展示，Boss 战招式倍率统一，避免数值膨胀。",
+  "commonSkillPool": [
+    {
+      "id": "GS_武力_1",
+      "name": "勇猛",
+      "attr": "武力",
+      "value": 0.08,
+      "desc": "临阵争先，武力小幅提升"
+    },
+    {
+      "id": "GS_武力_2",
+      "name": "奋迅",
+      "attr": "武力",
+      "value": 0.08,
+      "desc": "抓住战机快速出击，武力小幅提升"
+    },
+    {
+      "id": "GS_武力_3",
+      "name": "破阵",
+      "attr": "武力",
+      "value": 0.08,
+      "desc": "冲击敌阵，武力小幅提升"
+    },
+    {
+      "id": "GS_武力_4",
+      "name": "神射",
+      "attr": "武力",
+      "value": 0.08,
+      "desc": "远距离精准打击，武力小幅提升"
+    },
+    {
+      "id": "GS_武力_5",
+      "name": "陷阵",
+      "attr": "武力",
+      "value": 0.08,
+      "desc": "身先士卒冲入敌阵，武力小幅提升"
+    },
+    {
+      "id": "GS_武力_6",
+      "name": "骁勇",
+      "attr": "武力",
+      "value": 0.08,
+      "desc": "勇武过人，武力小幅提升"
+    },
+    {
+      "id": "GS_谋略_1",
+      "name": "奇谋",
+      "attr": "谋略",
+      "value": 0.08,
+      "desc": "出奇制胜，谋略小幅提升"
+    },
+    {
+      "id": "GS_谋略_2",
+      "name": "巧思",
+      "attr": "谋略",
+      "value": 0.08,
+      "desc": "巧用条件，谋略小幅提升"
+    },
+    {
+      "id": "GS_谋略_3",
+      "name": "远略",
+      "attr": "谋略",
+      "value": 0.08,
+      "desc": "着眼长远，谋略小幅提升"
+    },
+    {
+      "id": "GS_谋略_4",
+      "name": "明察",
+      "attr": "谋略",
+      "value": 0.08,
+      "desc": "洞察局势，谋略小幅提升"
+    },
+    {
+      "id": "GS_谋略_5",
+      "name": "连环",
+      "attr": "谋略",
+      "value": 0.08,
+      "desc": "环环相扣，谋略小幅提升"
+    },
+    {
+      "id": "GS_谋略_6",
+      "name": "筹策",
+      "attr": "谋略",
+      "value": 0.08,
+      "desc": "运筹谋划，谋略小幅提升"
+    },
+    {
+      "id": "GS_统率_1",
+      "name": "坚守",
+      "attr": "统率",
+      "value": 0.08,
+      "desc": "稳守阵地，统率小幅提升"
+    },
+    {
+      "id": "GS_统率_2",
+      "name": "统御",
+      "attr": "统率",
+      "value": 0.08,
+      "desc": "镇定指挥，统率小幅提升"
+    },
+    {
+      "id": "GS_统率_3",
+      "name": "号令",
+      "attr": "统率",
+      "value": 0.08,
+      "desc": "令行禁止，统率小幅提升"
+    },
+    {
+      "id": "GS_统率_4",
+      "name": "安抚",
+      "attr": "统率",
+      "value": 0.08,
+      "desc": "收拢人心，统率小幅提升"
+    },
+    {
+      "id": "GS_统率_5",
+      "name": "镇定",
+      "attr": "统率",
+      "value": 0.08,
+      "desc": "处变不惊，统率小幅提升"
+    },
+    {
+      "id": "GS_统率_6",
+      "name": "持重",
+      "attr": "统率",
+      "value": 0.08,
+      "desc": "稳扎稳打，统率小幅提升"
+    }
+  ],
+  "legendarySkills": [
+    {
+      "id": "SK001",
+      "hero": "黄帝",
+      "tier": "传说",
+      "name": "指南破雾",
+      "mainAttr": "统率",
+      "value": 0.25,
+      "attribution": "涿鹿之战造指南车辨方向，破蚩尤迷雾",
+      "effect": "迷雾中辨明方向，全军统率提升",
+      "role": "统率型·战场辨识",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK002",
+      "hero": "炎帝",
+      "tier": "传说",
+      "name": "神农尝草",
+      "mainAttr": "谋略",
+      "value": 0.25,
+      "attribution": "神农尝百草，辨识药性与五谷",
+      "effect": "识草木之性，谋略与辨识提升",
+      "role": "谋略型·辨识",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK003",
+      "hero": "秦始皇",
+      "tier": "传说",
+      "name": "书同文轨",
+      "mainAttr": "统率",
+      "value": 0.3,
+      "attribution": "统一文字、度量衡与车轨，巩固大一统",
+      "effect": "制度一统，统率与全局加成提升",
+      "role": "统率型·全局",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK004",
+      "hero": "项羽",
+      "tier": "传说",
+      "name": "破釜沉舟",
+      "mainAttr": "武力",
+      "value": 0.3,
+      "attribution": "巨鹿之战凿沉渡船、打破炊具，以必死决心破秦",
+      "effect": "决死一击，武力大幅提升",
+      "role": "武力型·爆发",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK005",
+      "hero": "刘邦",
+      "tier": "传说",
+      "name": "约法三章",
+      "mainAttr": "谋略",
+      "value": 0.28,
+      "attribution": "入关中约法三章，收拢民心",
+      "effect": "以德收心，谋略与人心加成提升",
+      "role": "谋略型·人心",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK006",
+      "hero": "诸葛亮",
+      "tier": "传说",
+      "name": "八阵图",
+      "mainAttr": "谋略",
+      "value": 0.3,
+      "attribution": "推演兵法，作八阵图",
+      "effect": "运筹布阵，谋略大幅提升",
+      "role": "谋略型·布阵",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK007",
+      "hero": "李世民",
+      "tier": "传说",
+      "name": "玄甲陷阵",
+      "mainAttr": "武力",
+      "value": 0.3,
+      "attribution": "虎牢关率玄甲军一战擒两王",
+      "effect": "精骑突击，武力大幅提升",
+      "role": "武力型·突击",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK008",
+      "hero": "武则天",
+      "tier": "传说",
+      "name": "殿试选才",
+      "mainAttr": "谋略",
+      "value": 0.28,
+      "attribution": "开创殿试，亲自选拔人才",
+      "effect": "慧眼识才，谋略与识人加成提升",
+      "role": "谋略型·识人",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK009",
+      "hero": "成吉思汗",
+      "tier": "传说",
+      "name": "蒙古铁骑",
+      "mainAttr": "武力",
+      "value": 0.3,
+      "attribution": "野狐岭以骑兵战术破金军",
+      "effect": "骑射机动，武力大幅提升",
+      "role": "武力型·机动",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK010",
+      "hero": "朱元璋",
+      "tier": "传说",
+      "name": "高筑广积",
+      "mainAttr": "统率",
+      "value": 0.28,
+      "attribution": "采纳'高筑墙、广积粮、缓称王'之策",
+      "effect": "稳扎稳打，统率与经营加成提升",
+      "role": "统率型·经营",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK011",
+      "hero": "郑成功",
+      "tier": "传说",
+      "name": "跨海登台",
+      "mainAttr": "统率",
+      "value": 0.3,
+      "attribution": "率舟师跨海登陆，驱逐荷兰殖民者收复台湾",
+      "effect": "跨海用兵，统率大幅提升",
+      "role": "统率型·水战",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK012",
+      "hero": "康熙帝",
+      "tier": "传说",
+      "name": "雅克萨反击",
+      "mainAttr": "武力",
+      "value": 0.28,
+      "attribution": "组织雅克萨自卫反击，捍卫边疆",
+      "effect": "御侮安边，武力与守土加成提升",
+      "role": "武力型·守土",
+      "unlockLevel": 1,
+      "penalty": null
+    },
+    {
+      "id": "SK013",
+      "hero": "吕布",
+      "tier": "传说",
+      "name": "辕门射戟",
+      "mainAttr": "武力",
+      "value": 0.3,
+      "attribution": "营门竖戟，一箭射中戟尖退纪灵之兵",
+      "effect": "一箭退敌，武力大幅提升；但谋略 -5%（有勇无谋）",
+      "role": "武力型·神射·有勇无谋",
+      "unlockLevel": 1,
+      "penalty": [
+        "谋略",
+        -0.05
+      ]
+    }
+  ],
+  "heroSkills": {
+    "黄帝": [
+      {
+        "slot": 1,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK001",
+        "name": "指南破雾",
+        "kind": "专属",
+        "attr": "统率",
+        "value": 0.25,
+        "desc": "迷雾中辨明方向，全军统率提升",
+        "attribution": "涿鹿之战造指南车辨方向，破蚩尤迷雾",
+        "role": "统率型·战场辨识",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "炎帝": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK002",
+        "name": "神农尝草",
+        "kind": "专属",
+        "attr": "谋略",
+        "value": 0.25,
+        "desc": "识草木之性，谋略与辨识提升",
+        "attribution": "神农尝百草，辨识药性与五谷",
+        "role": "谋略型·辨识",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "秦始皇": [
+      {
+        "slot": 1,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK003",
+        "name": "书同文轨",
+        "kind": "专属",
+        "attr": "统率",
+        "value": 0.3,
+        "desc": "制度一统，统率与全局加成提升",
+        "attribution": "统一文字、度量衡与车轨，巩固大一统",
+        "role": "统率型·全局",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "项羽": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK004",
+        "name": "破釜沉舟",
+        "kind": "专属",
+        "attr": "武力",
+        "value": 0.3,
+        "desc": "决死一击，武力大幅提升",
+        "attribution": "巨鹿之战凿沉渡船、打破炊具，以必死决心破秦",
+        "role": "武力型·爆发",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "刘邦": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK005",
+        "name": "约法三章",
+        "kind": "专属",
+        "attr": "谋略",
+        "value": 0.28,
+        "desc": "以德收心，谋略与人心加成提升",
+        "attribution": "入关中约法三章，收拢民心",
+        "role": "谋略型·人心",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "吕布": [
+      {
+        "slot": 1,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK013",
+        "name": "辕门射戟",
+        "kind": "专属",
+        "attr": "武力",
+        "value": 0.3,
+        "desc": "一箭退敌，武力大幅提升；但谋略 -5%（有勇无谋）",
+        "attribution": "营门竖戟，一箭射中戟尖退纪灵之兵",
+        "role": "武力型·神射·有勇无谋",
+        "penalty": [
+          "谋略",
+          -0.05
+        ],
+        "unlockStar": 1
+      }
+    ],
+    "诸葛亮": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK006",
+        "name": "八阵图",
+        "kind": "专属",
+        "attr": "谋略",
+        "value": 0.3,
+        "desc": "运筹布阵，谋略大幅提升",
+        "attribution": "推演兵法，作八阵图",
+        "role": "谋略型·布阵",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "李世民": [
+      {
+        "slot": 1,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK007",
+        "name": "玄甲陷阵",
+        "kind": "专属",
+        "attr": "武力",
+        "value": 0.3,
+        "desc": "精骑突击，武力大幅提升",
+        "attribution": "虎牢关率玄甲军一战擒两王",
+        "role": "武力型·突击",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "武则天": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK008",
+        "name": "殿试选才",
+        "kind": "专属",
+        "attr": "谋略",
+        "value": 0.28,
+        "desc": "慧眼识才，谋略与识人加成提升",
+        "attribution": "开创殿试，亲自选拔人才",
+        "role": "谋略型·识人",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "成吉思汗": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK009",
+        "name": "蒙古铁骑",
+        "kind": "专属",
+        "attr": "武力",
+        "value": 0.3,
+        "desc": "骑射机动，武力大幅提升",
+        "attribution": "野狐岭以骑兵战术破金军",
+        "role": "武力型·机动",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "朱元璋": [
+      {
+        "slot": 1,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK010",
+        "name": "高筑广积",
+        "kind": "专属",
+        "attr": "统率",
+        "value": 0.28,
+        "desc": "稳扎稳打，统率与经营加成提升",
+        "attribution": "采纳'高筑墙、广积粮、缓称王'之策",
+        "role": "统率型·经营",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "郑成功": [
+      {
+        "slot": 1,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK011",
+        "name": "跨海登台",
+        "kind": "专属",
+        "attr": "统率",
+        "value": 0.3,
+        "desc": "跨海用兵，统率大幅提升",
+        "attribution": "率舟师跨海登陆，驱逐荷兰殖民者收复台湾",
+        "role": "统率型·水战",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "康熙帝": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 5
+      },
+      {
+        "slot": 4,
+        "id": "SK012",
+        "name": "雅克萨反击",
+        "kind": "专属",
+        "attr": "武力",
+        "value": 0.28,
+        "desc": "御侮安边，武力与守土加成提升",
+        "attribution": "组织雅克萨自卫反击，捍卫边疆",
+        "role": "武力型·守土",
+        "penalty": null,
+        "unlockStar": 1
+      }
+    ],
+    "嫘祖": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "蚩尤": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "启": [
+      {
+        "slot": 1,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "少康": [
+      {
+        "slot": 1,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "商汤": [
+      {
+        "slot": 1,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "妇好": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "曹刿": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "宋襄公": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "楚庄王": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "阖闾": [
+      {
+        "slot": 1,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "西施": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "孙膑": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "田忌": [
+      {
+        "slot": 1,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "赵武灵王": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "苏秦": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "乐毅": [
+      {
+        "slot": 1,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "廉颇": [
+      {
+        "slot": 1,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "李牧": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "蒙恬": [
+      {
+        "slot": 1,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "陈胜": [
+      {
+        "slot": 1,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "韩信": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "吕雉": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "张骞": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "班超": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "王昭君": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "刘秀": [
+      {
+        "slot": 1,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "窦宪": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "班昭": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "蔡文姬": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "貂蝉": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 3
+      }
+    ],
+    "女娲": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "大禹": [
+      {
+        "slot": 1,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "姜尚": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "周公旦": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "齐桓公": [
+      {
+        "slot": 1,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "管仲": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "晋文公": [
+      {
+        "slot": 1,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "勾践": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "商鞅": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "白起": [
+      {
+        "slot": 1,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "卫青": [
+      {
+        "slot": 1,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "霍去病": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "曹操": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "周瑜": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "谢安": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "杨坚": [
+      {
+        "slot": 1,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "李靖": [
+      {
+        "slot": 1,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "郭子仪": [
+      {
+        "slot": 1,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "赵匡胤": [
+      {
+        "slot": 1,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_2",
+        "name": "统御",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "镇定指挥，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "戚继光": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_3",
+        "name": "号令",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "令行禁止，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "郑和": [
+      {
+        "slot": 1,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "朱棣": [
+      {
+        "slot": 1,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_统率_5",
+        "name": "镇定",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "处变不惊，统率小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "文天祥": [
+      {
+        "slot": 1,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "于谦": [
+      {
+        "slot": 1,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 1
+      },
+      {
+        "slot": 2,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 3
+      },
+      {
+        "slot": 3,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 5
+      }
+    ],
+    "妲己": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "妹喜": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "许穆夫人": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "宣太后": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "吴广": [
+      {
+        "slot": 1,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "周亚夫": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "荀灌娘": [
+      {
+        "slot": 1,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "谢道韫": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_3",
+        "name": "远略",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "着眼长远，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "祖逖": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "花木兰": [
+      {
+        "slot": 1,
+        "id": "GS_武力_5",
+        "name": "陷阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "身先士卒冲入敌阵，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "冼夫人": [
+      {
+        "slot": 1,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "冯太后": [
+      {
+        "slot": 1,
+        "id": "GS_统率_1",
+        "name": "坚守",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳守阵地，统率小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "陈庆之": [
+      {
+        "slot": 1,
+        "id": "GS_武力_2",
+        "name": "奋迅",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "抓住战机快速出击，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "平阳公主": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "杨玉环": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_4",
+        "name": "明察",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "洞察局势，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "文成公主": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "柴荣": [
+      {
+        "slot": 1,
+        "id": "GS_统率_6",
+        "name": "持重",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "稳扎稳打，统率小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "杨业": [
+      {
+        "slot": 1,
+        "id": "GS_武力_1",
+        "name": "勇猛",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "临阵争先，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "李清照": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "梁红玉": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "杨妙真": [
+      {
+        "slot": 1,
+        "id": "GS_武力_4",
+        "name": "神射",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "远距离精准打击，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "马皇后": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "秦良玉": [
+      {
+        "slot": 1,
+        "id": "GS_武力_6",
+        "name": "骁勇",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "勇武过人，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "海瑞": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "张居正": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_2",
+        "name": "巧思",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "巧用条件，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "努尔哈赤": [
+      {
+        "slot": 1,
+        "id": "GS_武力_3",
+        "name": "破阵",
+        "kind": "通用",
+        "attr": "武力",
+        "value": 0.08,
+        "desc": "冲击敌阵，武力小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "袁崇焕": [
+      {
+        "slot": 1,
+        "id": "GS_统率_4",
+        "name": "安抚",
+        "kind": "通用",
+        "attr": "统率",
+        "value": 0.08,
+        "desc": "收拢人心，统率小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "孝庄太后": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_5",
+        "name": "连环",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "环环相扣，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "王贞仪": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_6",
+        "name": "筹策",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "运筹谋划，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ],
+    "慈禧": [
+      {
+        "slot": 1,
+        "id": "GS_谋略_1",
+        "name": "奇谋",
+        "kind": "通用",
+        "attr": "谋略",
+        "value": 0.08,
+        "desc": "出奇制胜，谋略小幅提升",
+        "unlockStar": 1
+      }
+    ]
+  }
+}
