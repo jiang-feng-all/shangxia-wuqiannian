@@ -121,7 +121,7 @@ class _BagPageState extends State<BagPage> {
       ),
       child: Column(
         children: [
-          const Icon(Icons.extensions, color: Colors.white, size: 36),
+          const Icon(Icons.extension, color: Colors.white, size: 36),
           const SizedBox(height: 8),
           const Text('英雄碎片', style: TextStyle(color: Colors.white70, fontSize: 13)),
           const SizedBox(height: 4),

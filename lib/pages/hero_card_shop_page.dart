@@ -5,6 +5,7 @@ import '../models/hero_card.dart';
 import '../models/progress.dart';
 import '../services/progress_service.dart';
 import '../widgets/hero_image.dart';
+import '../widgets/task_card.dart';
 import '../widgets/tier_badge.dart';
 
 /// 英雄卡商店：用答题与战役获得的积分兑换英雄卡。

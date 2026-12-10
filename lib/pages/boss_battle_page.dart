@@ -131,7 +131,7 @@ class _BossBattlePageState extends State<BossBattlePage> {
                 padding: const EdgeInsets.all(12),
                 child: Row(
                   children: [
-                    const Icon(Icons.extensions, color: AppTheme.cinnabar),
+                    const Icon(Icons.extension, color: AppTheme.cinnabar),
                     const SizedBox(width: 8),
                     Expanded(
                       child: Text(
