@@ -27,7 +27,7 @@ class _DailyTaskPageState extends State<DailyTaskPage> {
   Future<void> _load() async {
     final raw = await ProgressService.I.load();
     final reset = ProgressService.I.resetDailyIfNeeded(raw);
-    if (reset.bossAttemptDate != raw.bossAttemptDate) {
+    if (reset.dailyResetDate != raw.dailyResetDate) {
       await ProgressService.I.save(reset);
     }
     if (mounted) setState(() => _progress = reset);

@@ -15,8 +15,6 @@ class StoryPage extends StatefulWidget {
 }
 
 class _StoryPageState extends State<StoryPage> {
-  int _shown = 1;
-
   @override
   Widget build(BuildContext context) {
     final level = ModalRoute.of(context)!.settings.arguments as Level;
@@ -56,17 +54,12 @@ class _StoryPageState extends State<StoryPage> {
             const SizedBox(height: 16),
             Text(level.era, style: const TextStyle(color: Colors.black54)),
             const SizedBox(height: 12),
-            ...level.story.take(_shown).map(
+            ...level.story.map(
                   (paragraph) => Padding(
                     padding: const EdgeInsets.only(bottom: 12),
                     child: Text(paragraph, style: const TextStyle(height: 1.6)),
                   ),
                 ),
-            if (_shown < level.story.length)
-              OutlinedButton(
-                onPressed: () => setState(() => _shown++),
-                child: const Text('继续阅读'),
-              ),
             const SizedBox(height: 20),
             Text('本关任务', style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 8),

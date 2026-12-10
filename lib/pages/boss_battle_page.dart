@@ -39,7 +39,7 @@ class _BossBattlePageState extends State<BossBattlePage> {
     final content = await ContentRepository.I.loadAll();
     final raw = await ProgressService.I.load();
     final progress = ProgressService.I.resetDailyIfNeeded(raw);
-    if (progress.bossAttemptDate != raw.bossAttemptDate) {
+    if (progress.dailyResetDate != raw.dailyResetDate) {
       await ProgressService.I.save(progress);
     }
     if (!mounted) return;

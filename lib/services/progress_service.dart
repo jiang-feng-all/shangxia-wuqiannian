@@ -261,10 +261,16 @@ class ProgressService {
     return updated;
   }
 
-  /// 每日次数跨天重置。
+  /// 每日状态跨天重置：任务领取记录与 Boss 挑战次数。
+  /// 用独立的 dailyResetDate 判断，避免用 bossAttemptDate 导致
+  /// 未打 Boss 的当天反复进入页面时清空 claimedTasks、任务奖励被重复领取。
   ProgressData resetDailyIfNeeded(ProgressData current) {
-    if (current.bossAttemptDate == _today) return current;
-    return current.copyWith(bossAttempts: 0, claimedTasks: const []);
+    if (current.dailyResetDate == _today) return current;
+    return current.copyWith(
+      bossAttempts: 0,
+      claimedTasks: const [],
+      dailyResetDate: _today,
+    );
   }
 
   String get _today {

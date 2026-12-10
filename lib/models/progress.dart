@@ -71,6 +71,7 @@ class ProgressData {
   final int bossAttempts; // 今日已用挑战次数
   final String bossAttemptDate; // 挑战次数对应日期
   final int bossBestRatio; // 历史最高伤害比例百分整数
+  final String dailyResetDate; // 每日状态（任务/挑战次数）上次重置的日期
 
   // V3 新增
   final int heroFragments; // 通用英雄碎片：打蚩尤获得，包裹里兑换英雄
@@ -92,6 +93,7 @@ class ProgressData {
     this.bossAttempts = 0,
     this.bossAttemptDate = '',
     this.bossBestRatio = 0,
+    this.dailyResetDate = '',
     this.heroFragments = 0,
   });
 
@@ -119,6 +121,7 @@ class ProgressData {
     int? bossAttempts,
     String? bossAttemptDate,
     int? bossBestRatio,
+    String? dailyResetDate,
     int? heroFragments,
   }) {
     return ProgressData(
@@ -138,6 +141,7 @@ class ProgressData {
       bossAttempts: bossAttempts ?? this.bossAttempts,
       bossAttemptDate: bossAttemptDate ?? this.bossAttemptDate,
       bossBestRatio: bossBestRatio ?? this.bossBestRatio,
+      dailyResetDate: dailyResetDate ?? this.dailyResetDate,
       heroFragments: heroFragments ?? this.heroFragments,
     );
   }
@@ -159,6 +163,7 @@ class ProgressData {
         'bossAttempts': bossAttempts,
         'bossAttemptDate': bossAttemptDate,
         'bossBestRatio': bossBestRatio,
+        'dailyResetDate': dailyResetDate,
         'heroFragments': heroFragments,
       };
 
@@ -193,6 +198,7 @@ class ProgressData {
       bossAttempts: json['bossAttempts'] as int? ?? 0,
       bossAttemptDate: json['bossAttemptDate'] as String? ?? '',
       bossBestRatio: json['bossBestRatio'] as int? ?? 0,
+      dailyResetDate: json['dailyResetDate'] as String? ?? '',
       heroFragments: json['heroFragments'] as int? ?? 0,
     );
   }
