@@ -49,7 +49,7 @@ class _HomePageState extends State<HomePage> {
                   children: [
                     _stat('积分', '${_progress.points}'),
                     _stat('英雄', '${_progress.growth.length}'),
-                    _stat('求贤令', '${_progress.summonTickets}'),
+                    _stat('碎片', '${_progress.heroFragments}'),
                   ],
                 ),
               ),
@@ -75,7 +75,8 @@ class _HomePageState extends State<HomePage> {
                 _entry(Icons.grid_view, '英雄图鉴', '收集进度', AppTheme.bamboo, Routes.codex),
                 _entry(Icons.calendar_month, '每日任务', '签到领奖', Colors.orange, Routes.daily),
                 _entry(Icons.military_tech, '成就徽章', '点亮成就', Colors.amber.shade700, Routes.achievement),
-                _entry(Icons.card_membership, '英雄卡商店', 'V1 兑换', Colors.teal, Routes.shop),
+                _entry(Icons.card_membership, '英雄卡商店', '积分兑换英雄卡', Colors.teal, Routes.shop),
+                _entry(Icons.workspace_premium, '英雄包裹', '碎片兑换英雄', Colors.indigo, Routes.bag),
               ],
             ),
           ],

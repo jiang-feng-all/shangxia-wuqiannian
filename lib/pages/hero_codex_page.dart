@@ -134,7 +134,7 @@ class _HeroCodexPageState extends State<HeroCodexPage> {
               padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 6),
               child: Column(
                 children: [
-                  Text(owned ? card.name : '未收集',
+                  Text(owned ? '${card.unitIcon} ${card.name}' : '未收集',
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w500)),
                   const SizedBox(height: 3),

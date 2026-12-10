@@ -3,241 +3,281 @@
     "id": "Q001-1",
     "stem": "传说中女娲用什么补天？",
     "options": [
+      "铁块",
       "五色石",
       "泥土",
-      "木头",
-      "铁块"
+      "木头"
     ],
-    "answerIndex": 0,
-    "explanation": "传说中女娲炼五色石补天。"
+    "answerIndex": 2,
+    "explanation": "传说中女娲炼五色石补天。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q001-2",
     "stem": "传说女娲用什么造人？",
     "options": [
-      "黄土",
-      "海水",
       "树叶",
-      "石头"
+      "石头",
+      "黄土",
+      "海水"
     ],
-    "answerIndex": 0,
-    "explanation": "传说中女娲用黄土造人。"
+    "answerIndex": 3,
+    "explanation": "传说中女娲用黄土造人。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q001-3",
     "stem": "这则故事属于什么性质？",
     "options": [
+      "外国神话",
       "古史传说",
       "严格信史",
-      "近代史",
-      "外国神话"
+      "近代史"
     ],
-    "answerIndex": 0,
-    "explanation": "它属于古史传说，不能当严格信史。"
+    "answerIndex": 2,
+    "explanation": "它属于古史传说，不能当严格信史。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q002-1",
     "stem": "传说涿鹿之战中炎黄联军对抗谁？",
     "options": [
-      "蚩尤",
       "大禹",
       "夏桀",
-      "舜"
+      "舜",
+      "蚩尤"
     ],
-    "answerIndex": 0,
-    "explanation": "传说中炎黄联盟对抗的是蚩尤。"
+    "answerIndex": 1,
+    "explanation": "传说中炎黄联盟对抗的是蚩尤。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q002-2",
     "stem": "传说黄帝用什么在迷雾中辨方向？",
     "options": [
+      "烽火",
       "指南车",
       "战车",
-      "铜镜",
-      "烽火"
+      "铜镜"
     ],
-    "answerIndex": 0,
-    "explanation": "传说黄帝制造指南车。"
+    "answerIndex": 2,
+    "explanation": "传说黄帝制造指南车。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q002-3",
     "stem": "涿鹿之战的性质是？",
     "options": [
+      "春秋战役",
       "古史传说",
       "完全可考的信史",
-      "商代战役",
-      "春秋战役"
+      "商代战役"
     ],
-    "answerIndex": 0,
-    "explanation": "它属于古史传说。"
+    "answerIndex": 3,
+    "explanation": "它属于古史传说。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q003-1",
     "stem": "炎帝又被称作什么？",
     "options": [
-      "神农氏",
       "轩辕氏",
       "有熊氏",
-      "大禹"
+      "大禹",
+      "神农氏"
     ],
-    "answerIndex": 0,
-    "explanation": "炎帝又称神农氏。"
+    "answerIndex": 2,
+    "explanation": "炎帝又称神农氏。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q003-2",
     "stem": "传说炎帝与黄帝交战的地点是？",
     "options": [
-      "阪泉",
-      "涿鹿",
       "牧野",
-      "长平"
+      "长平",
+      "阪泉",
+      "涿鹿"
     ],
-    "answerIndex": 0,
-    "explanation": "传说两族在阪泉交战。"
+    "answerIndex": 3,
+    "explanation": "传说两族在阪泉交战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q003-3",
     "stem": "传说炎帝的主要贡献是？",
     "options": [
-      "教民耕种、尝百草",
       "统一六国",
       "北击匈奴",
-      "修筑长城"
+      "修筑长城",
+      "教民耕种、尝百草"
     ],
     "answerIndex": 0,
-    "explanation": "传说炎帝教民耕种、尝百草。"
+    "explanation": "传说炎帝教民耕种、尝百草。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q004-1",
     "stem": "传说蚩尤被后世尊为？",
     "options": [
-      "兵主",
-      "农神",
       "医祖",
-      "水神"
+      "水神",
+      "兵主",
+      "农神"
     ],
-    "answerIndex": 0,
-    "explanation": "蚩尤在后世被奉为兵主。"
+    "answerIndex": 2,
+    "explanation": "蚩尤在后世被奉为兵主。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q004-2",
     "stem": "涿鹿之战中蚩尤的对手是？",
     "options": [
-      "炎黄联军",
-      "秦军",
       "汉军",
-      "唐军"
+      "唐军",
+      "炎黄联军",
+      "秦军"
     ],
-    "answerIndex": 0,
-    "explanation": "传说中蚩尤对抗炎黄联军。"
+    "answerIndex": 1,
+    "explanation": "传说中蚩尤对抗炎黄联军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q004-3",
     "stem": "关于蚩尤的说法正确的是？",
     "options": [
+      "春秋时期的将领",
       "传说人物，形象复杂",
       "完全虚构无影响",
-      "史实明确的帝王",
-      "春秋时期的将领"
+      "史实明确的帝王"
     ],
     "answerIndex": 0,
-    "explanation": "他是传说人物，后世形象复杂。"
+    "explanation": "他是传说人物，后世形象复杂。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q005-1",
     "stem": "传说嫘祖教人们做什么？",
     "options": [
-      "养蚕缫丝",
       "耕种五谷",
       "建造房屋",
-      "冶炼青铜"
+      "冶炼青铜",
+      "养蚕缫丝"
     ],
-    "answerIndex": 0,
-    "explanation": "传说嫘祖教民养蚕缫丝。"
+    "answerIndex": 3,
+    "explanation": "传说嫘祖教民养蚕缫丝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q005-2",
     "stem": "嫘祖传说与哪项技术有关？",
     "options": [
-      "丝织",
       "冶铁",
       "制陶",
-      "造纸"
+      "造纸",
+      "丝织"
     ],
     "answerIndex": 0,
-    "explanation": "与丝织技术有关。"
+    "explanation": "与丝织技术有关。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q005-3",
     "stem": "这则传说主要反映了什么？",
     "options": [
+      "唐代外交",
       "先民对纺织的探索",
       "秦朝统一",
-      "汉代战争",
-      "唐代外交"
+      "汉代战争"
     ],
-    "answerIndex": 0,
-    "explanation": "反映先民对纺织技术的探索。"
+    "answerIndex": 3,
+    "explanation": "反映先民对纺织技术的探索。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q006-1",
     "stem": "大禹治水采用的主要方法是？",
     "options": [
+      "迁徙",
       "疏导",
       "堵截",
-      "祭祀",
-      "迁徙"
+      "祭祀"
     ],
-    "answerIndex": 0,
-    "explanation": "禹改用疏导之法治水。"
+    "answerIndex": 1,
+    "explanation": "禹改用疏导之法治水。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q006-2",
     "stem": "成语'三过家门而不入'说的是谁？",
     "options": [
-      "大禹",
       "黄帝",
       "商汤",
-      "周公"
+      "周公",
+      "大禹"
     ],
-    "answerIndex": 0,
-    "explanation": "说的是大禹治水公而忘私。"
+    "answerIndex": 3,
+    "explanation": "说的是大禹治水公而忘私。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q006-3",
     "stem": "大禹因治水之功建立了哪个王朝？",
     "options": [
+      "秦朝",
       "夏朝",
       "商朝",
-      "周朝",
-      "秦朝"
+      "周朝"
     ],
     "answerIndex": 0,
-    "explanation": "禹建立夏朝。"
+    "explanation": "禹建立夏朝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q007-1",
     "stem": "启继承王位标志着什么？",
     "options": [
-      "王位世袭开始",
       "禅让制鼎盛",
       "秦朝建立",
-      "分封制确立"
+      "分封制确立",
+      "王位世袭开始"
     ],
-    "answerIndex": 0,
-    "explanation": "启继位标志世袭取代禅让。"
+    "answerIndex": 2,
+    "explanation": "启继位标志世袭取代禅让。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q007-2",
     "stem": "启讨伐有扈氏的战役是？",
     "options": [
-      "甘之战",
-      "牧野之战",
       "城濮之战",
-      "长平之战"
+      "长平之战",
+      "甘之战",
+      "牧野之战"
     ],
-    "answerIndex": 0,
-    "explanation": "史称甘之战。"
+    "answerIndex": 3,
+    "explanation": "史称甘之战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q007-3",
@@ -248,44 +288,52 @@
       "西周初年",
       "春秋时期"
     ],
-    "answerIndex": 0,
-    "explanation": "发生在夏朝初年。"
+    "answerIndex": 1,
+    "explanation": "发生在夏朝初年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q008-1",
     "stem": "少康中兴恢复的是哪个王朝？",
     "options": [
-      "夏朝",
       "商朝",
       "周朝",
-      "汉朝"
+      "汉朝",
+      "夏朝"
     ],
     "answerIndex": 0,
-    "explanation": "少康恢复夏朝统治。"
+    "explanation": "少康恢复夏朝统治。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q008-2",
     "stem": "少康中兴前夏朝曾被谁夺权？",
     "options": [
+      "蚩尤",
       "寒浞",
       "商汤",
-      "周武王",
-      "蚩尤"
+      "周武王"
     ],
-    "answerIndex": 0,
-    "explanation": "寒浞曾夺夏政。"
+    "answerIndex": 3,
+    "explanation": "寒浞曾夺夏政。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q008-3",
     "stem": "少康的故事给你的启示是？",
     "options": [
-      "逆境中可蓄力再起",
       "武力解决一切",
       "不必团结旧部",
-      "放弃复国"
+      "放弃复国",
+      "逆境中可蓄力再起"
     ],
-    "answerIndex": 0,
-    "explanation": "体现积蓄力量、重整旗鼓。"
+    "answerIndex": 2,
+    "explanation": "体现积蓄力量、重整旗鼓。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q009-1",
@@ -297,55 +345,65 @@
       "秦朝"
     ],
     "answerIndex": 0,
-    "explanation": "后世常把妹喜与夏亡联系。"
+    "explanation": "后世常把妹喜与夏亡联系。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q009-2",
     "stem": "关于'红颜祸水'说法正确的是？",
     "options": [
+      "没有任何争议",
       "多是后世叙事",
       "完全可信",
-      "考古已证实",
-      "没有任何争议"
+      "考古已证实"
     ],
-    "answerIndex": 0,
-    "explanation": "这类说法主要是后世建构。"
+    "answerIndex": 3,
+    "explanation": "这类说法主要是后世建构。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q009-3",
     "stem": "学习妹喜故事应持什么态度？",
     "options": [
+      "只听传说",
       "辨析史料，不简单归因",
       "全盘相信",
-      "完全无视",
-      "只听传说"
+      "完全无视"
     ],
-    "answerIndex": 0,
-    "explanation": "应学会辨析史料。"
+    "answerIndex": 2,
+    "explanation": "应学会辨析史料。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q010-1",
     "stem": "商汤在谁辅佐下灭夏？",
     "options": [
-      "伊尹",
-      "姜尚",
       "管仲",
-      "孙膑"
+      "孙膑",
+      "伊尹",
+      "姜尚"
     ],
-    "answerIndex": 0,
-    "explanation": "伊尹辅佐商汤。"
+    "answerIndex": 3,
+    "explanation": "伊尹辅佐商汤。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q010-2",
     "stem": "商汤灭夏的决定性战役是？",
     "options": [
-      "鸣条之战",
       "牧野之战",
       "涿鹿之战",
-      "长平之战"
+      "长平之战",
+      "鸣条之战"
     ],
-    "answerIndex": 0,
-    "explanation": "是鸣条之战。"
+    "answerIndex": 2,
+    "explanation": "是鸣条之战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q010-3",
@@ -356,20 +414,24 @@
       "周朝",
       "秦朝"
     ],
-    "answerIndex": 0,
-    "explanation": "商汤建立商朝。"
+    "answerIndex": 3,
+    "explanation": "商汤建立商朝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q011-1",
     "stem": "妇好的名字最早出现在哪里？",
     "options": [
-      "甲骨文",
-      "史记",
       "汉书",
-      "三国演义"
+      "三国演义",
+      "甲骨文",
+      "史记"
     ],
     "answerIndex": 0,
-    "explanation": "事迹主要来自甲骨文。"
+    "explanation": "事迹主要来自甲骨文。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q011-2",
@@ -380,8 +442,10 @@
       "女画家",
       "女商人"
     ],
-    "answerIndex": 0,
-    "explanation": "她多次率军出征。"
+    "answerIndex": 2,
+    "explanation": "她多次率军出征。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q011-3",
@@ -392,20 +456,24 @@
       "西周",
       "春秋"
     ],
-    "answerIndex": 0,
-    "explanation": "她是商王武丁之妻。"
+    "answerIndex": 3,
+    "explanation": "她是商王武丁之妻。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q012-1",
     "stem": "妲己被后世小说塑造成什么形象？",
     "options": [
+      "女工匠",
       "祸国妃子",
       "女将军",
-      "女学者",
-      "女工匠"
+      "女学者"
     ],
-    "answerIndex": 0,
-    "explanation": "后世小说常把她塑造成祸国形象。"
+    "answerIndex": 1,
+    "explanation": "后世小说常把她塑造成祸国形象。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q012-2",
@@ -416,8 +484,10 @@
       "考古完全证实",
       "没有任何说法"
     ],
-    "answerIndex": 0,
-    "explanation": "早期史料缺乏确切记载。"
+    "answerIndex": 3,
+    "explanation": "早期史料缺乏确切记载。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q012-3",
@@ -429,43 +499,51 @@
       "不做思考"
     ],
     "answerIndex": 0,
-    "explanation": "应学会区分史实与文学形象。"
+    "explanation": "应学会区分史实与文学形象。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q013-1",
     "stem": "姜尚辅佐谁伐纣？",
     "options": [
-      "周武王",
       "商纣王",
       "夏桀",
-      "秦始皇"
+      "秦始皇",
+      "周武王"
     ],
-    "answerIndex": 0,
-    "explanation": "姜尚辅佐周武王。"
+    "answerIndex": 3,
+    "explanation": "姜尚辅佐周武王。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q013-2",
     "stem": "商军在牧野之战中发生了什么？",
     "options": [
-      "阵前倒戈",
       "全军胜利",
       "主动议和",
-      "撤退回国"
+      "撤退回国",
+      "阵前倒戈"
     ],
-    "answerIndex": 0,
-    "explanation": "商军阵前倒戈。"
+    "answerIndex": 2,
+    "explanation": "商军阵前倒戈。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q013-3",
     "stem": "牧野之战后建立的是？",
     "options": [
+      "秦朝",
       "西周",
       "商朝",
-      "夏朝",
-      "秦朝"
+      "夏朝"
     ],
     "answerIndex": 0,
-    "explanation": "牧野之战后西周建立。"
+    "explanation": "牧野之战后西周建立。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q014-1",
@@ -476,20 +554,24 @@
       "安史之乱",
       "三藩之乱"
     ],
-    "answerIndex": 0,
-    "explanation": "周公平定三监之乱。"
+    "answerIndex": 1,
+    "explanation": "周公平定三监之乱。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q014-2",
     "stem": "周公摄政时辅佐的君主是？",
     "options": [
-      "周成王",
-      "周武王",
       "周幽王",
-      "商纣王"
+      "商纣王",
+      "周成王",
+      "周武王"
     ],
-    "answerIndex": 0,
-    "explanation": "周公辅佐年幼的周成王。"
+    "answerIndex": 2,
+    "explanation": "周公辅佐年幼的周成王。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q014-3",
@@ -500,20 +582,24 @@
       "修筑长城",
       "创立科举"
     ],
-    "answerIndex": 0,
-    "explanation": "他确立分封制与宗法制。"
+    "answerIndex": 1,
+    "explanation": "他确立分封制与宗法制。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q015-1",
     "stem": "齐桓公任用谁为相？",
     "options": [
-      "管仲",
-      "鲍叔牙",
       "孙膑",
-      "商鞅"
+      "商鞅",
+      "管仲",
+      "鲍叔牙"
     ],
-    "answerIndex": 0,
-    "explanation": "齐桓公任用管仲。"
+    "answerIndex": 3,
+    "explanation": "齐桓公任用管仲。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q015-2",
@@ -525,43 +611,51 @@
       "休养生息"
     ],
     "answerIndex": 0,
-    "explanation": "打出尊王攘夷旗号。"
+    "explanation": "打出尊王攘夷旗号。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q015-3",
     "stem": "齐桓公在春秋的地位是？",
     "options": [
-      "第一位霸主",
-      "最后一位霸主",
       "周天子",
-      "秦国国君"
+      "秦国国君",
+      "第一位霸主",
+      "最后一位霸主"
     ],
-    "answerIndex": 0,
-    "explanation": "他是春秋首霸。"
+    "answerIndex": 3,
+    "explanation": "他是春秋首霸。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q016-1",
     "stem": "管仲被谁推荐给齐桓公？",
     "options": [
-      "鲍叔牙",
       "叔虞",
       "百里奚",
-      "张仪"
+      "张仪",
+      "鲍叔牙"
     ],
-    "answerIndex": 0,
-    "explanation": "鲍叔牙推荐管仲。"
+    "answerIndex": 1,
+    "explanation": "鲍叔牙推荐管仲。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q016-2",
     "stem": "管仲在齐国主要做了什么？",
     "options": [
-      "改革内政发展经济",
-      "统一六国",
       "修筑长城",
-      "编写史记"
+      "编写史记",
+      "改革内政发展经济",
+      "统一六国"
     ],
-    "answerIndex": 0,
-    "explanation": "他推行改革。"
+    "answerIndex": 3,
+    "explanation": "他推行改革。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q016-3",
@@ -573,7 +667,9 @@
       "猜忌功臣"
     ],
     "answerIndex": 0,
-    "explanation": "体现知人善任。"
+    "explanation": "体现知人善任。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q017-1",
@@ -584,8 +680,10 @@
       "负荆请罪",
       "纸上谈兵"
     ],
-    "answerIndex": 0,
-    "explanation": "退避三舍。"
+    "answerIndex": 3,
+    "explanation": "退避三舍。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q017-2",
@@ -596,8 +694,10 @@
       "齐国",
       "吴国"
     ],
-    "answerIndex": 0,
-    "explanation": "晋楚争霸。"
+    "answerIndex": 1,
+    "explanation": "晋楚争霸。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q017-3",
@@ -608,8 +708,10 @@
       "齐桓公",
       "秦穆公"
     ],
-    "answerIndex": 0,
-    "explanation": "晋文公称霸。"
+    "answerIndex": 3,
+    "explanation": "晋文公称霸。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q018-1",
@@ -621,19 +723,23 @@
       "天时吉利"
     ],
     "answerIndex": 0,
-    "explanation": "曹刿强调取信于民。"
+    "explanation": "曹刿强调取信于民。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q018-2",
     "stem": "'一鼓作气'出自哪场战役？",
     "options": [
-      "长勺之战",
       "城濮之战",
       "长平之战",
-      "赤壁之战"
+      "赤壁之战",
+      "长勺之战"
     ],
-    "answerIndex": 0,
-    "explanation": "出自长勺之战。"
+    "answerIndex": 1,
+    "explanation": "出自长勺之战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q018-3",
@@ -644,80 +750,94 @@
       "两次",
       "四次"
     ],
-    "answerIndex": 0,
-    "explanation": "等齐军三鼓气竭后反击。"
+    "answerIndex": 2,
+    "explanation": "等齐军三鼓气竭后反击。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q019-1",
     "stem": "与楚庄王有关的成语是？",
     "options": [
-      "一鸣惊人",
       "卧薪尝胆",
       "纸上谈兵",
-      "完璧归赵"
+      "完璧归赵",
+      "一鸣惊人"
     ],
-    "answerIndex": 0,
-    "explanation": "一鸣惊人。"
+    "answerIndex": 3,
+    "explanation": "一鸣惊人。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q019-2",
     "stem": "楚庄王在邲之战中打败了谁？",
     "options": [
+      "吴军",
       "晋军",
       "秦军",
-      "齐军",
-      "吴军"
+      "齐军"
     ],
-    "answerIndex": 0,
-    "explanation": "楚军大败晋军。"
+    "answerIndex": 2,
+    "explanation": "楚军大败晋军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q019-3",
     "stem": "'问鼎中原'体现了楚庄王的什么？",
     "options": [
-      "争霸雄心",
-      "爱好礼器",
       "准备迁都",
-      "主张和平"
+      "主张和平",
+      "争霸雄心",
+      "爱好礼器"
     ],
     "answerIndex": 0,
-    "explanation": "体现争霸中原的雄心。"
+    "explanation": "体现争霸中原的雄心。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q020-1",
     "stem": "吴王阖闾任用的军事家是？",
     "options": [
-      "孙武",
       "孙膑",
       "白起",
-      "韩信"
+      "韩信",
+      "孙武"
     ],
-    "answerIndex": 0,
-    "explanation": "孙武辅佐吴王阖闾。"
+    "answerIndex": 3,
+    "explanation": "孙武辅佐吴王阖闾。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q020-2",
     "stem": "柏举之战中吴军攻入了哪个国家都城？",
     "options": [
-      "楚国",
       "秦国",
       "齐国",
-      "晋国"
+      "晋国",
+      "楚国"
     ],
     "answerIndex": 0,
-    "explanation": "吴军攻入楚都郢。"
+    "explanation": "吴军攻入楚都郢。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q020-3",
     "stem": "孙武的兵学思想强调什么？",
     "options": [
-      "兵贵神速",
       "以德服人",
       "被动防守",
-      "放弃战争"
+      "放弃战争",
+      "兵贵神速"
     ],
-    "answerIndex": 0,
-    "explanation": "强调速度与谋略。"
+    "answerIndex": 2,
+    "explanation": "强调速度与谋略。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q021-1",
@@ -729,79 +849,93 @@
       "一鸣惊人"
     ],
     "answerIndex": 0,
-    "explanation": "卧薪尝胆。"
+    "explanation": "卧薪尝胆。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q021-2",
     "stem": "勾践被谁打败后发愤图强？",
     "options": [
-      "吴王夫差",
       "楚庄王",
       "晋文公",
-      "齐桓公"
+      "齐桓公",
+      "吴王夫差"
     ],
-    "answerIndex": 0,
-    "explanation": "被吴王夫差打败。"
+    "answerIndex": 3,
+    "explanation": "被吴王夫差打败。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q021-3",
     "stem": "勾践最终的结果是什么？",
     "options": [
-      "灭吴复国",
-      "投降秦国",
       "流亡齐国",
-      "建立汉朝"
+      "建立汉朝",
+      "灭吴复国",
+      "投降秦国"
     ],
     "answerIndex": 0,
-    "explanation": "勾践最终灭吴。"
+    "explanation": "勾践最终灭吴。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q022-1",
     "stem": "'沉鱼'指的是哪位美女？",
     "options": [
+      "杨玉环",
       "西施",
       "王昭君",
-      "貂蝉",
-      "杨玉环"
+      "貂蝉"
     ],
-    "answerIndex": 0,
-    "explanation": "沉鱼指西施。"
+    "answerIndex": 3,
+    "explanation": "沉鱼指西施。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q022-2",
     "stem": "传说西施被献给谁？",
     "options": [
-      "吴王夫差",
-      "越王勾践",
       "楚庄王",
-      "秦始皇"
+      "秦始皇",
+      "吴王夫差",
+      "越王勾践"
     ],
-    "answerIndex": 0,
-    "explanation": "传说献给吴王夫差。"
+    "answerIndex": 1,
+    "explanation": "传说献给吴王夫差。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q022-3",
     "stem": "关于西施史实正确的说法是？",
     "options": [
-      "事迹多来自传说",
-      "完全可考",
       "是唐代人",
-      "是男将领"
+      "是男将领",
+      "事迹多来自传说",
+      "完全可考"
     ],
-    "answerIndex": 0,
-    "explanation": "她的事迹多来自后世传说。"
+    "answerIndex": 2,
+    "explanation": "她的事迹多来自后世传说。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q023-1",
     "stem": "许穆夫人是哪部诗集里出现的女诗人？",
     "options": [
-      "诗经",
       "楚辞",
       "史记",
-      "汉书"
+      "汉书",
+      "诗经"
     ],
-    "answerIndex": 0,
-    "explanation": "她的诗收在《诗经》中。"
+    "answerIndex": 1,
+    "explanation": "她的诗收在《诗经》中。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q023-2",
@@ -812,20 +946,24 @@
       "写诗但不行动",
       "投降狄人"
     ],
-    "answerIndex": 0,
-    "explanation": "她驱车回国，写下《载驰》。"
+    "answerIndex": 3,
+    "explanation": "她驱车回国，写下《载驰》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q023-3",
     "stem": "许穆夫人的故事体现什么？",
     "options": [
-      "爱国不分男女",
       "女性不能作诗",
       "战争与女性无关",
-      "诗人不关心国家"
+      "诗人不关心国家",
+      "爱国不分男女"
     ],
     "answerIndex": 0,
-    "explanation": "体现女子的家国情怀。"
+    "explanation": "体现女子的家国情怀。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q024-1",
@@ -836,8 +974,10 @@
       "晋国",
       "秦国"
     ],
-    "answerIndex": 0,
-    "explanation": "宋襄公败给楚国。"
+    "answerIndex": 1,
+    "explanation": "宋襄公败给楚国。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q024-2",
@@ -848,44 +988,52 @@
       "以少胜多",
       "正确战术"
     ],
-    "answerIndex": 0,
-    "explanation": "体现墨守成规的仁义。"
+    "answerIndex": 3,
+    "explanation": "体现墨守成规的仁义。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q024-3",
     "stem": "泓水之战的教训是？",
     "options": [
+      "弱国不能打仗",
       "原则也要看时机",
       "仁义毫无价值",
-      "战争不需要规则",
-      "弱国不能打仗"
+      "战争不需要规则"
     ],
-    "answerIndex": 0,
-    "explanation": "应灵活判断，不墨守成规。"
+    "answerIndex": 1,
+    "explanation": "应灵活判断，不墨守成规。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q025-1",
     "stem": "桂陵之战中孙膑用的计策是？",
     "options": [
+      "火攻连环船",
       "围魏救赵",
       "纸上谈兵",
-      "远交近攻",
-      "火攻连环船"
+      "远交近攻"
     ],
     "answerIndex": 0,
-    "explanation": "围魏救赵。"
+    "explanation": "围魏救赵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q025-2",
     "stem": "孙膑的对手庞涓是哪国人？",
     "options": [
-      "魏国",
-      "齐国",
       "秦国",
-      "楚国"
+      "楚国",
+      "魏国",
+      "齐国"
     ],
-    "answerIndex": 0,
-    "explanation": "庞涓是魏国将领。"
+    "answerIndex": 3,
+    "explanation": "庞涓是魏国将领。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q025-3",
@@ -897,91 +1045,107 @@
       "韩信"
     ],
     "answerIndex": 0,
-    "explanation": "孙膑是孙武后代。"
+    "explanation": "孙膑是孙武后代。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q026-1",
     "stem": "马陵之战中孙膑用什么诱敌？",
     "options": [
-      "减灶",
-      "增灶",
       "火攻",
-      "水攻"
+      "水攻",
+      "减灶",
+      "增灶"
     ],
-    "answerIndex": 0,
-    "explanation": "减灶示弱诱敌。"
+    "answerIndex": 1,
+    "explanation": "减灶示弱诱敌。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q026-2",
     "stem": "庞涓的最终结局是？",
     "options": [
-      "中伏自刎",
       "被俘后封侯",
       "获胜回国",
-      "投降齐国"
+      "投降齐国",
+      "中伏自刎"
     ],
-    "answerIndex": 0,
-    "explanation": "庞涓中伏自刎。"
+    "answerIndex": 3,
+    "explanation": "庞涓中伏自刎。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q026-3",
     "stem": "田忌赛马体现的智慧是？",
     "options": [
+      "侥幸取胜",
       "扬长避短",
       "硬拼实力",
-      "放弃比赛",
-      "侥幸取胜"
+      "放弃比赛"
     ],
-    "answerIndex": 0,
-    "explanation": "体现扬长避短。"
+    "answerIndex": 1,
+    "explanation": "体现扬长避短。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q027-1",
     "stem": "长平之战赵国换上的将领是？",
     "options": [
-      "赵括",
       "廉颇",
       "李牧",
-      "白起"
+      "白起",
+      "赵括"
     ],
     "answerIndex": 0,
-    "explanation": "赵国换上赵括。"
+    "explanation": "赵国换上赵括。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q027-2",
     "stem": "与赵括有关的成语是？",
     "options": [
+      "负荆请罪",
       "纸上谈兵",
       "围魏救赵",
-      "完璧归赵",
-      "负荆请罪"
+      "完璧归赵"
     ],
-    "answerIndex": 0,
-    "explanation": "纸上谈兵。"
+    "answerIndex": 1,
+    "explanation": "纸上谈兵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q027-3",
     "stem": "长平之战的历史影响是？",
     "options": [
+      "西汉建立",
       "加速秦统一",
       "齐国称霸",
-      "楚庄王问鼎",
-      "西汉建立"
+      "楚庄王问鼎"
     ],
-    "answerIndex": 0,
-    "explanation": "秦东进之路打通。"
+    "answerIndex": 2,
+    "explanation": "秦东进之路打通。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q028-1",
     "stem": "宣太后是哪个国家的太后？",
     "options": [
-      "秦国",
-      "齐国",
       "楚国",
-      "燕国"
+      "燕国",
+      "秦国",
+      "齐国"
     ],
-    "answerIndex": 0,
-    "explanation": "宣太后是秦国太后。"
+    "answerIndex": 3,
+    "explanation": "宣太后是秦国太后。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q028-2",
@@ -992,8 +1156,10 @@
       "东夷",
       "百越"
     ],
-    "answerIndex": 0,
-    "explanation": "她处理义渠问题。"
+    "answerIndex": 1,
+    "explanation": "她处理义渠问题。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q028-3",
@@ -1004,8 +1170,10 @@
       "女诗人",
       "女商人"
     ],
-    "answerIndex": 0,
-    "explanation": "她是战国少有的女性政治人物。"
+    "answerIndex": 2,
+    "explanation": "她是战国少有的女性政治人物。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q029-1",
@@ -1017,163 +1185,191 @@
       "魏国"
     ],
     "answerIndex": 0,
-    "explanation": "李牧是赵国名将。"
+    "explanation": "李牧是赵国名将。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q029-2",
     "stem": "李牧对秦军的策略是？",
     "options": [
-      "先示弱后反击",
-      "主动速攻",
       "不战而降",
-      "长期议和"
+      "长期议和",
+      "先示弱后反击",
+      "主动速攻"
     ],
-    "answerIndex": 0,
-    "explanation": "他示弱避战、伺机反击。"
+    "answerIndex": 3,
+    "explanation": "他示弱避战、伺机反击。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q029-3",
     "stem": "李牧在战国末期的地位是？",
     "options": [
-      "抗秦名将",
-      "亲秦派",
       "秦国丞相",
-      "齐国军师"
+      "齐国军师",
+      "抗秦名将",
+      "亲秦派"
     ],
-    "answerIndex": 0,
-    "explanation": "他是赵国抗秦名将。"
+    "answerIndex": 2,
+    "explanation": "他是赵国抗秦名将。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q030-1",
     "stem": "乐毅率联军攻打的是哪个国家？",
     "options": [
-      "齐国",
-      "秦国",
       "楚国",
-      "赵国"
+      "赵国",
+      "齐国",
+      "秦国"
     ],
-    "answerIndex": 0,
-    "explanation": "乐毅合五国之兵破齐。"
+    "answerIndex": 3,
+    "explanation": "乐毅合五国之兵破齐。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q030-2",
     "stem": "燕昭王为招贤做了什么？",
     "options": [
+      "称帝",
       "筑黄金台",
       "修长城",
-      "迁都",
-      "称帝"
+      "迁都"
     ],
-    "answerIndex": 0,
-    "explanation": "传说燕昭王筑黄金台招贤。"
+    "answerIndex": 2,
+    "explanation": "传说燕昭王筑黄金台招贤。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q030-3",
     "stem": "齐国后来靠谁复国？",
     "options": [
-      "田单",
       "乐毅",
       "白起",
-      "孙膑"
+      "孙膑",
+      "田单"
     ],
-    "answerIndex": 0,
-    "explanation": "田单用火牛阵复国。"
+    "answerIndex": 3,
+    "explanation": "田单用火牛阵复国。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q031-1",
     "stem": "与廉颇有关的将相和故事中，文臣是谁？",
     "options": [
+      "孙膑",
       "蔺相如",
       "赵括",
-      "李牧",
-      "孙膑"
+      "李牧"
     ],
     "answerIndex": 0,
-    "explanation": "将相和指廉颇与蔺相如。"
+    "explanation": "将相和指廉颇与蔺相如。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q031-2",
     "stem": "长平之战初期廉颇的策略是？",
     "options": [
-      "坚壁固守",
       "主动决战",
       "投降秦军",
-      "撤军回国"
+      "撤军回国",
+      "坚壁固守"
     ],
-    "answerIndex": 0,
-    "explanation": "廉颇坚壁固守。"
+    "answerIndex": 2,
+    "explanation": "廉颇坚壁固守。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q031-3",
     "stem": "'负荆请罪'体现廉颇什么品质？",
     "options": [
-      "知错能改",
       "骄傲自大",
       "怯战避敌",
-      "贪生怕死"
+      "贪生怕死",
+      "知错能改"
     ],
     "answerIndex": 0,
-    "explanation": "体现知错能改。"
+    "explanation": "体现知错能改。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q032-1",
     "stem": "赵武灵王推行的改革是？",
     "options": [
-      "胡服骑射",
       "商鞅变法",
       "尊王攘夷",
-      "休养生息"
+      "休养生息",
+      "胡服骑射"
     ],
-    "answerIndex": 0,
-    "explanation": "胡服骑射。"
+    "answerIndex": 1,
+    "explanation": "胡服骑射。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q032-2",
     "stem": "胡服骑射主要学习什么？",
     "options": [
+      "文字制度",
       "骑射技术与服饰",
       "农耕技术",
-      "造船技术",
-      "文字制度"
+      "造船技术"
     ],
     "answerIndex": 0,
-    "explanation": "学习骑射与服饰。"
+    "explanation": "学习骑射与服饰。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q032-3",
     "stem": "改革体现的态度是？",
     "options": [
+      "固守传统",
       "开放学习",
       "闭关自守",
-      "盲目排外",
-      "固守传统"
+      "盲目排外"
     ],
-    "answerIndex": 0,
-    "explanation": "体现开放学习。"
+    "answerIndex": 1,
+    "explanation": "体现开放学习。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q033-1",
     "stem": "商鞅变法发生在哪个国家？",
     "options": [
-      "秦国",
       "齐国",
       "楚国",
-      "燕国"
+      "燕国",
+      "秦国"
     ],
-    "answerIndex": 0,
-    "explanation": "商鞅在秦国变法。"
+    "answerIndex": 3,
+    "explanation": "商鞅在秦国变法。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q033-2",
     "stem": "商鞅变法奖励什么？",
     "options": [
+      "游乐",
       "耕战",
       "诗书",
-      "商业",
-      "游乐"
+      "商业"
     ],
     "answerIndex": 0,
-    "explanation": "奖励耕战。"
+    "explanation": "奖励耕战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q033-3",
@@ -1184,44 +1380,52 @@
       "建立汉朝",
       "统一文字"
     ],
-    "answerIndex": 0,
-    "explanation": "为秦统一六国奠定基础。"
+    "answerIndex": 2,
+    "explanation": "为秦统一六国奠定基础。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q034-1",
     "stem": "苏秦主张的策略是？",
     "options": [
-      "合纵抗秦",
-      "连横事秦",
       "远交近攻",
-      "闭关锁国"
+      "闭关锁国",
+      "合纵抗秦",
+      "连横事秦"
     ],
     "answerIndex": 0,
-    "explanation": "苏秦主张合纵。"
+    "explanation": "苏秦主张合纵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q034-2",
     "stem": "与苏秦并称的纵横家代表还有？",
     "options": [
-      "张仪",
       "孙膑",
       "白起",
-      "管仲"
+      "管仲",
+      "张仪"
     ],
-    "answerIndex": 0,
-    "explanation": "张仪是连横代表。"
+    "answerIndex": 3,
+    "explanation": "张仪是连横代表。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q034-3",
     "stem": "苏秦曾佩几国相印？",
     "options": [
-      "六国",
       "一国",
       "三国",
-      "秦国"
+      "秦国",
+      "六国"
     ],
-    "answerIndex": 0,
-    "explanation": "传说苏秦佩六国相印。"
+    "answerIndex": 2,
+    "explanation": "传说苏秦佩六国相印。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q035-1",
@@ -1233,43 +1437,51 @@
       "前356年"
     ],
     "answerIndex": 0,
-    "explanation": "前221年秦统一六国。"
+    "explanation": "前221年秦统一六国。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q035-2",
     "stem": "秦朝统一文字、货币和什么？",
     "options": [
-      "度量衡",
       "语言",
       "宗教",
-      "服饰"
+      "服饰",
+      "度量衡"
     ],
-    "answerIndex": 0,
-    "explanation": "统一度量衡。"
+    "answerIndex": 2,
+    "explanation": "统一度量衡。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q035-3",
     "stem": "秦朝地方行政制度主要是？",
     "options": [
+      "科举制",
       "郡县制",
       "分封制",
-      "禅让制",
-      "科举制"
+      "禅让制"
     ],
-    "answerIndex": 0,
-    "explanation": "秦朝推行郡县制。"
+    "answerIndex": 3,
+    "explanation": "秦朝推行郡县制。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q036-1",
     "stem": "蒙恬北击的对象是？",
     "options": [
+      "羌方",
       "匈奴",
       "南越",
-      "东夷",
-      "羌方"
+      "东夷"
     ],
-    "answerIndex": 0,
-    "explanation": "蒙恬北击匈奴。"
+    "answerIndex": 2,
+    "explanation": "蒙恬北击匈奴。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q036-2",
@@ -1280,32 +1492,38 @@
       "阿房宫",
       "骊山墓"
     ],
-    "answerIndex": 0,
-    "explanation": "他连接修筑长城。"
+    "answerIndex": 3,
+    "explanation": "他连接修筑长城。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q036-3",
     "stem": "秦朝北方边防的主要威胁是？",
     "options": [
-      "匈奴",
-      "楚国",
       "齐国",
-      "百越"
+      "百越",
+      "匈奴",
+      "楚国"
     ],
-    "answerIndex": 0,
-    "explanation": "主要威胁来自匈奴。"
+    "answerIndex": 2,
+    "explanation": "主要威胁来自匈奴。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q037-1",
     "stem": "大泽乡起义的领袖是？",
     "options": [
-      "陈胜、吴广",
       "项羽、刘邦",
       "商汤、伊尹",
-      "黄巾起义领袖"
+      "黄巾起义领袖",
+      "陈胜、吴广"
     ],
     "answerIndex": 0,
-    "explanation": "陈胜和吴广。"
+    "explanation": "陈胜和吴广。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q037-2",
@@ -1316,32 +1534,38 @@
       "天下大同",
       "尊王攘夷"
     ],
-    "answerIndex": 0,
-    "explanation": "王侯将相宁有种乎。"
+    "answerIndex": 2,
+    "explanation": "王侯将相宁有种乎。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q037-3",
     "stem": "大泽乡起义的历史地位是？",
     "options": [
+      "秦朝统一标志",
       "第一次大规模农民起义",
       "最后一次农民起义",
-      "西汉建立标志",
-      "秦朝统一标志"
+      "西汉建立标志"
     ],
     "answerIndex": 0,
-    "explanation": "中国历史上第一次大规模农民起义。"
+    "explanation": "中国历史上第一次大规模农民起义。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q038-1",
     "stem": "吴广与谁共同发动大泽乡起义？",
     "options": [
+      "韩信",
       "陈胜",
       "项羽",
-      "刘邦",
-      "韩信"
+      "刘邦"
     ],
-    "answerIndex": 0,
-    "explanation": "吴广与陈胜共同起义。"
+    "answerIndex": 1,
+    "explanation": "吴广与陈胜共同起义。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q038-2",
@@ -1353,127 +1577,149 @@
       "想当皇帝"
     ],
     "answerIndex": 0,
-    "explanation": "遇雨误期按律当斩。"
+    "explanation": "遇雨误期按律当斩。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q038-3",
     "stem": "鱼腹丹书、篝火狐鸣的作用是？",
     "options": [
+      "祭祀天地",
       "凝聚人心",
       "娱乐表演",
-      "通报军情",
-      "祭祀天地"
+      "通报军情"
     ],
-    "answerIndex": 0,
-    "explanation": "用来制造舆论、凝聚人心。"
+    "answerIndex": 2,
+    "explanation": "用来制造舆论、凝聚人心。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q039-1",
     "stem": "巨鹿之战中项羽的著名举动是？",
     "options": [
-      "破釜沉舟",
       "退避三舍",
       "卧薪尝胆",
-      "纸上谈兵"
+      "纸上谈兵",
+      "破釜沉舟"
     ],
-    "answerIndex": 0,
-    "explanation": "破釜沉舟。"
+    "answerIndex": 3,
+    "explanation": "破釜沉舟。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q039-2",
     "stem": "巨鹿之战击败的是？",
     "options": [
+      "齐军",
       "秦军主力",
       "楚军",
-      "汉军",
-      "齐军"
+      "汉军"
     ],
-    "answerIndex": 0,
-    "explanation": "项羽大破秦军主力。"
+    "answerIndex": 2,
+    "explanation": "项羽大破秦军主力。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q039-3",
     "stem": "巨鹿之战的历史影响是？",
     "options": [
-      "秦亡成定局",
-      "西汉建立",
       "三国鼎立",
-      "唐朝统一"
+      "唐朝统一",
+      "秦亡成定局",
+      "西汉建立"
     ],
     "answerIndex": 0,
-    "explanation": "秦亡成定局。"
+    "explanation": "秦亡成定局。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q040-1",
     "stem": "刘邦入关中后约法三章的目的是？",
     "options": [
-      "赢得民心",
-      "加重刑罚",
       "恢复旧贵族",
-      "发动战争"
+      "发动战争",
+      "赢得民心",
+      "加重刑罚"
     ],
-    "answerIndex": 0,
-    "explanation": "约法三章为了安定民心。"
+    "answerIndex": 2,
+    "explanation": "约法三章为了安定民心。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q040-2",
     "stem": "刘邦与项羽的战争史称？",
     "options": [
-      "楚汉战争",
       "长平之战",
       "安史之乱",
-      "靖难之役"
+      "靖难之役",
+      "楚汉战争"
     ],
-    "answerIndex": 0,
-    "explanation": "楚汉战争。"
+    "answerIndex": 3,
+    "explanation": "楚汉战争。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q040-3",
     "stem": "刘邦建立的王朝是？",
     "options": [
-      "汉朝",
-      "秦朝",
       "周朝",
-      "唐朝"
+      "唐朝",
+      "汉朝",
+      "秦朝"
     ],
     "answerIndex": 0,
-    "explanation": "刘邦建立汉朝。"
+    "explanation": "刘邦建立汉朝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q041-1",
     "stem": "韩信背水一战的战役是？",
     "options": [
+      "长平之战",
       "井陉之战",
       "巨鹿之战",
-      "垓下之战",
-      "长平之战"
+      "垓下之战"
     ],
-    "answerIndex": 0,
-    "explanation": "井陉之战。"
+    "answerIndex": 3,
+    "explanation": "井陉之战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q041-2",
     "stem": "与韩信有关的著名典故是？",
     "options": [
+      "退避三舍",
       "胯下之辱",
       "卧薪尝胆",
-      "负荆请罪",
-      "退避三舍"
+      "负荆请罪"
     ],
     "answerIndex": 0,
-    "explanation": "胯下之辱。"
+    "explanation": "胯下之辱。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q041-3",
     "stem": "韩信帮助谁战胜项羽？",
     "options": [
+      "陈胜",
       "刘邦",
       "项羽",
-      "秦始皇",
-      "陈胜"
+      "秦始皇"
     ],
-    "answerIndex": 0,
-    "explanation": "韩信辅佐刘邦。"
+    "answerIndex": 3,
+    "explanation": "韩信辅佐刘邦。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q042-1",
@@ -1485,43 +1731,51 @@
       "刘秀"
     ],
     "answerIndex": 0,
-    "explanation": "吕雉是刘邦之妻。"
+    "explanation": "吕雉是刘邦之妻。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q042-2",
     "stem": "吕后在历史上的特殊地位是？",
     "options": [
-      "第一位临朝称制的女性",
       "第一位女皇帝",
       "第一位女将军",
-      "第一位女诗人"
+      "第一位女诗人",
+      "第一位临朝称制的女性"
     ],
-    "answerIndex": 0,
-    "explanation": "她临朝称制。"
+    "answerIndex": 3,
+    "explanation": "她临朝称制。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q042-3",
     "stem": "汉初休养生息政策的作用是？",
     "options": [
+      "统一文字",
       "恢复经济",
       "发动战争",
-      "加重徭役",
-      "统一文字"
+      "加重徭役"
     ],
-    "answerIndex": 0,
-    "explanation": "恢复社会经济。"
+    "answerIndex": 1,
+    "explanation": "恢复社会经济。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q043-1",
     "stem": "卫青是哪个皇帝时期的将领？",
     "options": [
+      "唐太宗",
       "汉武帝",
       "汉高祖",
-      "汉光武帝",
-      "唐太宗"
+      "汉光武帝"
     ],
-    "answerIndex": 0,
-    "explanation": "卫青是汉武帝时期名将。"
+    "answerIndex": 2,
+    "explanation": "卫青是汉武帝时期名将。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q043-2",
@@ -1533,7 +1787,9 @@
       "东夷"
     ],
     "answerIndex": 0,
-    "explanation": "卫青多次出击匈奴。"
+    "explanation": "卫青多次出击匈奴。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q043-3",
@@ -1544,32 +1800,38 @@
       "贪功冒进",
       "怯战避敌"
     ],
-    "answerIndex": 0,
-    "explanation": "史称卫青低调谦逊。"
+    "answerIndex": 1,
+    "explanation": "史称卫青低调谦逊。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q044-1",
     "stem": "霍去病在漠北之战中的壮举是？",
     "options": [
-      "封狼居胥",
-      "破釜沉舟",
       "退避三舍",
-      "卧薪尝胆"
+      "卧薪尝胆",
+      "封狼居胥",
+      "破釜沉舟"
     ],
     "answerIndex": 0,
-    "explanation": "霍去病封狼居胥。"
+    "explanation": "霍去病封狼居胥。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q044-2",
     "stem": "漠北之战发生在哪一年？",
     "options": [
-      "前119年",
       "前221年",
       "前1046年",
-      "208年"
+      "208年",
+      "前119年"
     ],
-    "answerIndex": 0,
-    "explanation": "漠北之战在前119年。"
+    "answerIndex": 1,
+    "explanation": "漠北之战在前119年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q044-3",
@@ -1580,140 +1842,164 @@
       "害怕战争",
       "不愿做官"
     ],
-    "answerIndex": 0,
-    "explanation": "体现以国事为先。"
+    "answerIndex": 2,
+    "explanation": "体现以国事为先。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q045-1",
     "stem": "'落雁'指的是哪位美女？",
     "options": [
-      "王昭君",
       "西施",
       "貂蝉",
-      "杨玉环"
+      "杨玉环",
+      "王昭君"
     ],
-    "answerIndex": 0,
-    "explanation": "落雁指王昭君。"
+    "answerIndex": 3,
+    "explanation": "落雁指王昭君。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q045-2",
     "stem": "王昭君远嫁的对象是？",
     "options": [
-      "匈奴呼韩邪单于",
-      "西域国王",
       "秦朝太子",
-      "吴国君主"
+      "吴国君主",
+      "匈奴呼韩邪单于",
+      "西域国王"
     ],
-    "answerIndex": 0,
-    "explanation": "她嫁给呼韩邪单于。"
+    "answerIndex": 1,
+    "explanation": "她嫁给呼韩邪单于。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q045-3",
     "stem": "昭君出塞的历史作用是？",
     "options": [
-      "促进汉匈和平",
-      "引发长平之战",
       "建立汉朝",
-      "统一六国"
+      "统一六国",
+      "促进汉匈和平",
+      "引发长平之战"
     ],
     "answerIndex": 0,
-    "explanation": "促进汉匈和平相处。"
+    "explanation": "促进汉匈和平相处。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q046-1",
     "stem": "昆阳之战发生在哪一年？",
     "options": [
-      "23年",
       "前207年",
       "200年",
-      "208年"
+      "208年",
+      "23年"
     ],
-    "answerIndex": 0,
-    "explanation": "昆阳之战在公元23年。"
+    "answerIndex": 2,
+    "explanation": "昆阳之战在公元23年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q046-2",
     "stem": "刘秀在昆阳之战中的行动是？",
     "options": [
+      "撤军回南阳",
       "突围搬兵，内外夹击",
       "投降王莽",
-      "坐守孤城",
-      "撤军回南阳"
+      "坐守孤城"
     ],
     "answerIndex": 0,
-    "explanation": "他突围搬兵再反击。"
+    "explanation": "他突围搬兵再反击。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q046-3",
     "stem": "刘秀建立的王朝是？",
     "options": [
-      "东汉",
-      "西汉",
       "唐朝",
-      "宋朝"
+      "宋朝",
+      "东汉",
+      "西汉"
     ],
-    "answerIndex": 0,
-    "explanation": "刘秀建立东汉。"
+    "answerIndex": 2,
+    "explanation": "刘秀建立东汉。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q047-1",
     "stem": "'不入虎穴，焉得虎子'与谁有关？",
     "options": [
+      "张骞",
       "班超",
       "班固",
-      "蔡文姬",
-      "张骞"
+      "蔡文姬"
     ],
-    "answerIndex": 0,
-    "explanation": "出自班超经营西域。"
+    "answerIndex": 3,
+    "explanation": "出自班超经营西域。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q047-2",
     "stem": "班超经营西域多少年？",
     "options": [
-      "31年",
       "10年",
       "5年",
-      "50年"
+      "50年",
+      "31年"
     ],
-    "answerIndex": 0,
-    "explanation": "班超经营西域三十一年。"
+    "answerIndex": 2,
+    "explanation": "班超经营西域三十一年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q047-3",
     "stem": "班超重建的机构是？",
     "options": [
+      "丞相",
       "西域都护",
       "刺史",
-      "太尉",
-      "丞相"
+      "太尉"
     ],
     "answerIndex": 0,
-    "explanation": "他重建西域都护。"
+    "explanation": "他重建西域都护。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q048-1",
     "stem": "蔡文姬的父亲是谁？",
     "options": [
-      "蔡邕",
       "曹操",
       "班固",
-      "司马迁"
+      "司马迁",
+      "蔡邕"
     ],
-    "answerIndex": 0,
-    "explanation": "蔡文姬是蔡邕之女。"
+    "answerIndex": 2,
+    "explanation": "蔡文姬是蔡邕之女。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q048-2",
     "stem": "文姬归汉是谁派人接回？",
     "options": [
-      "曹操",
-      "刘备",
       "孙权",
-      "汉献帝"
+      "汉献帝",
+      "曹操",
+      "刘备"
     ],
     "answerIndex": 0,
-    "explanation": "曹操派人接回蔡文姬。"
+    "explanation": "曹操派人接回蔡文姬。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q048-3",
@@ -1724,56 +2010,66 @@
       "汉书",
       "离骚"
     ],
-    "answerIndex": 0,
-    "explanation": "她留下《悲愤诗》。"
+    "answerIndex": 1,
+    "explanation": "她留下《悲愤诗》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q049-1",
     "stem": "燕然勒石与谁有关？",
     "options": [
-      "窦宪",
-      "卫青",
       "霍去病",
-      "班超"
+      "班超",
+      "窦宪",
+      "卫青"
     ],
     "answerIndex": 0,
-    "explanation": "窦宪登燕然山刻石记功。"
+    "explanation": "窦宪登燕然山刻石记功。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q049-2",
     "stem": "窦宪大破的对象是？",
     "options": [
-      "北匈奴",
-      "南越",
       "羌人",
-      "鲜卑"
+      "鲜卑",
+      "北匈奴",
+      "南越"
     ],
-    "answerIndex": 0,
-    "explanation": "窦宪大破北匈奴。"
+    "answerIndex": 2,
+    "explanation": "窦宪大破北匈奴。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q049-3",
     "stem": "燕然勒石发生在哪一年？",
     "options": [
+      "383年",
       "89年",
       "前119年",
-      "208年",
-      "383年"
+      "208年"
     ],
     "answerIndex": 0,
-    "explanation": "公元89年。"
+    "explanation": "公元89年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q050-1",
     "stem": "张骞出使西域时被谁扣留？",
     "options": [
-      "匈奴",
-      "羌人",
       "大秦",
-      "安息"
+      "安息",
+      "匈奴",
+      "羌人"
     ],
-    "answerIndex": 0,
-    "explanation": "张骞被匈奴扣留十余年。"
+    "answerIndex": 1,
+    "explanation": "张骞被匈奴扣留十余年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q050-2",
@@ -1784,32 +2080,38 @@
       "燕然勒石",
       "和亲"
     ],
-    "answerIndex": 0,
-    "explanation": "史称凿空西域。"
+    "answerIndex": 2,
+    "explanation": "史称凿空西域。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q050-3",
     "stem": "张骞出使奠定了什么基础？",
     "options": [
-      "丝绸之路",
       "长城",
       "科举制",
-      "郡县制"
+      "郡县制",
+      "丝绸之路"
     ],
     "answerIndex": 0,
-    "explanation": "为丝绸之路奠基。"
+    "explanation": "为丝绸之路奠基。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q051-1",
     "stem": "周亚夫平定的叛乱是？",
     "options": [
-      "七国之乱",
-      "三监之乱",
       "安史之乱",
-      "三藩之乱"
+      "三藩之乱",
+      "七国之乱",
+      "三监之乱"
     ],
-    "answerIndex": 0,
-    "explanation": "周亚夫平定七国之乱。"
+    "answerIndex": 2,
+    "explanation": "周亚夫平定七国之乱。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q051-2",
@@ -1821,19 +2123,23 @@
       "善于逢迎"
     ],
     "answerIndex": 0,
-    "explanation": "体现治军严明。"
+    "explanation": "体现治军严明。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q051-3",
     "stem": "周亚夫平叛的策略是？",
     "options": [
-      "坚壁断粮，以梁疲敌",
-      "速攻长安",
       "投降叛军",
-      "议和了事"
+      "议和了事",
+      "坚壁断粮，以梁疲敌",
+      "速攻长安"
     ],
-    "answerIndex": 0,
-    "explanation": "他坚壁断粮、以梁疲敌。"
+    "answerIndex": 2,
+    "explanation": "他坚壁断粮、以梁疲敌。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q052-1",
@@ -1844,80 +2150,94 @@
       "资治通鉴",
       "三国志"
     ],
-    "answerIndex": 0,
-    "explanation": "班昭续成《汉书》。"
+    "answerIndex": 3,
+    "explanation": "班昭续成《汉书》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q052-2",
     "stem": "班昭的兄长是谁？",
     "options": [
+      "司马光",
       "班固",
       "班超",
-      "司马迁",
-      "司马光"
+      "司马迁"
     ],
-    "answerIndex": 0,
-    "explanation": "班固是她的兄长。"
+    "answerIndex": 2,
+    "explanation": "班固是她的兄长。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q052-3",
     "stem": "评价《女诫》应？",
     "options": [
-      "结合时代背景辨析",
       "全盘照搬",
       "完全无视",
-      "只信传说"
+      "只信传说",
+      "结合时代背景辨析"
     ],
-    "answerIndex": 0,
-    "explanation": "应结合时代背景辨析。"
+    "answerIndex": 1,
+    "explanation": "应结合时代背景辨析。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q053-1",
     "stem": "官渡之战曹操的对手是？",
     "options": [
-      "袁绍",
-      "刘备",
       "孙权",
-      "吕布"
+      "吕布",
+      "袁绍",
+      "刘备"
     ],
-    "answerIndex": 0,
-    "explanation": "官渡之战曹操对袁绍。"
+    "answerIndex": 2,
+    "explanation": "官渡之战曹操对袁绍。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q053-2",
     "stem": "曹操奇袭的地点是？",
     "options": [
-      "乌巢",
-      "赤壁",
       "官渡",
-      "邺城"
+      "邺城",
+      "乌巢",
+      "赤壁"
     ],
-    "answerIndex": 0,
-    "explanation": "曹操奇袭乌巢粮仓。"
+    "answerIndex": 3,
+    "explanation": "曹操奇袭乌巢粮仓。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q053-3",
     "stem": "官渡之战的影响是？",
     "options": [
-      "奠定统一北方基础",
-      "三国鼎立形成",
       "西汉建立",
-      "唐朝统一"
+      "唐朝统一",
+      "奠定统一北方基础",
+      "三国鼎立形成"
     ],
-    "answerIndex": 0,
-    "explanation": "奠定曹操统一北方基础。"
+    "answerIndex": 1,
+    "explanation": "奠定曹操统一北方基础。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q054-1",
     "stem": "赤壁之战中黄盖献上什么计？",
     "options": [
-      "诈降火攻",
-      "空城计",
       "反间计",
-      "围魏救赵"
+      "围魏救赵",
+      "诈降火攻",
+      "空城计"
     ],
-    "answerIndex": 0,
-    "explanation": "黄盖诈降火攻。"
+    "answerIndex": 3,
+    "explanation": "黄盖诈降火攻。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q054-2",
@@ -1928,20 +2248,24 @@
       "汉军 vs 匈奴",
       "唐军 vs 突厥"
     ],
-    "answerIndex": 0,
-    "explanation": "孙刘联军对曹军。"
+    "answerIndex": 2,
+    "explanation": "孙刘联军对曹军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q054-3",
     "stem": "赤壁之战的影响是？",
     "options": [
+      "隋统一",
       "三国鼎立基础",
       "秦统一",
-      "西汉建立",
-      "隋统一"
+      "西汉建立"
     ],
-    "answerIndex": 0,
-    "explanation": "奠定三国鼎立基础。"
+    "answerIndex": 3,
+    "explanation": "奠定三国鼎立基础。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q055-1",
@@ -1953,19 +2277,23 @@
       "资治通鉴"
     ],
     "answerIndex": 0,
-    "explanation": "貂蝉是《三国演义》中的文学形象。"
+    "explanation": "貂蝉是《三国演义》中的文学形象。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q055-2",
     "stem": "传说貂蝉用何计离间董卓吕布？",
     "options": [
+      "美人计（史实）",
       "连环计",
       "空城计",
-      "苦肉计",
-      "美人计（史实）"
+      "苦肉计"
     ],
-    "answerIndex": 0,
-    "explanation": "传说用连环计。"
+    "answerIndex": 2,
+    "explanation": "传说用连环计。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q055-3",
@@ -1977,7 +2305,9 @@
       "汉代女将"
     ],
     "answerIndex": 0,
-    "explanation": "她是文学形象。"
+    "explanation": "她是文学形象。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q056-1",
@@ -1988,8 +2318,10 @@
       "远交近攻",
       "休养生息"
     ],
-    "answerIndex": 0,
-    "explanation": "隆中对。"
+    "answerIndex": 1,
+    "explanation": "隆中对。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q056-2",
@@ -2000,56 +2332,66 @@
       "袁绍",
       "吕布"
     ],
-    "answerIndex": 0,
-    "explanation": "主要对手是司马懿。"
+    "answerIndex": 2,
+    "explanation": "主要对手是司马懿。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q056-3",
     "stem": "诸葛亮病逝于？",
     "options": [
-      "五丈原",
-      "赤壁",
       "长平",
-      "成都"
+      "成都",
+      "五丈原",
+      "赤壁"
     ],
     "answerIndex": 0,
-    "explanation": "病逝五丈原。"
+    "explanation": "病逝五丈原。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q057-1",
     "stem": "荀灌娘生活在哪个时期？",
     "options": [
-      "西晋末年",
       "西汉初年",
       "唐朝中期",
-      "南宋末年"
+      "南宋末年",
+      "西晋末年"
     ],
-    "answerIndex": 0,
-    "explanation": "西晋末年。"
+    "answerIndex": 2,
+    "explanation": "西晋末年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q057-2",
     "stem": "她突围求援是为了？",
     "options": [
-      "解宛城之围",
-      "参加科举",
       "出使西域",
-      "寻找父亲"
+      "寻找父亲",
+      "解宛城之围",
+      "参加科举"
     ],
-    "answerIndex": 0,
-    "explanation": "为宛城求援。"
+    "answerIndex": 1,
+    "explanation": "为宛城求援。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q057-3",
     "stem": "她的故事体现什么？",
     "options": [
-      "少年也能担当",
       "女子不能参战",
       "战争与少年无关",
-      "读书无用"
+      "读书无用",
+      "少年也能担当"
     ],
-    "answerIndex": 0,
-    "explanation": "体现少年担当。"
+    "answerIndex": 3,
+    "explanation": "体现少年担当。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q058-1",
@@ -2060,44 +2402,52 @@
       "岳家军",
       "玄甲军"
     ],
-    "answerIndex": 0,
-    "explanation": "东晋精锐称北府兵。"
+    "answerIndex": 2,
+    "explanation": "东晋精锐称北府兵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q058-2",
     "stem": "淝水之战前秦君主是？",
     "options": [
+      "拓跋珪",
       "苻坚",
       "石勒",
-      "刘裕",
-      "拓跋珪"
+      "刘裕"
     ],
-    "answerIndex": 0,
-    "explanation": "前秦君主苻坚。"
+    "answerIndex": 1,
+    "explanation": "前秦君主苻坚。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q058-3",
     "stem": "淝水之战的结果？",
     "options": [
-      "东晋以少胜多",
       "前秦统一全国",
       "西晋复国",
-      "南北朝结束"
+      "南北朝结束",
+      "东晋以少胜多"
     ],
-    "answerIndex": 0,
-    "explanation": "东晋以少胜多。"
+    "answerIndex": 3,
+    "explanation": "东晋以少胜多。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q059-1",
     "stem": "谢道韫咏雪的名句是？",
     "options": [
+      "风声鹤唳",
       "未若柳絮因风起",
       "一鼓作气",
-      "破釜沉舟",
-      "风声鹤唳"
+      "破釜沉舟"
     ],
     "answerIndex": 0,
-    "explanation": "未若柳絮因风起。"
+    "explanation": "未若柳絮因风起。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q059-2",
@@ -2108,80 +2458,94 @@
       "逃离不管家人",
       "写诗但不行动"
     ],
-    "answerIndex": 0,
-    "explanation": "她持刀杀敌保护家人。"
+    "answerIndex": 2,
+    "explanation": "她持刀杀敌保护家人。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q059-3",
     "stem": "谢道韫的形象特点是？",
     "options": [
-      "才情与胆识兼备",
-      "只懂诗文",
       "只会打仗",
-      "胆小怕事"
+      "胆小怕事",
+      "才情与胆识兼备",
+      "只懂诗文"
     ],
     "answerIndex": 0,
-    "explanation": "才情与胆识兼备。"
+    "explanation": "才情与胆识兼备。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q060-1",
     "stem": "与祖逖有关的成语是？",
     "options": [
-      "闻鸡起舞",
       "卧薪尝胆",
       "退避三舍",
-      "纸上谈兵"
+      "纸上谈兵",
+      "闻鸡起舞"
     ],
-    "answerIndex": 0,
-    "explanation": "闻鸡起舞。"
+    "answerIndex": 1,
+    "explanation": "闻鸡起舞。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q060-2",
     "stem": "祖逖北伐时立誓的典故是？",
     "options": [
+      "燕然勒石",
       "中流击楫",
       "破釜沉舟",
-      "封狼居胥",
-      "燕然勒石"
+      "封狼居胥"
     ],
-    "answerIndex": 0,
-    "explanation": "中流击楫。"
+    "answerIndex": 2,
+    "explanation": "中流击楫。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q060-3",
     "stem": "祖逖北伐的结果？",
     "options": [
-      "收复河南失地",
-      "统一全国",
       "建立唐朝",
-      "灭掉前秦"
+      "灭掉前秦",
+      "收复河南失地",
+      "统一全国"
     ],
     "answerIndex": 0,
-    "explanation": "收复黄河以南失地。"
+    "explanation": "收复黄河以南失地。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q061-1",
     "stem": "花木兰出自哪部作品？",
     "options": [
+      "西游记",
       "木兰诗",
       "史记",
-      "三国演义",
-      "西游记"
+      "三国演义"
     ],
-    "answerIndex": 0,
-    "explanation": "出自北朝民歌《木兰诗》。"
+    "answerIndex": 3,
+    "explanation": "出自北朝民歌《木兰诗》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q061-2",
     "stem": "花木兰从军的原因是？",
     "options": [
-      "替父从军",
-      "建功封侯",
       "被迫为奴",
-      "出游狩猎"
+      "出游狩猎",
+      "替父从军",
+      "建功封侯"
     ],
     "answerIndex": 0,
-    "explanation": "替父从军。"
+    "explanation": "替父从军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q061-3",
@@ -2192,8 +2556,10 @@
       "唐代诗人",
       "汉代公主"
     ],
-    "answerIndex": 0,
-    "explanation": "她是民歌中的文学形象。"
+    "answerIndex": 2,
+    "explanation": "她是民歌中的文学形象。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q062-1",
@@ -2204,272 +2570,318 @@
       "中原",
       "西域"
     ],
-    "answerIndex": 0,
-    "explanation": "冼夫人是岭南女首领。"
+    "answerIndex": 3,
+    "explanation": "冼夫人是岭南女首领。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q062-2",
     "stem": "冼夫人获得的封号是？",
     "options": [
-      "谯国夫人",
       "长乐公主",
       "平阳公主",
-      "文成公主"
+      "文成公主",
+      "谯国夫人"
     ],
-    "answerIndex": 0,
-    "explanation": "史称谯国夫人。"
+    "answerIndex": 2,
+    "explanation": "史称谯国夫人。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q062-3",
     "stem": "冼夫人的历史贡献是？",
     "options": [
+      "出使西域",
       "维护岭南稳定",
       "统一六国",
-      "北击匈奴",
-      "出使西域"
+      "北击匈奴"
     ],
     "answerIndex": 0,
-    "explanation": "维护岭南稳定，助隋统一。"
+    "explanation": "维护岭南稳定，助隋统一。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q063-1",
     "stem": "隋文帝是谁？",
     "options": [
-      "杨坚",
-      "杨广",
       "李渊",
-      "李世民"
+      "李世民",
+      "杨坚",
+      "杨广"
     ],
-    "answerIndex": 0,
-    "explanation": "隋文帝是杨坚。"
+    "answerIndex": 3,
+    "explanation": "隋文帝是杨坚。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q063-2",
     "stem": "隋灭陈完成统一是在？",
     "options": [
-      "589年",
       "221年",
       "1046年",
-      "960年"
+      "960年",
+      "589年"
     ],
-    "answerIndex": 0,
-    "explanation": "589年隋灭陈。"
+    "answerIndex": 2,
+    "explanation": "589年隋灭陈。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q063-3",
     "stem": "隋朝创立的制度雏形是？",
     "options": [
-      "科举制",
-      "郡县制",
       "分封制",
-      "行省制"
+      "行省制",
+      "科举制",
+      "郡县制"
     ],
-    "answerIndex": 0,
-    "explanation": "隋朝创立科举制雏形。"
+    "answerIndex": 3,
+    "explanation": "隋朝创立科举制雏形。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q064-1",
     "stem": "虎牢关之战李世民大破谁？",
     "options": [
+      "朱棣",
       "窦建德",
       "袁绍",
-      "苻坚",
-      "朱棣"
+      "苻坚"
     ],
-    "answerIndex": 0,
-    "explanation": "李世民大破窦建德援军。"
+    "answerIndex": 2,
+    "explanation": "李世民大破窦建德援军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q064-2",
     "stem": "李世民开创的治世是？",
     "options": [
+      "康乾盛世",
       "贞观之治",
       "开元盛世",
-      "文景之治",
-      "康乾盛世"
+      "文景之治"
     ],
     "answerIndex": 0,
-    "explanation": "贞观之治。"
+    "explanation": "贞观之治。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q064-3",
     "stem": "唐太宗被各族尊称为？",
     "options": [
-      "天可汗",
-      "成吉思汗",
       "大汗",
-      "皇帝"
+      "皇帝",
+      "天可汗",
+      "成吉思汗"
     ],
-    "answerIndex": 0,
-    "explanation": "被尊为天可汗。"
+    "answerIndex": 3,
+    "explanation": "被尊为天可汗。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q065-1",
     "stem": "平阳公主组建的军队称？",
     "options": [
+      "岳家军",
       "娘子军",
       "北府兵",
-      "戚家军",
-      "岳家军"
+      "戚家军"
     ],
     "answerIndex": 0,
-    "explanation": "娘子军。"
+    "explanation": "娘子军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q065-2",
     "stem": "平阳公主的身份是？",
     "options": [
+      "刘邦之女",
       "李渊之女",
       "李世民之女",
-      "武则天之女",
-      "刘邦之女"
+      "武则天之女"
     ],
-    "answerIndex": 0,
-    "explanation": "她是李渊之女。"
+    "answerIndex": 3,
+    "explanation": "她是李渊之女。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q065-3",
     "stem": "她去世后的安葬方式是？",
     "options": [
-      "军礼",
       "平民礼",
       "和亲礼",
-      "祭祀礼"
+      "祭祀礼",
+      "军礼"
     ],
     "answerIndex": 0,
-    "explanation": "以军礼安葬。"
+    "explanation": "以军礼安葬。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q066-1",
     "stem": "武则天是中国历史上第几位女皇帝？",
     "options": [
-      "唯一一位",
       "第一位之一",
       "第二位",
-      "第三位"
+      "第三位",
+      "唯一一位"
     ],
-    "answerIndex": 0,
-    "explanation": "她是中国历史上唯一女皇帝。"
+    "answerIndex": 3,
+    "explanation": "她是中国历史上唯一女皇帝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q066-2",
     "stem": "武则天改国号为？",
     "options": [
+      "隋",
       "周",
       "唐",
-      "汉",
-      "隋"
+      "汉"
     ],
-    "answerIndex": 0,
-    "explanation": "改国号为周。"
+    "answerIndex": 1,
+    "explanation": "改国号为周。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q066-3",
     "stem": "武则天重视什么制度？",
     "options": [
-      "科举",
       "分封",
       "世袭",
-      "禅让"
+      "禅让",
+      "科举"
     ],
     "answerIndex": 0,
-    "explanation": "她发展科举、重用人才。"
+    "explanation": "她发展科举、重用人才。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q067-1",
     "stem": "'羞花'指的是哪位美女？",
     "options": [
+      "貂蝉",
       "杨玉环",
       "西施",
-      "王昭君",
-      "貂蝉"
+      "王昭君"
     ],
-    "answerIndex": 0,
-    "explanation": "羞花指杨玉环。"
+    "answerIndex": 2,
+    "explanation": "羞花指杨玉环。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q067-2",
     "stem": "杨玉环是哪个皇帝的贵妃？",
     "options": [
+      "隋文帝",
       "唐玄宗",
       "唐太宗",
-      "唐高祖",
-      "隋文帝"
+      "唐高祖"
     ],
-    "answerIndex": 0,
-    "explanation": "她是唐玄宗贵妃。"
+    "answerIndex": 1,
+    "explanation": "她是唐玄宗贵妃。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q067-3",
     "stem": "关于杨玉环与安史之乱，正确的态度是？",
     "options": [
+      "只听传说",
       "不简单归因于个人",
       "全部归咎于她",
-      "与她完全无关",
-      "只听传说"
+      "与她完全无关"
     ],
-    "answerIndex": 0,
-    "explanation": "王朝兴亡原因复杂，不应简单归因。"
+    "answerIndex": 2,
+    "explanation": "王朝兴亡原因复杂，不应简单归因。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q068-1",
     "stem": "文成公主远嫁到哪里？",
     "options": [
-      "吐蕃",
       "匈奴",
       "突厥",
-      "南诏"
+      "南诏",
+      "吐蕃"
     ],
-    "answerIndex": 0,
-    "explanation": "文成公主远嫁吐蕃。"
+    "answerIndex": 3,
+    "explanation": "文成公主远嫁吐蕃。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q068-2",
     "stem": "文成公主入藏发生在哪位皇帝时期？",
     "options": [
+      "隋文帝",
       "唐太宗",
       "唐玄宗",
-      "唐高宗",
-      "隋文帝"
+      "唐高宗"
     ],
     "answerIndex": 0,
-    "explanation": "唐太宗时期。"
+    "explanation": "唐太宗时期。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q068-3",
     "stem": "文成公主入藏的历史作用是？",
     "options": [
+      "建立元朝",
       "促进汉藏交流",
       "统一六国",
-      "灭掉突厥",
-      "建立元朝"
+      "灭掉突厥"
     ],
-    "answerIndex": 0,
-    "explanation": "促进汉藏交流。"
+    "answerIndex": 1,
+    "explanation": "促进汉藏交流。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q069-1",
     "stem": "冯太后生活在哪个朝代？",
     "options": [
-      "北魏",
       "东汉",
       "唐朝",
-      "明朝"
+      "明朝",
+      "北魏"
     ],
     "answerIndex": 0,
-    "explanation": "冯太后是北魏政治家。"
+    "explanation": "冯太后是北魏政治家。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q069-2",
     "stem": "冯太后推行的重要制度是？",
     "options": [
-      "均田制",
       "科举制",
       "行省制",
-      "郡县制"
+      "郡县制",
+      "均田制"
     ],
-    "answerIndex": 0,
-    "explanation": "推行均田制、三长制。"
+    "answerIndex": 1,
+    "explanation": "推行均田制、三长制。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q069-3",
@@ -2481,91 +2893,107 @@
       "女商人"
     ],
     "answerIndex": 0,
-    "explanation": "她是杰出的女政治家。"
+    "explanation": "她是杰出的女政治家。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q070-1",
     "stem": "陈庆之率领的军队称？",
     "options": [
+      "娘子军",
       "白袍军",
       "北府兵",
-      "玄甲军",
-      "娘子军"
+      "玄甲军"
     ],
-    "answerIndex": 0,
-    "explanation": "七千白袍军。"
+    "answerIndex": 3,
+    "explanation": "七千白袍军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q070-2",
     "stem": "白袍北伐发生在哪一年？",
     "options": [
-      "529年",
-      "589年",
       "208年",
-      "383年"
+      "383年",
+      "529年",
+      "589年"
     ],
-    "answerIndex": 0,
-    "explanation": "529年。"
+    "answerIndex": 1,
+    "explanation": "529年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q070-3",
     "stem": "陈庆之北伐的战绩是？",
     "options": [
-      "四十七战全胜",
       "屡战屡败",
       "只守不攻",
-      "投降敌军"
+      "投降敌军",
+      "四十七战全胜"
     ],
-    "answerIndex": 0,
-    "explanation": "四十七战全胜，攻入洛阳。"
+    "answerIndex": 2,
+    "explanation": "四十七战全胜，攻入洛阳。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q071-1",
     "stem": "郭子仪平定的是什么叛乱？",
     "options": [
+      "黄巾起义",
       "安史之乱",
       "七国之乱",
-      "三监之乱",
-      "黄巾起义"
+      "三监之乱"
     ],
-    "answerIndex": 0,
-    "explanation": "郭子仪参与平定安史之乱。"
+    "answerIndex": 1,
+    "explanation": "郭子仪参与平定安史之乱。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q071-2",
     "stem": "郭子仪的著名事迹是？",
     "options": [
+      "封狼居胥",
       "单骑退回纥",
       "破釜沉舟",
-      "退避三舍",
-      "封狼居胥"
+      "退避三舍"
     ],
-    "answerIndex": 0,
-    "explanation": "单骑退回纥。"
+    "answerIndex": 2,
+    "explanation": "单骑退回纥。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q071-3",
     "stem": "安史之乱的影响是？",
     "options": [
-      "唐朝由盛转衰",
       "唐朝建立",
       "隋朝统一",
-      "宋朝建立"
+      "宋朝建立",
+      "唐朝由盛转衰"
     ],
-    "answerIndex": 0,
-    "explanation": "唐朝由盛转衰。"
+    "answerIndex": 1,
+    "explanation": "唐朝由盛转衰。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q072-1",
     "stem": "李靖灭东突厥的著名战法是？",
     "options": [
-      "雪夜奔袭阴山",
       "背水一战",
       "火攻连环船",
-      "围魏救赵"
+      "围魏救赵",
+      "雪夜奔袭阴山"
     ],
     "answerIndex": 0,
-    "explanation": "雪夜奔袭阴山。"
+    "explanation": "雪夜奔袭阴山。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q072-2",
@@ -2576,56 +3004,66 @@
       "阿骨打",
       "铁木真"
     ],
-    "answerIndex": 0,
-    "explanation": "俘颉利可汗。"
+    "answerIndex": 1,
+    "explanation": "俘颉利可汗。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q072-3",
     "stem": "唐太宗因此被尊为？",
     "options": [
-      "天可汗",
       "成吉思汗",
       "大汗",
-      "可汗"
+      "可汗",
+      "天可汗"
     ],
-    "answerIndex": 0,
-    "explanation": "被尊为天可汗。"
+    "answerIndex": 3,
+    "explanation": "被尊为天可汗。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q073-1",
     "stem": "柴荣的庙号是？",
     "options": [
-      "周世宗",
       "周太祖",
       "周太宗",
-      "周高宗"
+      "周高宗",
+      "周世宗"
     ],
-    "answerIndex": 0,
-    "explanation": "柴荣是后周世宗。"
+    "answerIndex": 2,
+    "explanation": "柴荣是后周世宗。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q073-2",
     "stem": "高平之战柴荣击退的是？",
     "options": [
-      "北汉契丹联军",
       "秦军",
       "楚军",
-      "金军"
+      "金军",
+      "北汉契丹联军"
     ],
     "answerIndex": 0,
-    "explanation": "击退北汉契丹联军。"
+    "explanation": "击退北汉契丹联军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q073-3",
     "stem": "柴荣的历史作用是？",
     "options": [
-      "为北宋统一奠基",
       "建立唐朝",
       "统一六国",
-      "建立明朝"
+      "建立明朝",
+      "为北宋统一奠基"
     ],
-    "answerIndex": 0,
-    "explanation": "为北宋统一奠定基础。"
+    "answerIndex": 3,
+    "explanation": "为北宋统一奠定基础。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q074-1",
@@ -2636,116 +3074,136 @@
       "靖难之役",
       "玄武门之变"
     ],
-    "answerIndex": 0,
-    "explanation": "陈桥兵变黄袍加身。"
+    "answerIndex": 1,
+    "explanation": "陈桥兵变黄袍加身。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q074-2",
     "stem": "赵匡胤为加强兵权采取了什么？",
     "options": [
-      "杯酒释兵权",
       "焚书坑儒",
       "胡服骑射",
-      "郡县制"
+      "郡县制",
+      "杯酒释兵权"
     ],
-    "answerIndex": 0,
-    "explanation": "杯酒释兵权。"
+    "answerIndex": 2,
+    "explanation": "杯酒释兵权。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q074-3",
     "stem": "北宋建立时间是？",
     "options": [
+      "221年",
       "960年",
       "618年",
-      "1368年",
-      "221年"
+      "1368年"
     ],
-    "answerIndex": 0,
-    "explanation": "960年。"
+    "answerIndex": 3,
+    "explanation": "960年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q075-1",
     "stem": "杨业的著名战役是？",
     "options": [
-      "雁门关之战",
-      "赤壁之战",
       "淝水之战",
-      "长平之战"
+      "长平之战",
+      "雁门关之战",
+      "赤壁之战"
     ],
     "answerIndex": 0,
-    "explanation": "雁门关之战。"
+    "explanation": "雁门关之战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q075-2",
     "stem": "杨业的结局是？",
     "options": [
-      "被俘绝食殉国",
       "胜利凯旋",
       "投降辽国",
-      "寿终正寝"
+      "寿终正寝",
+      "被俘绝食殉国"
     ],
-    "answerIndex": 0,
-    "explanation": "雍熙北伐中被俘殉国。"
+    "answerIndex": 2,
+    "explanation": "雍熙北伐中被俘殉国。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q075-3",
     "stem": "杨家将与杨业的关系是？",
     "options": [
+      "他的别名",
       "以他为原型",
       "完全虚构无关",
-      "写他的传记",
-      "他的别名"
+      "写他的传记"
     ],
-    "answerIndex": 0,
-    "explanation": "杨家将故事以他为原型。"
+    "answerIndex": 1,
+    "explanation": "杨家将故事以他为原型。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q076-1",
     "stem": "李清照的号是？",
     "options": [
+      "香山居士",
       "易安居士",
       "东坡居士",
-      "青莲居士",
-      "香山居士"
+      "青莲居士"
     ],
-    "answerIndex": 0,
-    "explanation": "号易安居士。"
+    "answerIndex": 3,
+    "explanation": "号易安居士。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q076-2",
     "stem": "李清照南渡后词风变化是？",
     "options": [
-      "多写家国之痛",
       "更加轻快",
       "完全停止创作",
-      "专写边塞"
+      "专写边塞",
+      "多写家国之痛"
     ],
-    "answerIndex": 0,
-    "explanation": "南渡后多写家国之痛。"
+    "answerIndex": 1,
+    "explanation": "南渡后多写家国之痛。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q076-3",
     "stem": "李清照的主要成就是？",
     "options": [
-      "词作",
       "兵法",
       "绘画",
-      "外交"
+      "外交",
+      "词作"
     ],
     "answerIndex": 0,
-    "explanation": "她是著名词人。"
+    "explanation": "她是著名词人。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q077-1",
     "stem": "梁红玉在黄天荡之战中做了什么？",
     "options": [
-      "亲擂战鼓",
       "率骑兵冲锋",
       "议和谈判",
-      "修筑城墙"
+      "修筑城墙",
+      "亲擂战鼓"
     ],
-    "answerIndex": 0,
-    "explanation": "她亲自擂鼓助战。"
+    "answerIndex": 2,
+    "explanation": "她亲自擂鼓助战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q077-2",
@@ -2757,55 +3215,65 @@
       "虞允文"
     ],
     "answerIndex": 0,
-    "explanation": "丈夫是韩世忠。"
+    "explanation": "丈夫是韩世忠。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q077-3",
     "stem": "黄天荡之战的历史意义是？",
     "options": [
-      "遏制金军南下",
       "灭掉金国",
       "统一南宋",
-      "建立北宋"
+      "建立北宋",
+      "遏制金军南下"
     ],
-    "answerIndex": 0,
-    "explanation": "金人不再轻易下江南。"
+    "answerIndex": 2,
+    "explanation": "金人不再轻易下江南。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q078-1",
     "stem": "杨妙真属于哪支队伍？",
     "options": [
-      "红袄军",
       "岳家军",
       "戚家军",
-      "北府兵"
+      "北府兵",
+      "红袄军"
     ],
-    "answerIndex": 0,
-    "explanation": "她是红袄军将领。"
+    "answerIndex": 3,
+    "explanation": "她是红袄军将领。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q078-2",
     "stem": "杨妙真擅长的武器是？",
     "options": [
+      "大刀",
       "梨花枪",
       "铁鞭",
-      "弓箭",
-      "大刀"
+      "弓箭"
     ],
-    "answerIndex": 0,
-    "explanation": "传说她善使梨花枪。"
+    "answerIndex": 2,
+    "explanation": "传说她善使梨花枪。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q078-3",
     "stem": "杨妙真生活在什么时期？",
     "options": [
-      "金末",
-      "唐初",
       "西汉",
-      "明末"
+      "明末",
+      "金末",
+      "唐初"
     ],
     "answerIndex": 0,
-    "explanation": "金末时期。"
+    "explanation": "金末时期。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q079-1",
@@ -2816,20 +3284,24 @@
       "忽必烈",
       "努尔哈赤"
     ],
-    "answerIndex": 0,
-    "explanation": "成吉思汗原名铁木真。"
+    "answerIndex": 2,
+    "explanation": "成吉思汗原名铁木真。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q079-2",
     "stem": "野狐岭之战蒙古军击败的是？",
     "options": [
-      "金军",
-      "宋军",
       "秦军",
-      "唐军"
+      "唐军",
+      "金军",
+      "宋军"
     ],
-    "answerIndex": 0,
-    "explanation": "蒙古骑兵大破金军。"
+    "answerIndex": 1,
+    "explanation": "蒙古骑兵大破金军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q079-3",
@@ -2840,128 +3312,150 @@
       "明朝开国皇帝",
       "清朝皇帝"
     ],
-    "answerIndex": 0,
-    "explanation": "他统一蒙古，建立大蒙古国。"
+    "answerIndex": 3,
+    "explanation": "他统一蒙古，建立大蒙古国。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q080-1",
     "stem": "文天祥的名句是？",
     "options": [
-      "人生自古谁无死，留取丹心照汗青",
       "先天下之忧而忧",
       "破釜沉舟",
-      "卧薪尝胆"
+      "卧薪尝胆",
+      "人生自古谁无死，留取丹心照汗青"
     ],
-    "answerIndex": 0,
-    "explanation": "出自《过零丁洋》。"
+    "answerIndex": 1,
+    "explanation": "出自《过零丁洋》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q080-2",
     "stem": "文天祥生活在哪个时期？",
     "options": [
-      "南宋末年",
       "北宋初年",
       "唐朝末年",
-      "明朝末年"
+      "明朝末年",
+      "南宋末年"
     ],
-    "answerIndex": 0,
-    "explanation": "南宋末年。"
+    "answerIndex": 3,
+    "explanation": "南宋末年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q080-3",
     "stem": "文天祥被俘后的选择是？",
     "options": [
-      "拒不降元",
-      "投降元朝",
       "逃往海外",
-      "出家为僧"
+      "出家为僧",
+      "拒不降元",
+      "投降元朝"
     ],
-    "answerIndex": 0,
-    "explanation": "他拒不降元，从容就义。"
+    "answerIndex": 1,
+    "explanation": "他拒不降元，从容就义。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q081-1",
     "stem": "朱元璋称帝建立明朝是在？",
     "options": [
-      "1368年",
-      "960年",
       "618年",
-      "1644年"
+      "1644年",
+      "1368年",
+      "960年"
     ],
-    "answerIndex": 0,
-    "explanation": "1368年。"
+    "answerIndex": 2,
+    "explanation": "1368年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q081-2",
     "stem": "鄱阳湖之战的对手是？",
     "options": [
+      "李自成",
       "陈友谅",
       "张士诚",
-      "元顺帝",
-      "李自成"
+      "元顺帝"
     ],
     "answerIndex": 0,
-    "explanation": "对手是陈友谅。"
+    "explanation": "对手是陈友谅。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q081-3",
     "stem": "朱元璋的年号是？",
     "options": [
+      "永乐",
       "洪武",
       "贞观",
-      "康熙",
-      "永乐"
+      "康熙"
     ],
-    "answerIndex": 0,
-    "explanation": "年号洪武。"
+    "answerIndex": 2,
+    "explanation": "年号洪武。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q082-1",
     "stem": "马皇后是谁的妻子？",
     "options": [
-      "朱元璋",
       "朱棣",
       "康熙",
-      "乾隆"
+      "乾隆",
+      "朱元璋"
     ],
-    "answerIndex": 0,
-    "explanation": "马皇后是朱元璋之妻。"
+    "answerIndex": 1,
+    "explanation": "马皇后是朱元璋之妻。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q082-2",
     "stem": "马皇后的谥号是？",
     "options": [
+      "长孙皇后",
       "孝慈高皇后",
       "文成皇后",
-      "则天皇后",
-      "长孙皇后"
+      "则天皇后"
     ],
     "answerIndex": 0,
-    "explanation": "孝慈高皇后。"
+    "explanation": "孝慈高皇后。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q082-3",
     "stem": "马皇后的历史形象是？",
     "options": [
-      "贤德仁厚",
       "专权乱政",
       "好战喜功",
-      "不问世事"
+      "不问世事",
+      "贤德仁厚"
     ],
-    "answerIndex": 0,
-    "explanation": "史称贤德仁厚。"
+    "answerIndex": 1,
+    "explanation": "史称贤德仁厚。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q083-1",
     "stem": "朱棣通过什么战争即位？",
     "options": [
-      "靖难之役",
       "安史之乱",
       "三藩之乱",
-      "玄武门之变"
+      "玄武门之变",
+      "靖难之役"
     ],
     "answerIndex": 0,
-    "explanation": "靖难之役。"
+    "explanation": "靖难之役。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q083-2",
@@ -2972,32 +3466,38 @@
       "西安",
       "洛阳"
     ],
-    "answerIndex": 0,
-    "explanation": "迁都北京。"
+    "answerIndex": 3,
+    "explanation": "迁都北京。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q083-3",
     "stem": "明成祖时期编纂的大型类书是？",
     "options": [
+      "四库全书",
       "永乐大典",
       "史记",
-      "资治通鉴",
-      "四库全书"
+      "资治通鉴"
     ],
     "answerIndex": 0,
-    "explanation": "《永乐大典》。"
+    "explanation": "《永乐大典》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q084-1",
     "stem": "北京保卫战发生在哪一年？",
     "options": [
-      "1449年",
-      "1644年",
       "1368年",
-      "208年"
+      "208年",
+      "1449年",
+      "1644年"
     ],
-    "answerIndex": 0,
-    "explanation": "1449年。"
+    "answerIndex": 3,
+    "explanation": "1449年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q084-2",
@@ -3008,20 +3508,24 @@
       "太祖",
       "成祖"
     ],
-    "answerIndex": 0,
-    "explanation": "拥立景帝。"
+    "answerIndex": 1,
+    "explanation": "拥立景帝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q084-3",
     "stem": "于谦的历史功绩是？",
     "options": [
-      "保卫北京",
       "统一六国",
       "灭掉元朝",
-      "下西洋"
+      "下西洋",
+      "保卫北京"
     ],
     "answerIndex": 0,
-    "explanation": "组织北京保卫战。"
+    "explanation": "组织北京保卫战。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q085-1",
@@ -3032,32 +3536,38 @@
       "北府兵",
       "玄甲军"
     ],
-    "answerIndex": 0,
-    "explanation": "戚家军。"
+    "answerIndex": 1,
+    "explanation": "戚家军。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q085-2",
     "stem": "戚继光创立的阵法是？",
     "options": [
+      "锥形阵",
       "鸳鸯阵",
       "八卦阵",
-      "雁行阵",
-      "锥形阵"
+      "雁行阵"
     ],
-    "answerIndex": 0,
-    "explanation": "鸳鸯阵。"
+    "answerIndex": 2,
+    "explanation": "鸳鸯阵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q085-3",
     "stem": "戚继光主要抗击的对象是？",
     "options": [
-      "倭寇",
       "匈奴",
       "金军",
-      "元军"
+      "元军",
+      "倭寇"
     ],
-    "answerIndex": 0,
-    "explanation": "东南沿海倭寇。"
+    "answerIndex": 3,
+    "explanation": "东南沿海倭寇。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q086-1",
@@ -3068,44 +3578,52 @@
       "娘子军",
       "岳家军"
     ],
-    "answerIndex": 0,
-    "explanation": "白杆兵。"
+    "answerIndex": 2,
+    "explanation": "白杆兵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q086-2",
     "stem": "秦良玉生活在哪个时期？",
     "options": [
-      "明末",
       "唐初",
       "北宋",
-      "元初"
+      "元初",
+      "明末"
     ],
-    "answerIndex": 0,
-    "explanation": "明末。"
+    "answerIndex": 1,
+    "explanation": "明末。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q086-3",
     "stem": "秦良玉的历史地位是？",
     "options": [
-      "以军功留名的女将",
-      "女词人",
       "女画家",
-      "女外交官"
+      "女外交官",
+      "以军功留名的女将",
+      "女词人"
     ],
-    "answerIndex": 0,
-    "explanation": "她以军功闻名。"
+    "answerIndex": 2,
+    "explanation": "她以军功闻名。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q087-1",
     "stem": "郑和下西洋发生在哪位皇帝时期？",
     "options": [
-      "明成祖",
       "明太祖",
       "明英宗",
-      "崇祯帝"
+      "崇祯帝",
+      "明成祖"
     ],
-    "answerIndex": 0,
-    "explanation": "主要在明成祖时期。"
+    "answerIndex": 3,
+    "explanation": "主要在明成祖时期。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q087-2",
@@ -3116,32 +3634,38 @@
       "一次",
       "十次"
     ],
-    "answerIndex": 0,
-    "explanation": "七下西洋。"
+    "answerIndex": 1,
+    "explanation": "七下西洋。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q087-3",
     "stem": "郑和下西洋的历史意义是？",
     "options": [
-      "促进中外交流",
-      "统一六国",
       "灭掉元朝",
-      "修筑长城"
+      "修筑长城",
+      "促进中外交流",
+      "统一六国"
     ],
-    "answerIndex": 0,
-    "explanation": "促进中外交流。"
+    "answerIndex": 3,
+    "explanation": "促进中外交流。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q088-1",
     "stem": "海瑞被称为什么？",
     "options": [
-      "海青天",
       "包青天",
       "文正公",
-      "东坡居士"
+      "东坡居士",
+      "海青天"
     ],
-    "answerIndex": 0,
-    "explanation": "海青天。"
+    "answerIndex": 1,
+    "explanation": "海青天。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q088-2",
@@ -3153,31 +3677,37 @@
       "乾隆"
     ],
     "answerIndex": 0,
-    "explanation": "批评嘉靖帝。"
+    "explanation": "批评嘉靖帝。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q088-3",
     "stem": "海瑞的形象特点是？",
     "options": [
-      "刚正廉洁",
       "贪生怕死",
       "趋炎附势",
-      "好战喜功"
+      "好战喜功",
+      "刚正廉洁"
     ],
-    "answerIndex": 0,
-    "explanation": "刚正不阿、廉洁。"
+    "answerIndex": 2,
+    "explanation": "刚正不阿、廉洁。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q089-1",
     "stem": "张居正推行的赋税改革是？",
     "options": [
+      "摊丁入亩",
       "一条鞭法",
       "均田制",
-      "租庸调制",
-      "摊丁入亩"
+      "租庸调制"
     ],
     "answerIndex": 0,
-    "explanation": "一条鞭法。"
+    "explanation": "一条鞭法。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q089-2",
@@ -3188,32 +3718,38 @@
       "太尉",
       "节度使"
     ],
-    "answerIndex": 0,
-    "explanation": "内阁首辅。"
+    "answerIndex": 3,
+    "explanation": "内阁首辅。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q089-3",
     "stem": "张居正改革的效果是？",
     "options": [
-      "国力一度回升",
       "明朝立即灭亡",
       "唐朝复兴",
-      "宋朝统一"
+      "宋朝统一",
+      "国力一度回升"
     ],
-    "answerIndex": 0,
-    "explanation": "明朝国力一度回升。"
+    "answerIndex": 1,
+    "explanation": "明朝国力一度回升。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q090-1",
     "stem": "努尔哈赤建立的政权是？",
     "options": [
-      "后金",
-      "元朝",
       "明朝",
-      "西夏"
+      "西夏",
+      "后金",
+      "元朝"
     ],
-    "answerIndex": 0,
-    "explanation": "建立后金。"
+    "answerIndex": 3,
+    "explanation": "建立后金。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q090-2",
@@ -3225,43 +3761,51 @@
       "208年"
     ],
     "answerIndex": 0,
-    "explanation": "1619年。"
+    "explanation": "1619年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q090-3",
     "stem": "努尔哈赤的战术是？",
     "options": [
-      "凭你几路来，我只一路去",
       "围魏救赵",
       "破釜沉舟",
-      "火攻连环船"
+      "火攻连环船",
+      "凭你几路来，我只一路去"
     ],
-    "answerIndex": 0,
-    "explanation": "集中兵力各个击破。"
+    "answerIndex": 3,
+    "explanation": "集中兵力各个击破。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q091-1",
     "stem": "宁远之战袁崇焕依靠什么守城？",
     "options": [
-      "红夷大炮",
-      "火牛阵",
       "连环船",
-      "鸳鸯阵"
+      "鸳鸯阵",
+      "红夷大炮",
+      "火牛阵"
     ],
-    "answerIndex": 0,
-    "explanation": "凭红夷大炮据城死守。"
+    "answerIndex": 2,
+    "explanation": "凭红夷大炮据城死守。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q091-2",
     "stem": "袁崇焕的结局是？",
     "options": [
+      "寿终正寝",
       "被崇祯帝处死",
       "战胜清朝",
-      "投降后金",
-      "寿终正寝"
+      "投降后金"
     ],
-    "answerIndex": 0,
-    "explanation": "被以通敌罪名处死。"
+    "answerIndex": 3,
+    "explanation": "被以通敌罪名处死。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q091-3",
@@ -3272,32 +3816,38 @@
       "清朝建立",
       "元朝统一"
     ],
-    "answerIndex": 0,
-    "explanation": "是明军对后金少有的胜利。"
+    "answerIndex": 2,
+    "explanation": "是明军对后金少有的胜利。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q092-1",
     "stem": "郑成功收复台湾发生在？",
     "options": [
-      "1661—1662年",
-      "1368年",
       "1840年",
-      "1911年"
+      "1911年",
+      "1661—1662年",
+      "1368年"
     ],
-    "answerIndex": 0,
-    "explanation": "1661—1662年。"
+    "answerIndex": 3,
+    "explanation": "1661—1662年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q092-2",
     "stem": "郑成功围困的殖民者是？",
     "options": [
+      "日本",
       "荷兰",
       "英国",
-      "法国",
-      "日本"
+      "法国"
     ],
     "answerIndex": 0,
-    "explanation": "荷兰殖民者。"
+    "explanation": "荷兰殖民者。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q092-3",
@@ -3308,32 +3858,38 @@
       "清朝建立",
       "元朝统一"
     ],
-    "answerIndex": 0,
-    "explanation": "结束荷兰殖民统治，台湾回到祖国怀抱。"
+    "answerIndex": 1,
+    "explanation": "结束荷兰殖民统治，台湾回到祖国怀抱。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q093-1",
     "stem": "雅克萨之战的对手是？",
     "options": [
-      "沙俄",
       "荷兰",
       "日本",
-      "英国"
+      "英国",
+      "沙俄"
     ],
     "answerIndex": 0,
-    "explanation": "沙俄哥萨克。"
+    "explanation": "沙俄哥萨克。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q093-2",
     "stem": "《尼布楚条约》签订于？",
     "options": [
+      "1901年",
       "1689年",
       "1842年",
-      "1895年",
-      "1901年"
+      "1895年"
     ],
-    "answerIndex": 0,
-    "explanation": "1689年。"
+    "answerIndex": 1,
+    "explanation": "1689年。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q093-3",
@@ -3344,68 +3900,80 @@
       "建立唐朝",
       "下西洋"
     ],
-    "answerIndex": 0,
-    "explanation": "巩固边疆，奠定疆域基础。"
+    "answerIndex": 2,
+    "explanation": "巩固边疆，奠定疆域基础。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q094-1",
     "stem": "孝庄太后辅佐了哪两位皇帝？",
     "options": [
-      "顺治与康熙",
-      "康熙与雍正",
       "皇太极与顺治",
-      "雍正与乾隆"
+      "雍正与乾隆",
+      "顺治与康熙",
+      "康熙与雍正"
     ],
-    "answerIndex": 0,
-    "explanation": "辅佐顺治、康熙。"
+    "answerIndex": 3,
+    "explanation": "辅佐顺治、康熙。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q094-2",
     "stem": "孝庄太后是谁的妃子？",
     "options": [
-      "皇太极",
-      "努尔哈赤",
       "顺治帝",
-      "康熙帝"
+      "康熙帝",
+      "皇太极",
+      "努尔哈赤"
     ],
-    "answerIndex": 0,
-    "explanation": "皇太极的妃子。"
+    "answerIndex": 1,
+    "explanation": "皇太极的妃子。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q094-3",
     "stem": "孝庄的历史身份是？",
     "options": [
+      "女商人",
       "女政治家",
       "女将军",
-      "女诗人",
-      "女商人"
+      "女诗人"
     ],
-    "answerIndex": 0,
-    "explanation": "清初女政治家。"
+    "answerIndex": 2,
+    "explanation": "清初女政治家。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q095-1",
     "stem": "王贞仪研究的主要领域是？",
     "options": [
+      "绘画",
       "天文数学",
       "兵法",
-      "外交",
-      "绘画"
+      "外交"
     ],
     "answerIndex": 0,
-    "explanation": "天文、数学等。"
+    "explanation": "天文、数学等。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q095-2",
     "stem": "王贞仪的代表作是？",
     "options": [
+      "离骚",
       "月食解",
       "史记",
-      "汉书",
-      "离骚"
+      "汉书"
     ],
-    "answerIndex": 0,
-    "explanation": "《月食解》。"
+    "answerIndex": 2,
+    "explanation": "《月食解》。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q095-3",
@@ -3416,20 +3984,24 @@
       "只重武艺",
       "不问世事"
     ],
-    "answerIndex": 0,
-    "explanation": "体现求学精神与坚持。"
+    "answerIndex": 1,
+    "explanation": "体现求学精神与坚持。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q096-1",
     "stem": "慈禧生活在哪个时期？",
     "options": [
-      "晚清",
-      "明末",
       "唐初",
-      "西汉"
+      "西汉",
+      "晚清",
+      "明末"
     ],
-    "answerIndex": 0,
-    "explanation": "晚清时期。"
+    "answerIndex": 2,
+    "explanation": "晚清时期。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   },
   {
     "id": "Q096-2",
@@ -3441,31 +4013,37 @@
       "戊戌变法"
     ],
     "answerIndex": 0,
-    "explanation": "郑和下西洋在明代。"
+    "explanation": "郑和下西洋在明代。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q096-3",
     "stem": "评价慈禧应？",
     "options": [
-      "结合具体史实",
-      "完全标签化",
       "只听戏说",
-      "不考虑时代背景"
+      "不考虑时代背景",
+      "结合具体史实",
+      "完全标签化"
     ],
-    "answerIndex": 0,
-    "explanation": "应结合具体史实，避免简单化。"
+    "answerIndex": 3,
+    "explanation": "应结合具体史实，避免简单化。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 3
   },
   {
     "id": "Q097-1",
     "stem": "「辕门射戟」中吕布一箭射中的是？",
     "options": [
-      "画戟戟尖",
-      "帅旗旗杆",
       "城门横梁",
-      "战鼓鼓面"
+      "战鼓鼓面",
+      "画戟戟尖",
+      "帅旗旗杆"
     ],
-    "answerIndex": 0,
-    "explanation": "《三国志》载吕布射中戟尖，纪灵因此退兵。"
+    "answerIndex": 1,
+    "explanation": "《三国志》载吕布射中戟尖，纪灵因此退兵。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 1
   },
   {
     "id": "Q097-2",
@@ -3477,18 +4055,22 @@
       "袁绍"
     ],
     "answerIndex": 0,
-    "explanation": "纪灵攻刘备，吕布射戟解围。"
+    "explanation": "纪灵攻刘备，吕布射戟解围。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 0
   },
   {
     "id": "Q097-3",
     "stem": "史书对吕布的典型评价侧重于？",
     "options": [
+      "善于用人",
       "勇武有余而谋略不足",
       "智谋超群",
-      "治国有方",
-      "善于用人"
+      "治国有方"
     ],
-    "answerIndex": 0,
-    "explanation": "吕布有勇无谋、反复无常，是史实评价。"
+    "answerIndex": 2,
+    "explanation": "吕布有勇无谋、反复无常，是史实评价。",
+    "v3Shuffled": true,
+    "v3ShuffledOffset": 2
   }
 ]

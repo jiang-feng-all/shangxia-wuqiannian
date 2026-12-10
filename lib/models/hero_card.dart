@@ -7,6 +7,7 @@ class HeroCard {
   final String image;
   final int cost;
   final String tier; // 常见 / 稀有 / 史诗 / 传说
+  final String unitType; // 步兵 / 骑兵 / 弓兵
 
   const HeroCard({
     required this.id,
@@ -16,7 +17,20 @@ class HeroCard {
     required this.image,
     required this.cost,
     this.tier = '常见',
+    this.unitType = '步兵',
   });
+
+  /// 兵种图标，用于选将卡片与战斗动画。
+  String get unitIcon {
+    switch (unitType) {
+      case '骑兵':
+        return '🐎';
+      case '弓兵':
+        return '🏹';
+      default:
+        return '🛡️';
+    }
+  }
 
   factory HeroCard.fromJson(Map<String, dynamic> json) {
     return HeroCard(
@@ -27,6 +41,7 @@ class HeroCard {
       image: json['image'] as String? ?? '',
       cost: json['cost'] as int? ?? 100,
       tier: json['tier'] as String? ?? '常见',
+      unitType: json['unitType'] as String? ?? '步兵',
     );
   }
 }

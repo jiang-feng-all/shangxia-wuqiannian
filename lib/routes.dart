@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'models/level.dart';
 import 'pages/achievement_page.dart';
+import 'pages/bag_page.dart';
 import 'pages/battle_page.dart';
 import 'pages/boss_battle_page.dart';
 import 'pages/chapter_map_page.dart';
@@ -37,6 +38,9 @@ class Routes {
   static const boss = '/boss';
   static const newQuestion = '/newQuestion';
 
+  // V3 新增
+  static const bag = '/bag';
+
   static final Map<String, WidgetBuilder> pages = {
     home: (_) => const HomePage(),
     map: (_) => const ChapterMapPage(),
@@ -53,6 +57,7 @@ class Routes {
     achievement: (_) => const AchievementPage(),
     boss: (_) => const BossBattlePage(),
     newQuestion: (_) => const NewQuestionPage(),
+    bag: (_) => const BagPage(),
   };
 }
 

@@ -288,7 +288,7 @@ class ProgressService {
     return updated;
   }
 
-  /// 发放 Boss 战奖励。
+  /// 发放 Boss 战奖励（V3：碎片为主，积分/求贤令保留兼容旧字段）。
   Future<ProgressData> grantBossReward({
     required ProgressData current,
     required BossReward reward,
@@ -296,6 +296,34 @@ class ProgressService {
     final updated = current.copyWith(
       points: current.points + reward.points,
       summonTickets: current.summonTickets + reward.summonTickets,
+      heroFragments: current.heroFragments + reward.shards,
+    );
+    await save(updated);
+    return updated;
+  }
+
+  /// V3：用通用英雄碎片兑换英雄（按品质定价），兑换后英雄直接进入收藏。
+  Future<ProgressData> exchangeHeroByFragments({
+    required ProgressData current,
+    required HeroCard card,
+    required int cost,
+  }) async {
+    if (current.heroFragments < cost) return current;
+    final alreadyOwned = current.ownsHero(card.name);
+    final growth = Map<String, HeroGrowth>.from(current.growth);
+    // 已拥有则碎片转为该英雄升星碎片，不重复占一个英雄位
+    if (alreadyOwned) {
+      final g = growth[card.name] ?? const HeroGrowth();
+      growth[card.name] = g.copyWith(shards: g.shards + 5);
+    } else {
+      growth[card.name] = const HeroGrowth();
+    }
+    final updated = current.copyWith(
+      heroFragments: current.heroFragments - cost,
+      growth: growth,
+      ownedCards: alreadyOwned || current.ownedCards.contains(card.id)
+          ? List<String>.from(current.ownedCards)
+          : <String>[...current.ownedCards, card.id],
     );
     await save(updated);
     return updated;

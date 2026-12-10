@@ -10,6 +10,8 @@ class BattleStep {
   final int bossHp;
   final int heroHp;
   final String log;
+  final bool countered; // V3：本次伤害是否触发兵种克制
+  final String bossUnit; // V3：本回合 Boss 兵种（轮换时逐回合变化）
 
   const BattleStep({
     required this.round,
@@ -18,6 +20,8 @@ class BattleStep {
     required this.bossHp,
     required this.heroHp,
     required this.log,
+    this.countered = false,
+    this.bossUnit = '',
   });
 }
 
@@ -55,7 +59,9 @@ class BattleEngine {
     required int mainAttr,
     required int heroHp,
     required List<BattleStep> history,
+    String heroUnitType = '',
   }) {
+    // 克制在每回合内判定：Boss 兵种可逐回合轮换，克制方伤害 ×(1+bonus)，被克方不减伤。
     var bossHp = config.maxHp;
     var hp = heroHp;
     var dealt = 0;
@@ -70,6 +76,12 @@ class BattleEngine {
       var action = '普攻';
       var damage = 0;
       var reducing = 1.0;
+      final bossUnitThisRound =
+          config.unitCounter.defenderForRound(round, config.unitType);
+      final counterFactor = config.unitCounter
+          .bonusFactorForRound(heroUnitType, round, config.unitType);
+      final countered = counterFactor > 1.0;
+      final counterTag = countered ? '（兵种克制 +20%）' : '';
 
       if (hp < heroHp * 0.3 && guard != null) {
         action = '防御';
@@ -77,10 +89,10 @@ class BattleEngine {
         reducing = 1 - guard.damageReduction;
       } else if (cooldown <= 0 && skill != null) {
         action = '英雄技能';
-        damage = max(1, _calcDamage(mainAttr, skill.multiplier));
+        damage = max(1, _calcDamage(mainAttr, skill.multiplier, counterFactor));
         cooldown = skill.cooldown;
       } else if (normal != null) {
-        damage = max(1, _calcDamage(mainAttr, normal.multiplier));
+        damage = max(1, _calcDamage(mainAttr, normal.multiplier, counterFactor));
         cooldown -= 1;
       }
 
@@ -93,9 +105,11 @@ class BattleEngine {
         damage: damage,
         bossHp: bossHp < 0 ? 0 : bossHp,
         heroHp: hp,
+        countered: countered && action != '防御',
+        bossUnit: bossUnitThisRound,
         log: action == '防御'
             ? '第 $round 回合：防御，回复少量血量，本回合减伤。'
-            : '第 $round 回合：$action，造成 $damage 点伤害。',
+            : '第 $round 回合：$action，造成 $damage 点伤害$counterTag。',
       );
       steps.add(step);
 
@@ -116,6 +130,7 @@ class BattleEngine {
           damage: 0,
           bossHp: bossHp < 0 ? 0 : bossHp,
           heroHp: 0,
+          bossUnit: bossUnitThisRound,
           log: '第 $round 回合：体力不支，战斗结束。',
         ));
         break;
@@ -133,13 +148,14 @@ class BattleEngine {
     );
   }
 
-  int _calcDamage(int mainAttr, double multiplier) {
+  int _calcDamage(int mainAttr, double multiplier, double counterFactor) {
     if (fixedRoll != null) {
-      return ((mainAttr * multiplier - config.defense) * fixedRoll!).round();
+      return ((mainAttr * multiplier - config.defense) * fixedRoll! * counterFactor)
+          .round();
     }
     final low = config.randomRange.isEmpty ? 0.9 : config.randomRange[0];
     final high = config.randomRange.length > 1 ? config.randomRange[1] : 1.1;
     final roll = low + _random.nextDouble() * (high - low);
-    return ((mainAttr * multiplier - config.defense) * roll).round();
+    return ((mainAttr * multiplier - config.defense) * roll * counterFactor).round();
   }
 }

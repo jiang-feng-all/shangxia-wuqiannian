@@ -72,6 +72,9 @@ class ProgressData {
   final String bossAttemptDate; // 挑战次数对应日期
   final int bossBestRatio; // 历史最高伤害比例百分整数
 
+  // V3 新增
+  final int heroFragments; // 通用英雄碎片：打蚩尤获得，包裹里兑换英雄
+
   const ProgressData({
     this.completedLevels = const [],
     this.points = 0,
@@ -89,6 +92,7 @@ class ProgressData {
     this.bossAttempts = 0,
     this.bossAttemptDate = '',
     this.bossBestRatio = 0,
+    this.heroFragments = 0,
   });
 
   bool isCompleted(String levelId) => completedLevels.contains(levelId);
@@ -115,6 +119,7 @@ class ProgressData {
     int? bossAttempts,
     String? bossAttemptDate,
     int? bossBestRatio,
+    int? heroFragments,
   }) {
     return ProgressData(
       completedLevels: completedLevels ?? this.completedLevels,
@@ -133,6 +138,7 @@ class ProgressData {
       bossAttempts: bossAttempts ?? this.bossAttempts,
       bossAttemptDate: bossAttemptDate ?? this.bossAttemptDate,
       bossBestRatio: bossBestRatio ?? this.bossBestRatio,
+      heroFragments: heroFragments ?? this.heroFragments,
     );
   }
 
@@ -153,6 +159,7 @@ class ProgressData {
         'bossAttempts': bossAttempts,
         'bossAttemptDate': bossAttemptDate,
         'bossBestRatio': bossBestRatio,
+        'heroFragments': heroFragments,
       };
 
   factory ProgressData.fromJson(Map<String, dynamic> json) {
@@ -186,6 +193,7 @@ class ProgressData {
       bossAttempts: json['bossAttempts'] as int? ?? 0,
       bossAttemptDate: json['bossAttemptDate'] as String? ?? '',
       bossBestRatio: json['bossBestRatio'] as int? ?? 0,
+      heroFragments: json['heroFragments'] as int? ?? 0,
     );
   }
 }

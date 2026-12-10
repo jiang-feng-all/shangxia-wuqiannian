@@ -5,7 +5,9 @@
     "title": "人类始祖",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L001.png",
-    "cost": 110
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC002",
@@ -13,7 +15,9 @@
     "title": "华夏人文初祖",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L002.png",
-    "cost": 120
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "步兵"
   },
   {
     "id": "HC003",
@@ -21,7 +25,9 @@
     "title": "神农氏",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L003.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC004",
@@ -29,7 +35,9 @@
     "title": "古代兵主",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L004.png",
-    "cost": 140
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC005",
@@ -37,7 +45,9 @@
     "title": "蚕桑始祖",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L005.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC006",
@@ -45,7 +55,9 @@
     "title": "治水英雄",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L006.png",
-    "cost": 110
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC007",
@@ -53,7 +65,9 @@
     "title": "夏朝第二代君主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L007.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC008",
@@ -61,7 +75,9 @@
     "title": "夏朝中兴之主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L008.png",
-    "cost": 130
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC009",
@@ -69,7 +85,9 @@
     "title": "夏桀妃 · 警示人物",
     "identityTag": "警示人物",
     "image": "assets/images/heroes/L009.png",
-    "cost": 140
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC010",
@@ -77,7 +95,9 @@
     "title": "商朝开国君主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L010.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC011",
@@ -85,7 +105,9 @@
     "title": "商代女将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L011.png",
-    "cost": 110
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC012",
@@ -93,7 +115,9 @@
     "title": "商纣妃 · 警示人物",
     "identityTag": "警示人物",
     "image": "assets/images/heroes/L012.png",
-    "cost": 120
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC013",
@@ -101,7 +125,9 @@
     "title": "姜太公",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L013.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC014",
@@ -109,7 +135,9 @@
     "title": "西周政治家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L014.png",
-    "cost": 140
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC015",
@@ -117,7 +145,9 @@
     "title": "春秋首霸",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L015.png",
-    "cost": 100
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC016",
@@ -125,7 +155,9 @@
     "title": "春秋名相",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L016.png",
-    "cost": 110
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC017",
@@ -133,7 +165,9 @@
     "title": "春秋霸主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L017.png",
-    "cost": 120
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC018",
@@ -141,7 +175,9 @@
     "title": "长勺之战谋士",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L018.png",
-    "cost": 130
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC019",
@@ -149,7 +185,9 @@
     "title": "春秋霸主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L019.png",
-    "cost": 140
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC020",
@@ -157,7 +195,9 @@
     "title": "吴王",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L020.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC021",
@@ -165,7 +205,9 @@
     "title": "越王",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L021.png",
-    "cost": 110
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC022",
@@ -173,7 +215,9 @@
     "title": "春秋美女 · 传说人物",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L022.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC023",
@@ -181,7 +225,9 @@
     "title": "春秋女诗人",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L023.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC024",
@@ -189,7 +235,9 @@
     "title": "宋国君主 · 警示人物",
     "identityTag": "警示人物",
     "image": "assets/images/heroes/L024.png",
-    "cost": 140
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC025",
@@ -197,7 +245,9 @@
     "title": "战国兵法家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L025.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC026",
@@ -205,7 +255,9 @@
     "title": "齐国将领",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L026.png",
-    "cost": 110
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC027",
@@ -213,7 +265,9 @@
     "title": "秦国名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L027.png",
-    "cost": 120
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC028",
@@ -221,7 +275,9 @@
     "title": "秦国太后",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L028.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC029",
@@ -229,7 +285,9 @@
     "title": "赵国名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L029.png",
-    "cost": 140
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC030",
@@ -237,7 +295,9 @@
     "title": "燕国名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L030.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC031",
@@ -245,7 +305,9 @@
     "title": "赵国老将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L031.png",
-    "cost": 110
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC032",
@@ -253,7 +315,9 @@
     "title": "赵国君主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L032.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC033",
@@ -261,7 +325,9 @@
     "title": "秦国改革家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L033.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC034",
@@ -269,7 +335,9 @@
     "title": "战国纵横家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L034.png",
-    "cost": 140
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC035",
@@ -277,7 +345,9 @@
     "title": "秦始皇帝",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L035.png",
-    "cost": 100
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "步兵"
   },
   {
     "id": "HC036",
@@ -285,7 +355,9 @@
     "title": "秦国名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L036.png",
-    "cost": 110
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC037",
@@ -293,7 +365,9 @@
     "title": "农民起义领袖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L037.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC038",
@@ -301,7 +375,9 @@
     "title": "农民起义领袖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L038.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC039",
@@ -309,7 +385,9 @@
     "title": "西楚霸王",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L039.png",
-    "cost": 140
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "骑兵"
   },
   {
     "id": "HC040",
@@ -317,7 +395,9 @@
     "title": "汉高祖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L040.png",
-    "cost": 100
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "弓兵"
   },
   {
     "id": "HC041",
@@ -325,7 +405,9 @@
     "title": "汉初名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L041.png",
-    "cost": 110
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "步兵"
   },
   {
     "id": "HC042",
@@ -333,7 +415,9 @@
     "title": "汉高后",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L042.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC043",
@@ -341,7 +425,9 @@
     "title": "西汉名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L043.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "骑兵"
   },
   {
     "id": "HC044",
@@ -349,7 +435,9 @@
     "title": "少年名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L044.png",
-    "cost": 140
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "骑兵"
   },
   {
     "id": "HC045",
@@ -357,7 +445,9 @@
     "title": "汉元帝宫女",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L045.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC046",
@@ -365,7 +455,9 @@
     "title": "汉光武帝",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L046.png",
-    "cost": 110
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC047",
@@ -373,7 +465,9 @@
     "title": "东汉西域都护",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L047.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC048",
@@ -381,7 +475,9 @@
     "title": "东汉才女",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L048.png",
-    "cost": 130
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC049",
@@ -389,7 +485,9 @@
     "title": "东汉将领",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L049.png",
-    "cost": 140
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "骑兵"
   },
   {
     "id": "HC050",
@@ -397,7 +495,9 @@
     "title": "丝绸之路开拓者",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L050.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC051",
@@ -405,7 +505,9 @@
     "title": "西汉名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L051.png",
-    "cost": 110
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC052",
@@ -413,7 +515,9 @@
     "title": "东汉女史学家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L052.png",
-    "cost": 120
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC053",
@@ -421,7 +525,9 @@
     "title": "魏武帝",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L053.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC054",
@@ -429,7 +535,9 @@
     "title": "东吴都督",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L054.png",
-    "cost": 140
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "弓兵"
   },
   {
     "id": "HC055",
@@ -437,7 +545,9 @@
     "title": "文学形象",
     "identityTag": "文学形象",
     "image": "assets/images/heroes/L055.png",
-    "cost": 100
+    "cost": 150,
+    "tier": "稀有",
+    "unitType": "弓兵"
   },
   {
     "id": "HC056",
@@ -445,7 +555,9 @@
     "title": "蜀汉丞相",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L056.png",
-    "cost": 110
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "弓兵"
   },
   {
     "id": "HC057",
@@ -453,7 +565,9 @@
     "title": "东晋少女英雄",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L057.png",
-    "cost": 120
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "骑兵"
   },
   {
     "id": "HC058",
@@ -461,7 +575,9 @@
     "title": "东晋名相",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L058.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC059",
@@ -469,7 +585,9 @@
     "title": "东晋才女",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L059.png",
-    "cost": 140
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC060",
@@ -477,7 +595,9 @@
     "title": "东晋北伐名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L060.png",
-    "cost": 100
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC061",
@@ -485,7 +605,9 @@
     "title": "北朝民歌人物",
     "identityTag": "传说人物",
     "image": "assets/images/heroes/L061.png",
-    "cost": 110
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "骑兵"
   },
   {
     "id": "HC062",
@@ -493,7 +615,9 @@
     "title": "岭南女首领",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L062.png",
-    "cost": 120
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC063",
@@ -501,7 +625,9 @@
     "title": "隋文帝",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L063.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC064",
@@ -509,7 +635,9 @@
     "title": "唐太宗",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L064.png",
-    "cost": 140
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "骑兵"
   },
   {
     "id": "HC065",
@@ -517,7 +645,9 @@
     "title": "唐初女将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L065.png",
-    "cost": 100
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC066",
@@ -525,7 +655,9 @@
     "title": "一代女皇",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L066.png",
-    "cost": 110
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "弓兵"
   },
   {
     "id": "HC067",
@@ -533,7 +665,9 @@
     "title": "唐玄宗贵妃 · 羞花",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L067.png",
-    "cost": 120
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC068",
@@ -541,7 +675,9 @@
     "title": "唐代和亲公主",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L068.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC069",
@@ -549,7 +685,9 @@
     "title": "北魏女政治家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L069.png",
-    "cost": 140
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC070",
@@ -557,7 +695,9 @@
     "title": "梁朝名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L070.png",
-    "cost": 100
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC071",
@@ -565,7 +705,9 @@
     "title": "唐代名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L071.png",
-    "cost": 110
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "骑兵"
   },
   {
     "id": "HC072",
@@ -573,7 +715,9 @@
     "title": "唐初名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L072.png",
-    "cost": 120
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "骑兵"
   },
   {
     "id": "HC073",
@@ -581,7 +725,9 @@
     "title": "后周世宗",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L073.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC074",
@@ -589,7 +735,9 @@
     "title": "宋太祖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L074.png",
-    "cost": 140
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "骑兵"
   },
   {
     "id": "HC075",
@@ -597,7 +745,9 @@
     "title": "北宋名将 · 杨家将原型",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L075.png",
-    "cost": 100
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC076",
@@ -605,7 +755,9 @@
     "title": "宋代女词人",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L076.png",
-    "cost": 110
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC077",
@@ -613,7 +765,9 @@
     "title": "南宋女将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L077.png",
-    "cost": 120
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC078",
@@ -621,7 +775,9 @@
     "title": "金末女将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L078.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC079",
@@ -629,7 +785,9 @@
     "title": "蒙古帝国建立者",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L079.png",
-    "cost": 140
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "骑兵"
   },
   {
     "id": "HC080",
@@ -637,7 +795,9 @@
     "title": "南宋忠臣",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L080.png",
-    "cost": 100
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC081",
@@ -645,7 +805,9 @@
     "title": "明太祖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L081.png",
-    "cost": 110
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "步兵"
   },
   {
     "id": "HC082",
@@ -653,7 +815,9 @@
     "title": "明太祖皇后",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L082.png",
-    "cost": 120
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC083",
@@ -661,7 +825,9 @@
     "title": "明成祖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L083.png",
-    "cost": 130
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "骑兵"
   },
   {
     "id": "HC084",
@@ -669,7 +835,9 @@
     "title": "明代名臣",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L084.png",
-    "cost": 140
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC085",
@@ -677,7 +845,9 @@
     "title": "抗倭名将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L085.png",
-    "cost": 100
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC086",
@@ -685,7 +855,9 @@
     "title": "明代女将",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L086.png",
-    "cost": 110
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC087",
@@ -693,7 +865,9 @@
     "title": "明代航海家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L087.png",
-    "cost": 120
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC088",
@@ -701,7 +875,9 @@
     "title": "明代清官",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L088.png",
-    "cost": 130
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC089",
@@ -709,7 +885,9 @@
     "title": "明代改革家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L089.png",
-    "cost": 140
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC090",
@@ -717,7 +895,9 @@
     "title": "后金建立者",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L090.png",
-    "cost": 100
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "骑兵"
   },
   {
     "id": "HC091",
@@ -725,7 +905,9 @@
     "title": "明末将领",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L091.png",
-    "cost": 110
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "步兵"
   },
   {
     "id": "HC092",
@@ -733,7 +915,9 @@
     "title": "明末清初军事将领",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L092.png",
-    "cost": 120
+    "cost": 400,
+    "tier": "史诗",
+    "unitType": "步兵"
   },
   {
     "id": "HC093",
@@ -741,7 +925,9 @@
     "title": "清圣祖",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L093.png",
-    "cost": 130
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "骑兵"
   },
   {
     "id": "HC094",
@@ -749,7 +935,9 @@
     "title": "清初女政治家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L094.png",
-    "cost": 140
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC095",
@@ -757,7 +945,9 @@
     "title": "清代女科学家",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L095.png",
-    "cost": 100
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC096",
@@ -765,7 +955,9 @@
     "title": "晚清 · 史实人物",
     "identityTag": "史实英雄",
     "image": "assets/images/heroes/L096.png",
-    "cost": 110
+    "cost": 50,
+    "tier": "常见",
+    "unitType": "弓兵"
   },
   {
     "id": "HC097",
@@ -773,6 +965,8 @@
     "title": "温侯·飞将",
     "identityTag": "警示人物",
     "image": "assets/images/heroes/L097.png",
-    "cost": 120
+    "cost": 1000,
+    "tier": "传说",
+    "unitType": "弓兵"
   }
 ]
