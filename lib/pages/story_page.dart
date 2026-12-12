@@ -66,7 +66,7 @@ class _StoryPageState extends State<StoryPage> {
             TaskCard(
               icon: Icons.menu_book,
               title: '卷轴 · 答题',
-              subtitle: '${level.questionIds.length} 道单选题',
+              subtitle: '${level.questionIds.length} 道题 → 战役抉择',
               accent: AppTheme.bamboo,
               onTap: () => Navigator.pushNamed(context, Routes.quiz, arguments: level),
             ),

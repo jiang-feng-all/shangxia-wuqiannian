@@ -8,7 +8,7 @@ import '../routes.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 
-/// 答题页：5 道题 + 谋士提示三层递进（消耗谋略值），结束后进入结算。
+/// 答题页：5 道题 + 谋士提示三层递进（消耗谋略值），结束后衔接战役抉择，统一结算。
 class QuizPage extends StatefulWidget {
   const QuizPage({super.key});
 
@@ -187,15 +187,12 @@ class _QuizPageState extends State<QuizPage> {
                         : rawPoints;
                     Navigator.pushReplacementNamed(
                       context,
-                      Routes.result,
-                      arguments: ResultArgs(
+                      Routes.battle,
+                      arguments: BattleArgs(
                         level: level,
-                        correctCount: _correct,
-                        questionCount: questions.length,
-                        points: finalPoints,
-                        badge: _hintedQuestions > 0
-                            ? '答题·${level.heroName}（谋士相助）'
-                            : '答题·${level.heroName}',
+                        quizCorrectCount: _correct,
+                        quizQuestionCount: questions.length,
+                        quizPoints: finalPoints,
                       ),
                     );
                   }

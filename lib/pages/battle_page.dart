@@ -5,6 +5,7 @@ import '../models/level.dart';
 import '../routes.dart';
 
 /// 战役抉择页：一次策略选择 + 史实结果 + 每关 1 次谋士提示。
+/// 由答题页衔接而来时，会合并答题成绩后统一进结算页。
 class BattlePage extends StatefulWidget {
   const BattlePage({super.key});
 
@@ -31,7 +32,9 @@ class _BattlePageState extends State<BattlePage> {
 
   @override
   Widget build(BuildContext context) {
-    final level = ModalRoute.of(context)!.settings.arguments as Level;
+    final rawArgs = ModalRoute.of(context)!.settings.arguments;
+    final battleArgs = rawArgs is BattleArgs ? rawArgs : BattleArgs(level: rawArgs as Level);
+    final level = battleArgs.level;
     if (_content == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
@@ -106,13 +109,15 @@ class _BattlePageState extends State<BattlePage> {
                   Routes.result,
                   arguments: ResultArgs(
                     level: level,
-                    correctCount: correct ? 1 : 0,
-                    questionCount: 1,
-                    points: correct ? 20 : 5,
-                    badge: '战役·${battle.name}',
+                    correctCount: (battleArgs.quizCorrectCount ?? 0) + (correct ? 1 : 0),
+                    questionCount: (battleArgs.quizQuestionCount ?? 0) + 1,
+                    points: (battleArgs.quizPoints ?? 0) + (correct ? 20 : 5),
+                    badge: battleArgs.fromQuiz
+                        ? '通关·${level.heroName}'
+                        : '战役·${battle.name}',
                   ),
                 ),
-                child: const Text('完成战役'),
+                child: Text(battleArgs.fromQuiz ? '完成闯关 · 查看结算' : '完成战役'),
               ),
             ],
           ],

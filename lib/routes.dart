@@ -61,6 +61,24 @@ class Routes {
   };
 }
 
+/// 战役页参数：可从故事页单独进入，也可由答题页带入成绩，完成后一次性结算。
+class BattleArgs {
+  final Level level;
+  final int? quizCorrectCount;
+  final int? quizQuestionCount;
+  final int? quizPoints;
+
+  const BattleArgs({
+    required this.level,
+    this.quizCorrectCount,
+    this.quizQuestionCount,
+    this.quizPoints,
+  });
+
+  /// 是否由答题流程衔接而来。
+  bool get fromQuiz => quizCorrectCount != null;
+}
+
 /// 结算页参数：本关结果信息。
 class ResultArgs {
   final Level level;
