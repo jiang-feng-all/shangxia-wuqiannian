@@ -28,46 +28,41 @@ def save(name, data):
     )
 
 
-def restore_original(q):
-    """把已洗牌的选项还原到原始状态（正确答案在索引 0）。"""
-    old = q.get("v3ShuffledOffset", 0)
-    opts = q["options"]
-    if old:
-        # 逆转旋转：原 opts' = opts[-old:] + opts[:-old]，还原需左移 old
-        q["options"] = opts[old:] + opts[:old]
-    q["answerIndex"] = 0
-    q.pop("v3Shuffled", None)
-    q.pop("v3ShuffledOffset", None)
-
-
 def shuffle_answers():
+    """从原始基准 questions_master.json 重建题目，用索引交换打散答案位置。
+
+    修复历史 bug：旧实现用"旋转"算法且 answerIndex 更新与旋转方向不匹配，
+    导致 227 题的答案字母指向错误选项。新实现从不变的原始基准出发，
+    把正确答案（原始恒在索引 0）与目标位置的选项直接交换，保证幂等且正确。
+    """
     import random
-    qs = load("questions.json")
-    # 先全部还原到原始状态，保证可重复洗牌
-    for q in qs:
-        if q.get("v3Shuffled"):
-            restore_original(q)
-
-    # 固定种子真随机洗牌，保证相邻题目答案不同
+    master = load("questions_master.json")
     rng = random.Random(20261210)
-    positions = [rng.randrange(4) for _ in qs]
-    for i in range(1, len(positions)):
-        if positions[i] == positions[i - 1]:
-            # 相邻相同则偏移到不同位置
-            positions[i] = (positions[i] + 1 + rng.randrange(3)) % 4
 
-    for q, offset in zip(qs, positions):
-        opts = q["options"]
-        if len(opts) < 2:
-            continue
-        q["options"] = opts[-offset:] + opts[:-offset] if offset else list(opts)
-        q["answerIndex"] = offset
+    # 为每题生成目标答案位置，相邻题不同
+    targets = [rng.randrange(4) for _ in master]
+    for i in range(1, len(targets)):
+        if targets[i] == targets[i - 1]:
+            targets[i] = (targets[i] + 1 + rng.randrange(3)) % 4
+
+    qs = []
+    for q, target in zip(master, targets):
+        q = dict(q)  # 不污染基准
+        opts = list(q["options"])
+        correct = opts[0]  # 原始基准：正确答案恒在索引 0
+        if target != 0:
+            opts[0], opts[target] = opts[target], opts[0]
+        assert opts[target] == correct, f"{q['id']} 交换后答案错位"
+        q["options"] = opts
+        q["answerIndex"] = target
         q["v3Shuffled"] = True
-        q["v3ShuffledOffset"] = offset
+        q["v3ShuffledOffset"] = target
+        qs.append(q)
+
     save("questions.json", qs)
     from collections import Counter
     dist = dict(Counter(q["answerIndex"] for q in qs))
-    print(f"答案打散: 处理 {len(qs)} 题, 分布 {dist}")
+    print(f"答案打散: 处理 {len(qs)} 题, 分布 {dist}（基于原始基准重建）")
 
 
 def price_cards():
@@ -105,11 +100,24 @@ def boss_rewards():
 
 def verify():
     qs = load("questions.json")
+    master = load("questions_master.json")
+    assert len(qs) == len(master) == 291
+    by_id = {q["id"]: q for q in master}
+
+    # 逐题校验：题干、解析不变；当前答案文本必须与原始基准的正确答案文本一致
+    for q in qs:
+        m = by_id[q["id"]]
+        assert q["stem"] == m["stem"], f"{q['id']} 题干被改动"
+        assert q["explanation"] == m["explanation"], f"{q['id']} 解析被改动"
+        ai = q["answerIndex"]
+        assert 0 <= ai < len(q["options"]), f"{q['id']} 答案索引越界"
+        assert q["options"][ai] == m["options"][m["answerIndex"]], \
+            f"{q['id']} 答案错位: 当前'{q['options'][ai]}' != 正确'{m['options'][m['answerIndex']]}'"
+        assert sorted(q["options"]) == sorted(m["options"]), f"{q['id']} 选项集合被改动"
+
     from collections import Counter
     dist = Counter(q["answerIndex"] for q in qs)
-    assert len(qs) == 291
     assert all(q.get("v3Shuffled") for q in qs)
-    assert all(0 <= q["answerIndex"] < len(q["options"]) for q in qs)
     assert min(dist.values()) > 40, f"答案分布过于集中: {dist}"
     cards = load("hero_cards.json")
     assert len(cards) == 97
@@ -117,7 +125,7 @@ def verify():
     bd = load("daily_boss.json")
     assert [r["shards"] for r in bd["rewards"]] == REWARD_SHARDS
     assert bd["fragmentRules"]["exchangeByTier"] == TIER_SHARDS
-    print("校验通过: 291题答案分布均衡 / 97卡品质定价正确 / Boss碎片奖励正确")
+    print("校验通过: 291题答案逐题与原基准一致 / 分布均衡 / 97卡定价正确 / Boss碎片正确")
 
 
 if __name__ == "__main__":
