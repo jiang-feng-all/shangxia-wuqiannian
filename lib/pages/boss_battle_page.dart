@@ -172,7 +172,7 @@ class _BossBattlePageState extends State<BossBattlePage> {
                   scrollDirection: Axis.horizontal,
                   itemCount: owned.length,
                   separatorBuilder: (_, __) => const SizedBox(width: 8),
-                  itemBuilder: (_, i) => _heroOption(owned[i], config.unitCounter),
+                  itemBuilder: (_, i) => _heroOption(owned[i]),
                 ),
               ),
             const SizedBox(height: 16),
@@ -284,7 +284,7 @@ class _BossBattlePageState extends State<BossBattlePage> {
     );
   }
 
-  Widget _heroOption(HeroCard card, UnitCounter counter) {
+  Widget _heroOption(HeroCard card) {
     final selected = _selected?.id == card.id;
     return SizedBox(
       width: 80,
@@ -304,8 +304,8 @@ class _BossBattlePageState extends State<BossBattlePage> {
             ),
             const SizedBox(height: 4),
             Text('${card.unitIcon} ${card.name}', style: const TextStyle(fontSize: 11)),
-            Text('克${counter.beats[card.unitType] ?? '-'} +20%',
-                style: const TextStyle(fontSize: 9, color: AppTheme.cinnabar)),
+            Text(card.unitType,
+                style: const TextStyle(fontSize: 9, color: AppTheme.bamboo)),
           ],
         ),
       ),
