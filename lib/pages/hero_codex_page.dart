@@ -5,6 +5,7 @@ import '../models/hero_card.dart';
 import '../models/progress.dart';
 import '../routes.dart';
 import '../services/progress_service.dart';
+import '../theme/app_theme.dart';
 import '../widgets/hero_image.dart';
 import '../widgets/tier_badge.dart';
 
@@ -114,7 +115,7 @@ class _HeroCodexPageState extends State<HeroCodexPage> {
     final owned = _progress.ownsHero(card.name);
     final tier = _content!.tierOf(card.name);
     return Card(
-      color: owned ? null : Colors.grey.shade200,
+      color: AppTheme.tierBackground(card.tier),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: () => owned ? _openDetail(card) : _showHowToGet(),
@@ -123,7 +124,7 @@ class _HeroCodexPageState extends State<HeroCodexPage> {
           children: [
             Expanded(
               child: owned
-                  ? HeroImage(assetPath: card.image, name: card.name, size: null, framed: true)
+                  ? HeroImage(assetPath: card.image, name: card.name, size: null, framed: true, tier: card.tier)
                   : Container(
                       color: Colors.grey.shade300,
                       alignment: Alignment.center,

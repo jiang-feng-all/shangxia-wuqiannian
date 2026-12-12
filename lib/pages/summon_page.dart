@@ -163,7 +163,7 @@ class _SummonPageState extends State<SummonPage> {
                   return Column(
                     children: [
                       Expanded(
-                        child: HeroImage(assetPath: card.image, name: card.name, size: null, framed: true),
+                        child: HeroImage(assetPath: card.image, name: card.name, size: null, framed: true, tier: card.tier),
                       ),
                       const SizedBox(height: 2),
                       Text(card.name, style: const TextStyle(fontSize: 11)),

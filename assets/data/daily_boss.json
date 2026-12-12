@@ -119,7 +119,7 @@
       "name": "初露锋芒",
       "points": 0,
       "summonTickets": 0,
-      "shards": 10
+      "shards": 50
     },
     {
       "threshold": 0.3,
@@ -127,7 +127,7 @@
       "name": "锋芒毕露",
       "points": 0,
       "summonTickets": 0,
-      "shards": 20
+      "shards": 100
     },
     {
       "threshold": 0.6,
@@ -135,7 +135,7 @@
       "name": "兵主逊色",
       "points": 0,
       "summonTickets": 0,
-      "shards": 35
+      "shards": 160
     },
     {
       "threshold": 0.85,
@@ -143,7 +143,7 @@
       "name": "勇冠三军",
       "points": 0,
       "summonTickets": 0,
-      "shards": 50
+      "shards": 250
     },
     {
       "threshold": 0.95,
@@ -151,7 +151,7 @@
       "name": "辕门凯歌",
       "points": 0,
       "summonTickets": 0,
-      "shards": 80
+      "shards": 350
     }
   ],
   "rewardRule": "按本次战斗达到的最高档发放一次，不叠加；未达 10% 不发奖。",
@@ -170,6 +170,6 @@
       "史诗": 250,
       "传说": 600
     },
-    "note": "打蚩尤得英雄碎片，在包裹里按品质兑换任意英雄；升星用的同名碎片另行计算。"
+    "note": "打蚩尤得英雄碎片，在包裹里按品质兑换任意英雄；打到四档（85%伤害）起每天即可兑换1位史诗英雄。升星用的同名碎片另行计算。"
   }
 }

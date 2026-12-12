@@ -8,7 +8,7 @@ import '../routes.dart';
 import '../services/progress_service.dart';
 import '../theme/app_theme.dart';
 
-/// 答题页：3 道题 + 谋士提示三层递进（消耗谋略值），结束后进入结算。
+/// 答题页：5 道题 + 谋士提示三层递进（消耗谋略值），结束后进入结算。
 class QuizPage extends StatefulWidget {
   const QuizPage({super.key});
 

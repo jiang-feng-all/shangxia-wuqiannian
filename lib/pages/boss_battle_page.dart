@@ -135,7 +135,7 @@ class _BossBattlePageState extends State<BossBattlePage> {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Text(
-                        '英雄碎片 ${_progress.heroFragments} · 打蚩尤可得碎片，去包裹兑换任意英雄',
+                        '英雄碎片 ${_progress.heroFragments} · 打到四档每天可换1位史诗，去包裹兑换',
                         style: const TextStyle(fontSize: 12),
                       ),
                     ),
@@ -294,13 +294,14 @@ class _BossBattlePageState extends State<BossBattlePage> {
           children: [
             Container(
               decoration: BoxDecoration(
+                color: AppTheme.tierBackground(card.tier),
                 border: Border.all(
                   color: selected ? AppTheme.cinnabar : Colors.transparent,
                   width: 2,
                 ),
                 borderRadius: BorderRadius.circular(8),
               ),
-              child: HeroImage(assetPath: card.image, name: card.name, size: 64),
+              child: HeroImage(assetPath: card.image, name: card.name, size: 64, tier: card.tier),
             ),
             const SizedBox(height: 4),
             Text('${card.unitIcon} ${card.name}', style: const TextStyle(fontSize: 11)),

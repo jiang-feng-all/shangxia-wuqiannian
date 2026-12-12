@@ -7,6 +7,21 @@ class AppTheme {
   static const rice = Color(0xFFF7F3E8);     // 米白：背景
   static const ink = Color(0xFF2B2B2B);      // 墨色：正文
 
+  /// 英雄品质背景色：普通/常见淡绿、稀有淡蓝、史诗淡紫、传说淡橙。
+  /// 用于英雄卡底色与插画画框衬底，保持淡雅不压住插画。
+  static Color tierBackground(String tier) {
+    switch (tier) {
+      case '传说':
+        return const Color(0xFFFDEBD6); // 淡橙
+      case '史诗':
+        return const Color(0xFFF0E6F7); // 淡紫
+      case '稀有':
+        return const Color(0xFFE4F0F8); // 淡蓝
+      default:
+        return const Color(0xFFE7F2E4); // 淡绿（常见/普通）
+    }
+  }
+
   static final ThemeData light = ThemeData(
     useMaterial3: true,
     colorScheme: ColorScheme.light(

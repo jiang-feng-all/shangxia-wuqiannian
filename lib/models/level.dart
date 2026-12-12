@@ -1,4 +1,4 @@
-/// 关卡模型：一位英雄 + 完整故事 + 3 道题 + 1 场战役。
+/// 关卡模型：一位英雄 + 完整故事 + 5 道题 + 1 场战役。
 class Level {
   final String id;
   final String chapterId;

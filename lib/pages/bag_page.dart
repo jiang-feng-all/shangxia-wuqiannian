@@ -129,7 +129,7 @@ class _BagPageState extends State<BagPage> {
               style: const TextStyle(
                   color: Colors.white, fontSize: 36, fontWeight: FontWeight.bold)),
           const SizedBox(height: 8),
-          const Text('打每日闯关 · 蚩尤可获得碎片，攒够即可兑换任意英雄',
+          const Text('打蚩尤攒碎片 · 四档起每天可换1位史诗英雄',
               style: TextStyle(color: Colors.white70, fontSize: 11)),
         ],
       ),
@@ -142,9 +142,10 @@ class _BagPageState extends State<BagPage> {
     final enough = _progress.heroFragments >= cost;
 
     return Card(
+      color: AppTheme.tierBackground(card.tier),
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 5),
       child: ListTile(
-        leading: HeroImage(assetPath: card.image, name: card.name, size: 52),
+        leading: HeroImage(assetPath: card.image, name: card.name, size: 52, framed: true, tier: card.tier),
         title: Row(
           children: [
             Text(card.name, style: const TextStyle(fontWeight: FontWeight.w500)),

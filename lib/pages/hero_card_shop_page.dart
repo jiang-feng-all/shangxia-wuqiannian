@@ -4,6 +4,7 @@ import '../data/content_repository.dart';
 import '../models/hero_card.dart';
 import '../models/progress.dart';
 import '../services/progress_service.dart';
+import '../theme/app_theme.dart';
 import '../widgets/hero_image.dart';
 import '../widgets/task_card.dart';
 import '../widgets/tier_badge.dart';
@@ -85,10 +86,11 @@ class _HeroCardShopPageState extends State<HeroCardShopPage> {
                       final tagColor = identityColor(card.identityTag);
 
                       return Card(
+                        color: AppTheme.tierBackground(card.tier),
                         margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
                         child: ListTile(
                           leading: HeroImage(
-                              assetPath: card.image, name: card.name, size: 52, framed: true),
+                              assetPath: card.image, name: card.name, size: 52, framed: true, tier: card.tier),
                           title: Row(
                             children: [
                               Text('${card.name} · ${card.title}'),

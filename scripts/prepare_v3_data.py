@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""V3 数据修复：答案打散 + 卡牌品质定价 + Boss 奖励改英雄碎片。
+"""题库数据管线：答案打散 + 卡牌品质定价 + Boss 奖励改英雄碎片。
 
-可重复运行：答案洗牌用 v3Shuffled 标记防止二次旋转；定价与奖励每次覆盖写入。
+V4 起题库扩到 485 题（每关 5 题）。已有题目的答案位置保留不重排，
+只对新题按基准做索引交换打散；重复运行结果一致。
 """
 import hashlib
 import json
@@ -15,7 +16,9 @@ TIER_PRICE = {"常见": 50, "稀有": 150, "史诗": 400, "传说": 1000}
 # 品质 -> 包裹兑换所需英雄碎片
 TIER_SHARDS = {"常见": 40, "稀有": 100, "史诗": 250, "传说": 600}
 # Boss 五档奖励碎片（与 threshold 一一对应）
-REWARD_SHARDS = [10, 20, 35, 50, 80]
+# V5 提额：四档(85%伤害)=250 即可日换 1 位史诗，五档 350 还有结余；
+# 三档 160 配合一次额外挑战也能换史诗，传说约两天 1 位。
+REWARD_SHARDS = [50, 100, 160, 250, 350]
 
 
 def load(name):
@@ -29,40 +32,57 @@ def save(name, data):
 
 
 def shuffle_answers():
-    """从原始基准 questions_master.json 重建题目，用索引交换打散答案位置。
+    """从基准 questions_master.json 重建题目。
 
-    修复历史 bug：旧实现用"旋转"算法且 answerIndex 更新与旋转方向不匹配，
-    导致 227 题的答案字母指向错误选项。新实现从不变的原始基准出发，
-    把正确答案（原始恒在索引 0）与目标位置的选项直接交换，保证幂等且正确。
+    已有题目若答案文本与基准一致，则保留当前选项顺序，避免重排破坏此前修复结果；
+    新增题目（V4 每关补 2 题）用索引交换法打散答案位置，相邻题位置不同。
+    历史 bug：旧实现用"旋转"算法且 answerIndex 更新方向不匹配，已彻底弃用。
     """
     import random
+    from collections import Counter
+
     master = load("questions_master.json")
+    current = {q["id"]: q for q in load("questions.json")}
     rng = random.Random(20261210)
-
-    # 为每题生成目标答案位置，相邻题不同
-    targets = [rng.randrange(4) for _ in master]
-    for i in range(1, len(targets)):
-        if targets[i] == targets[i - 1]:
-            targets[i] = (targets[i] + 1 + rng.randrange(3)) % 4
-
     qs = []
-    for q, target in zip(master, targets):
-        q = dict(q)  # 不污染基准
-        opts = list(q["options"])
-        correct = opts[0]  # 原始基准：正确答案恒在索引 0
-        if target != 0:
-            opts[0], opts[target] = opts[target], opts[0]
-        assert opts[target] == correct, f"{q['id']} 交换后答案错位"
-        q["options"] = opts
-        q["answerIndex"] = target
-        q["v3Shuffled"] = True
-        q["v3ShuffledOffset"] = target
+    prev = None
+
+    for base in master:
+        base_opts = list(base["options"])
+        correct_text = base_opts[base["answerIndex"]]  # 基准答案恒在索引 0
+        existing = current.get(base["id"])
+        reuse = False
+        if existing:
+            ei = existing["answerIndex"]
+            reuse = (
+                0 <= ei < len(existing["options"])
+                and sorted(existing["options"]) == sorted(base_opts)
+                and existing["options"][ei] == correct_text
+            )
+        if reuse:
+            q = dict(existing)
+            q["v3Shuffled"] = True
+            q["v3ShuffledOffset"] = q["answerIndex"]
+            prev = q["answerIndex"]
+        else:
+            q = dict(base)
+            opts = list(base_opts)
+            target = rng.randrange(4)
+            if prev is not None and target == prev:
+                target = (target + 1 + rng.randrange(3)) % 4
+            if target:
+                opts[0], opts[target] = opts[target], opts[0]
+            assert opts[target] == correct_text, f"{base['id']} 交换后答案错位"
+            q["options"] = opts
+            q["answerIndex"] = target
+            q["v3Shuffled"] = True
+            q["v3ShuffledOffset"] = target
+            prev = target
         qs.append(q)
 
     save("questions.json", qs)
-    from collections import Counter
     dist = dict(Counter(q["answerIndex"] for q in qs))
-    print(f"答案打散: 处理 {len(qs)} 题, 分布 {dist}（基于原始基准重建）")
+    print(f"题库重建: {len(qs)} 题, 分布 {dist}（已有题保留位置，新题按基准打散）")
 
 
 def price_cards():
@@ -92,7 +112,7 @@ def boss_rewards():
     data["fragmentRules"] = {
         "name": "英雄碎片",
         "exchangeByTier": TIER_SHARDS,
-        "note": "打蚩尤得英雄碎片，在包裹里按品质兑换任意英雄；升星用的同名碎片另行计算。",
+        "note": "打蚩尤得英雄碎片，在包裹里按品质兑换任意英雄；打到四档（85%伤害）起每天即可兑换1位史诗英雄。升星用的同名碎片另行计算。",
     }
     save("daily_boss.json", data)
     print("Boss奖励: 五档碎片", REWARD_SHARDS, "兑换价", TIER_SHARDS)
@@ -101,7 +121,7 @@ def boss_rewards():
 def verify():
     qs = load("questions.json")
     master = load("questions_master.json")
-    assert len(qs) == len(master) == 291
+    assert len(qs) == len(master) == 485
     by_id = {q["id"]: q for q in master}
 
     # 逐题校验：题干、解析不变；当前答案文本必须与原始基准的正确答案文本一致
@@ -118,14 +138,14 @@ def verify():
     from collections import Counter
     dist = Counter(q["answerIndex"] for q in qs)
     assert all(q.get("v3Shuffled") for q in qs)
-    assert min(dist.values()) > 40, f"答案分布过于集中: {dist}"
+    assert min(dist.values()) > 80, f"答案分布过于集中: {dist}"
     cards = load("hero_cards.json")
     assert len(cards) == 97
     assert all(c["cost"] == TIER_PRICE[c["tier"]] for c in cards)
     bd = load("daily_boss.json")
     assert [r["shards"] for r in bd["rewards"]] == REWARD_SHARDS
     assert bd["fragmentRules"]["exchangeByTier"] == TIER_SHARDS
-    print("校验通过: 291题答案逐题与原基准一致 / 分布均衡 / 97卡定价正确 / Boss碎片正确")
+    print("校验通过: 485题答案逐题与原基准一致 / 分布均衡 / 97卡定价正确 / Boss碎片正确")
 
 
 if __name__ == "__main__":

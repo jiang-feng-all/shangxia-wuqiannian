@@ -6,19 +6,19 @@
     "situation": "天柱折断，洪水猛兽危害人间，你会怎么做？",
     "options": [
       {
-        "text": "炼五色石补天，斩鳌足立四极",
-        "feedback": "传说中女娲正是这样做的。"
-      },
-      {
         "text": "躲进山洞等待天晴",
         "feedback": "消极躲避无法拯救苍生。"
+      },
+      {
+        "text": "炼五色石补天，斩鳌足立四极",
+        "feedback": "传说中女娲正是这样做的。"
       },
       {
         "text": "向猛兽妥协",
         "feedback": "妥协不能平息灾祸。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "传说里女娲补天救人，体现先民与自然抗争的想象。"
   },
   {
@@ -50,19 +50,19 @@
     "situation": "两大部落争夺联盟主导权，如何抉择？",
     "options": [
       {
-        "text": "交战后与黄帝部族融合",
-        "feedback": "传说阪泉之战后炎黄两族融合。"
-      },
-      {
         "text": "战斗到底，绝不相让",
         "feedback": "长期对抗不利于族群发展。"
+      },
+      {
+        "text": "交战后与黄帝部族融合",
+        "feedback": "传说阪泉之战后炎黄两族融合。"
       },
       {
         "text": "放弃部族，远走他乡",
         "feedback": "不符合传说叙事。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "传说阪泉之战后炎黄融合，形成华夏雏形。"
   },
   {
@@ -72,19 +72,19 @@
     "situation": "面对炎黄联军，部族勇猛但大雾弥漫。",
     "options": [
       {
-        "text": "依托部族勇武正面迎战",
-        "feedback": "传说中蚩尤确实勇猛作战。"
+        "text": "独自撤退",
+        "feedback": "不符合传说叙事。"
       },
       {
         "text": "不战而降",
         "feedback": "传说中他并未不战而降。"
       },
       {
-        "text": "独自撤退",
-        "feedback": "不符合传说叙事。"
+        "text": "依托部族勇武正面迎战",
+        "feedback": "传说中蚩尤确实勇猛作战。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "传说蚩尤虽在涿鹿战败，却被后世奉为兵主，形象复杂。"
   },
   {
@@ -94,19 +94,19 @@
     "situation": "人们苦于御寒，看到蚕茧不知如何利用。",
     "options": [
       {
-        "text": "观察蚕茧，抽丝织布",
-        "feedback": "传说中嫘祖正是这样做。"
-      },
-      {
         "text": "把蚕茧丢弃",
         "feedback": "错过了利用蚕丝的机会。"
+      },
+      {
+        "text": "观察蚕茧，抽丝织布",
+        "feedback": "传说中嫘祖正是这样做。"
       },
       {
         "text": "只用兽皮御寒",
         "feedback": "无法满足生活需要。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "传说嫘祖发明养蚕缫丝，推动衣着文明。"
   },
   {
@@ -116,19 +116,19 @@
     "situation": "洪水泛滥，堵截无效，该如何治水？",
     "options": [
       {
-        "text": "改用疏导，凿山通河",
-        "feedback": "禹用疏导之法最终治平洪水。"
+        "text": "举家迁走",
+        "feedback": "无法解决根本问题。"
       },
       {
         "text": "继续加高堤坝堵水",
         "feedback": "鲧用堵截之法失败。"
       },
       {
-        "text": "举家迁走",
-        "feedback": "无法解决根本问题。"
+        "text": "改用疏导，凿山通河",
+        "feedback": "禹用疏导之法最终治平洪水。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "禹改堵为疏，治平洪水，也留下公而忘私的佳话。"
   },
   {
@@ -160,19 +160,19 @@
     "situation": "寒浞势力强大，少康力量尚弱。",
     "options": [
       {
-        "text": "积蓄力量，联络旧部再起",
-        "feedback": "少康正是这样逐步复国。"
-      },
-      {
         "text": "仓促决战",
         "feedback": "力量不足时决战风险大。"
+      },
+      {
+        "text": "积蓄力量，联络旧部再起",
+        "feedback": "少康正是这样逐步复国。"
       },
       {
         "text": "永远避居他乡",
         "feedback": "无法恢复夏朝。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "少康积蓄力量、联络旧部，最终实现中兴。"
   },
   {
@@ -204,19 +204,19 @@
     "situation": "夏桀失道，诸侯离心，商汤兴兵。",
     "options": [
       {
-        "text": "联合诸侯，在鸣条决战",
-        "feedback": "商汤在鸣条击败夏军。"
+        "text": "长期等待，不采取行动",
+        "feedback": "会错失时机。"
       },
       {
         "text": "继续向夏桀称臣",
         "feedback": "无法结束暴政。"
       },
       {
-        "text": "长期等待，不采取行动",
-        "feedback": "会错失时机。"
+        "text": "联合诸侯，在鸣条决战",
+        "feedback": "商汤在鸣条击败夏军。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "商汤在鸣条击败夏军，建立商朝。"
   },
   {
@@ -226,19 +226,19 @@
     "situation": "羌方袭扰边境，商王询问谁能领兵。",
     "options": [
       {
-        "text": "妇好主动请战，率军出征",
-        "feedback": "甲骨文中确有她领兵出征的记载。"
-      },
-      {
         "text": "只派使者议和",
         "feedback": "甲骨文记载的是军事行动。"
+      },
+      {
+        "text": "妇好主动请战，率军出征",
+        "feedback": "甲骨文中确有她领兵出征的记载。"
       },
       {
         "text": "让无经验将领带兵",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "妇好多次率军出征取胜，是有文字可考的早期女将。"
   },
   {
@@ -248,19 +248,19 @@
     "situation": "有人说'商亡全因妲己'，你怎么看？",
     "options": [
       {
-        "text": "查史料，区分文学塑造",
-        "feedback": "商亡原因复杂，形象多来自后世。"
+        "text": "认定她毫无影响",
+        "feedback": "史料不足也不能武断。"
       },
       {
         "text": "完全相信小说",
         "feedback": "容易被戏说误导。"
       },
       {
-        "text": "认定她毫无影响",
-        "feedback": "史料不足也不能武断。"
+        "text": "查史料，区分文学塑造",
+        "feedback": "商亡原因复杂，形象多来自后世。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "妲己形象主要是后世文学塑造，评价历史要回到史料。"
   },
   {
@@ -270,19 +270,19 @@
     "situation": "商军主力远征未归，武王联军突袭。",
     "options": [
       {
-        "text": "联合诸侯，乘虚突袭牧野",
-        "feedback": "周武王正是趁商军主力未归。"
-      },
-      {
         "text": "等待商军主力回师再战",
         "feedback": "会失去战机。"
+      },
+      {
+        "text": "联合诸侯，乘虚突袭牧野",
+        "feedback": "周武王正是趁商军主力未归。"
       },
       {
         "text": "单独挑战纣王",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "牧野之战商军倒戈，商亡周立，是以少胜多的著名战例。"
   },
   {
@@ -292,19 +292,19 @@
     "situation": "管蔡联合武庚叛乱，新生的周王朝面临危机。",
     "options": [
       {
-        "text": "东征三年，平定叛乱",
-        "feedback": "周公东征平定三监之乱。"
+        "text": "容忍叛乱，不加干预",
+        "feedback": "会动摇周朝统治。"
       },
       {
         "text": "放弃成王，自己称王",
         "feedback": "不符合史实。"
       },
       {
-        "text": "容忍叛乱，不加干预",
-        "feedback": "会动摇周朝统治。"
+        "text": "东征三年，平定叛乱",
+        "feedback": "周公东征平定三监之乱。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "周公东征平定三监之乱，奠定西周制度基础。"
   },
   {
@@ -314,19 +314,19 @@
     "situation": "戎狄威胁中原，诸侯各有打算。",
     "options": [
       {
-        "text": "尊王攘夷，会盟诸侯",
-        "feedback": "齐桓公以此凝聚诸侯力量。"
-      },
-      {
         "text": "各自为战，互不联络",
         "feedback": "无法形成合力。"
+      },
+      {
+        "text": "尊王攘夷，会盟诸侯",
+        "feedback": "齐桓公以此凝聚诸侯力量。"
       },
       {
         "text": "向戎狄称臣",
         "feedback": "违背霸业方向。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "齐桓公以尊王攘夷凝聚诸侯，成为春秋首霸。"
   },
   {
@@ -358,19 +358,19 @@
     "situation": "晋楚两军对峙，晋军能否兑现诺言又取胜？",
     "options": [
       {
-        "text": "退避三舍，诱敌深入再反击",
-        "feedback": "晋文公退避三舍后大败楚军。"
-      },
-      {
         "text": "立刻强攻，不顾承诺",
         "feedback": "会失去道义与战机。"
+      },
+      {
+        "text": "退避三舍，诱敌深入再反击",
+        "feedback": "晋文公退避三舍后大败楚军。"
       },
       {
         "text": "不战而降",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "晋文公退避三舍、以退为进，城濮大捷后称霸。"
   },
   {
@@ -380,19 +380,19 @@
     "situation": "齐军强大，鲁军弱小，何时反击？",
     "options": [
       {
-        "text": "待齐军三鼓气竭后再出击",
-        "feedback": "曹刿用一鼓作气、再而衰、三而竭取胜。"
+        "text": "不战而退",
+        "feedback": "无法保卫鲁国。"
       },
       {
         "text": "齐军刚到就迎战",
         "feedback": "此时敌军士气最盛。"
       },
       {
-        "text": "不战而退",
-        "feedback": "无法保卫鲁国。"
+        "text": "待齐军三鼓气竭后再出击",
+        "feedback": "曹刿用一鼓作气、再而衰、三而竭取胜。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "曹刿把握士气变化，帮助鲁国以弱胜强。"
   },
   {
@@ -424,19 +424,19 @@
     "situation": "吴军远道而来，楚军兵力强盛。",
     "options": [
       {
-        "text": "快速突进，直捣楚都",
-        "feedback": "吴军以少胜多，攻入郢都。"
+        "text": "先与楚军长期议和",
+        "feedback": "不符合史实。"
       },
       {
         "text": "原地固守不进",
         "feedback": "远道而来不宜拖延。"
       },
       {
-        "text": "先与楚军长期议和",
-        "feedback": "不符合史实。"
+        "text": "快速突进，直捣楚都",
+        "feedback": "吴军以少胜多，攻入郢都。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "柏举之战吴军以少胜多，体现孙武兵学思想。"
   },
   {
@@ -468,19 +468,19 @@
     "situation": "传说越国欲削弱吴王，如何选择？",
     "options": [
       {
-        "text": "以传说中的献美之计削弱对手",
-        "feedback": "这是后世流传的故事。"
+        "text": "放弃复国",
+        "feedback": "不符合传说叙事。"
       },
       {
         "text": "正面硬拼，不计代价",
         "feedback": "越国初败，需要谋略。"
       },
       {
-        "text": "放弃复国",
-        "feedback": "不符合传说叙事。"
+        "text": "以传说中的献美之计削弱对手",
+        "feedback": "这是后世流传的故事。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "西施故事更多来自后世传说，应标注传说性质。"
   },
   {
@@ -490,19 +490,19 @@
     "situation": "卫国破亡，许穆夫人想回国救亡。",
     "options": [
       {
-        "text": "不顾阻拦，驱车回国并作诗明志",
-        "feedback": "她写下《载驰》表达忧国之情。"
-      },
-      {
         "text": "留在许国，不再过问",
         "feedback": "不符合史实。"
+      },
+      {
+        "text": "不顾阻拦，驱车回国并作诗明志",
+        "feedback": "她写下《载驰》表达忧国之情。"
       },
       {
         "text": "只写诗，不行动",
         "feedback": "她既有诗也有行动。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "许穆夫人以行动和诗歌表达爱国情怀。"
   },
   {
@@ -512,19 +512,19 @@
     "situation": "楚军正在渡河，部下请求半渡而击。",
     "options": [
       {
+        "text": "不战而降",
+        "feedback": "不符合史实。"
+      },
+      {
         "text": "等待楚军成列再战",
         "feedback": "宋襄公这样做，结果大败。"
       },
       {
         "text": "趁半渡时出击",
         "feedback": "这是部下建议，但他拒绝了。"
-      },
-      {
-        "text": "不战而降",
-        "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "resultText": "宋襄公因迂腐失败，故事提醒我们原则与时机都要兼顾。"
   },
   {
@@ -556,19 +556,19 @@
     "situation": "魏军轻敌追击，齐军如何设伏？",
     "options": [
       {
-        "text": "减灶示弱，诱敌深入后伏击",
-        "feedback": "孙膑减灶诱庞涓中伏。"
-      },
-      {
         "text": "增灶示强，吓退敌军",
         "feedback": "与实际战法相反。"
+      },
+      {
+        "text": "减灶示弱，诱敌深入后伏击",
+        "feedback": "孙膑减灶诱庞涓中伏。"
       },
       {
         "text": "正面硬拼",
         "feedback": "无法发挥谋略优势。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "马陵之战孙膑减灶诱敌，庞涓中伏，魏国元气大伤。"
   },
   {
@@ -600,19 +600,19 @@
     "situation": "义渠威胁秦国西部，如何决策？",
     "options": [
       {
-        "text": "以谋略应对，最终平定义渠",
-        "feedback": "宣太后以谋略处理义渠。"
-      },
-      {
         "text": "长期姑息纵容",
         "feedback": "威胁不会自动消失。"
+      },
+      {
+        "text": "以谋略应对，最终平定义渠",
+        "feedback": "宣太后以谋略处理义渠。"
       },
       {
         "text": "放弃西部领土",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "宣太后主政期间平定义渠，解除秦国西部威胁。"
   },
   {
@@ -644,19 +644,19 @@
     "situation": "五国联军形成，是否趁势攻齐？",
     "options": [
       {
-        "text": "联合五国，长驱攻齐",
-        "feedback": "乐毅连下齐七十余城。"
-      },
-      {
         "text": "各自撤军",
         "feedback": "无法取得战果。"
+      },
+      {
+        "text": "联合五国，长驱攻齐",
+        "feedback": "乐毅连下齐七十余城。"
       },
       {
         "text": "先与齐国议和",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "乐毅率五国联军破齐，几乎灭齐，展现联军指挥能力。"
   },
   {
@@ -688,19 +688,19 @@
     "situation": "传统车战难以应对游牧骑兵。",
     "options": [
       {
-        "text": "改穿胡服，训练骑兵",
-        "feedback": "赵武灵王推行胡服骑射。"
+        "text": "放弃边防",
+        "feedback": "不符合史实。"
       },
       {
         "text": "坚持传统车战",
         "feedback": "难以应对骑兵。"
       },
       {
-        "text": "放弃边防",
-        "feedback": "不符合史实。"
+        "text": "改穿胡服，训练骑兵",
+        "feedback": "赵武灵王推行胡服骑射。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "胡服骑射让赵国军力增强，是战国重要改革。"
   },
   {
@@ -710,19 +710,19 @@
     "situation": "秦国积弱，旧贵族反对改革。",
     "options": [
       {
-        "text": "奖励耕战，推行县制，坚决变法",
-        "feedback": "商鞅变法使秦国强大。"
-      },
-      {
         "text": "维持旧制",
         "feedback": "秦国难以变强。"
+      },
+      {
+        "text": "奖励耕战，推行县制，坚决变法",
+        "feedback": "商鞅变法使秦国强大。"
       },
       {
         "text": "只学不改",
         "feedback": "无法改变国力。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "商鞅变法使秦国迅速强大，但也触动旧贵族利益。"
   },
   {
@@ -732,19 +732,19 @@
     "situation": "秦国日渐强大，六国各自为政。",
     "options": [
       {
-        "text": "游说六国合纵抗秦",
-        "feedback": "苏秦推动六国合纵。"
+        "text": "不参与外交",
+        "feedback": "无法应对秦国。"
       },
       {
         "text": "各自事秦",
         "feedback": "会降低六国生存空间。"
       },
       {
-        "text": "不参与外交",
-        "feedback": "无法应对秦国。"
+        "text": "游说六国合纵抗秦",
+        "feedback": "苏秦推动六国合纵。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "苏秦合纵抗秦，体现战国纵横家的外交智慧。"
   },
   {
@@ -754,19 +754,19 @@
     "situation": "六国并立，秦国已具备统一实力。",
     "options": [
       {
-        "text": "远交近攻，逐个击破",
-        "feedback": "秦国采取远交近攻统一六国。"
-      },
-      {
         "text": "同时进攻六国",
         "feedback": "不符合史实。"
+      },
+      {
+        "text": "远交近攻，逐个击破",
+        "feedback": "秦国采取远交近攻统一六国。"
       },
       {
         "text": "满足于偏安一隅",
         "feedback": "秦国最终选择统一。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "秦统一后建立中央集权制度，影响深远。"
   },
   {
@@ -776,19 +776,19 @@
     "situation": "匈奴南下，河南地被占。",
     "options": [
       {
-        "text": "率军北击，收复河南地",
-        "feedback": "蒙恬北击匈奴并收复河南地。"
+        "text": "只修长城不反击",
+        "feedback": "秦军采取了军事反击。"
       },
       {
         "text": "迁都避敌",
         "feedback": "不符合史实。"
       },
       {
-        "text": "只修长城不反击",
-        "feedback": "秦军采取了军事反击。"
+        "text": "率军北击，收复河南地",
+        "feedback": "蒙恬北击匈奴并收复河南地。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "蒙恬北击匈奴、修筑长城，巩固秦朝北疆。"
   },
   {
@@ -820,19 +820,19 @@
     "situation": "戍卒心怀恐惧，如何发动众人？",
     "options": [
       {
-        "text": "用鱼腹丹书、篝火狐鸣制造舆论",
-        "feedback": "吴广用这些方法凝聚人心。"
-      },
-      {
         "text": "只靠个人勇武",
         "feedback": "难以组织众人。"
+      },
+      {
+        "text": "用鱼腹丹书、篝火狐鸣制造舆论",
+        "feedback": "吴广用这些方法凝聚人心。"
       },
       {
         "text": "隐瞒秦律",
         "feedback": "无法说明起义原因。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "吴广与陈胜用舆论发动戍卒，掀起反秦浪潮。"
   },
   {
@@ -864,19 +864,19 @@
     "situation": "秦王子婴投降，关中人心不稳。",
     "options": [
       {
-        "text": "约法三章，安民告示",
-        "feedback": "刘邦以此稳定关中。"
-      },
-      {
         "text": "纵兵劫掠",
         "feedback": "会失去民心。"
+      },
+      {
+        "text": "约法三章，安民告示",
+        "feedback": "刘邦以此稳定关中。"
       },
       {
         "text": "立刻称帝",
         "feedback": "不符合当时策略。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "刘邦约法三章赢得关中民心，为建立汉朝奠基。"
   },
   {
@@ -908,19 +908,19 @@
     "situation": "刘邦去世，朝局不稳。",
     "options": [
       {
-        "text": "临朝称制，延续休养生息",
-        "feedback": "吕后稳定汉初政局。"
-      },
-      {
         "text": "立刻发动大战",
         "feedback": "汉初需要恢复。"
+      },
+      {
+        "text": "临朝称制，延续休养生息",
+        "feedback": "吕后稳定汉初政局。"
       },
       {
         "text": "放弃朝政",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "吕后临朝称制，延续休养生息，稳住汉初局面。"
   },
   {
@@ -930,19 +930,19 @@
     "situation": "匈奴袭扰边境，汉军准备反击。",
     "options": [
       {
-        "text": "率军出塞，寻机歼敌",
-        "feedback": "卫青多次率军出击匈奴。"
+        "text": "只守不攻",
+        "feedback": "无法解除边患。"
       },
       {
         "text": "继续和亲避战",
         "feedback": "汉武帝时期转为反击。"
       },
       {
-        "text": "只守不攻",
-        "feedback": "无法解除边患。"
+        "text": "率军出塞，寻机歼敌",
+        "feedback": "卫青多次率军出击匈奴。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "卫青多次出击匈奴，为汉匈战争胜利立下大功。"
   },
   {
@@ -952,19 +952,19 @@
     "situation": "汉军远征漠北，寻找匈奴主力。",
     "options": [
       {
-        "text": "骑兵深入，快速突袭",
-        "feedback": "霍去病深入漠北，封狼居胥。"
-      },
-      {
         "text": "停在边境防守",
         "feedback": "漠北之战是主动远征。"
+      },
+      {
+        "text": "骑兵深入，快速突袭",
+        "feedback": "霍去病深入漠北，封狼居胥。"
       },
       {
         "text": "等待匈奴南下",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "漠北之战后漠南无王庭，汉匈攻守易势。"
   },
   {
@@ -996,19 +996,19 @@
     "situation": "新军数十万围昆阳，守军不足万人。",
     "options": [
       {
-        "text": "突围搬兵，敢死队冲击中军",
-        "feedback": "刘秀内外夹击大破新军。"
+        "text": "开城投降",
+        "feedback": "不符合史实。"
       },
       {
         "text": "死守不出",
         "feedback": "无法解围。"
       },
       {
-        "text": "开城投降",
-        "feedback": "不符合史实。"
+        "text": "突围搬兵，敢死队冲击中军",
+        "feedback": "刘秀内外夹击大破新军。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "昆阳之战是中国历史上著名以少胜多战例，为东汉建立奠基。"
   },
   {
@@ -1040,19 +1040,19 @@
     "situation": "才女身陷匈奴，汉廷是否接回？",
     "options": [
       {
-        "text": "派使者接回，整理文化典籍",
-        "feedback": "曹操派使者接回蔡文姬。"
+        "text": "发动大战",
+        "feedback": "接回文姬主要通过使者。"
       },
       {
         "text": "不管不问",
         "feedback": "不符合史实。"
       },
       {
-        "text": "发动大战",
-        "feedback": "接回文姬主要通过使者。"
+        "text": "派使者接回，整理文化典籍",
+        "feedback": "曹操派使者接回蔡文姬。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "文姬归汉体现对文化与人才的珍视。"
   },
   {
@@ -1084,19 +1084,19 @@
     "situation": "西行之路危险，使者被扣留。",
     "options": [
       {
-        "text": "持汉节不屈，完成使命",
-        "feedback": "张骞持节十余年，最终完成使命。"
+        "text": "投降匈奴",
+        "feedback": "张骞始终持汉节。"
       },
       {
         "text": "放弃使命回国",
         "feedback": "不符合史实。"
       },
       {
-        "text": "投降匈奴",
-        "feedback": "张骞始终持汉节。"
+        "text": "持汉节不屈，完成使命",
+        "feedback": "张骞持节十余年，最终完成使命。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "张骞凿空西域，促进东西方交流。"
   },
   {
@@ -1106,19 +1106,19 @@
     "situation": "七国叛乱，朝廷派将平叛。",
     "options": [
       {
-        "text": "坚壁断粮，以梁疲敌",
-        "feedback": "周亚夫三个月平定七国之乱。"
-      },
-      {
         "text": "立刻全线决战",
         "feedback": "叛军势大，不宜速战。"
+      },
+      {
+        "text": "坚壁断粮，以梁疲敌",
+        "feedback": "周亚夫三个月平定七国之乱。"
       },
       {
         "text": "放弃关中",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "周亚夫平定七国之乱，加强中央集权。"
   },
   {
@@ -1150,19 +1150,19 @@
     "situation": "袁绍兵多粮足，曹操兵力较少。",
     "options": [
       {
-        "text": "奇袭乌巢，烧毁粮草",
-        "feedback": "曹操奇袭乌巢大破袁军。"
-      },
-      {
         "text": "正面硬拼兵力",
         "feedback": "曹操兵力不占优。"
+      },
+      {
+        "text": "奇袭乌巢，烧毁粮草",
+        "feedback": "曹操奇袭乌巢大破袁军。"
       },
       {
         "text": "主动投降",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "官渡之战曹操以少胜多，奠定统一北方基础。"
   },
   {
@@ -1194,19 +1194,19 @@
     "situation": "董卓专权，吕布为其助力。",
     "options": [
       {
-        "text": "以传说中的连环计离间二人",
-        "feedback": "这是《三国演义》的文学情节。"
-      },
-      {
         "text": "正面刺杀",
         "feedback": "不符合文学情节。"
+      },
+      {
+        "text": "以传说中的连环计离间二人",
+        "feedback": "这是《三国演义》的文学情节。"
       },
       {
         "text": "什么都不做",
         "feedback": "无法推动故事。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "貂蝉是文学形象，连环计体现小说叙事，不能当史实。"
   },
   {
@@ -1238,19 +1238,19 @@
     "situation": "宛城被围，城中粮尽，求援困难。",
     "options": [
       {
-        "text": "率勇士突围搬救兵",
-        "feedback": "荀灌娘突围求援解围。"
-      },
-      {
         "text": "开城投降",
         "feedback": "不符合史实。"
+      },
+      {
+        "text": "率勇士突围搬救兵",
+        "feedback": "荀灌娘突围求援解围。"
       },
       {
         "text": "坐等敌军撤退",
         "feedback": "无法解围。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "荀灌娘突围求援，解宛城之围，是少年英雄典范。"
   },
   {
@@ -1260,19 +1260,19 @@
     "situation": "前秦大军南下，东晋兵力较少。",
     "options": [
       {
-        "text": "请秦军后撤，趁乱渡水突击",
-        "feedback": "晋军趁秦军后撤阵脚松动渡水猛攻。"
+        "text": "弃都南逃",
+        "feedback": "不符合史实。"
       },
       {
         "text": "主动决战，硬拼兵力",
         "feedback": "东晋兵力不占优。"
       },
       {
-        "text": "弃都南逃",
-        "feedback": "不符合史实。"
+        "text": "请秦军后撤，趁乱渡水突击",
+        "feedback": "晋军趁秦军后撤阵脚松动渡水猛攻。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "淝水之战东晋以少胜多，前秦瓦解，南北对峙延续。"
   },
   {
@@ -1304,19 +1304,19 @@
     "situation": "朝廷支持有限，祖逖仍想收复失地。",
     "options": [
       {
-        "text": "中流击楫，率军北伐",
-        "feedback": "祖逖北伐收复河南失地。"
+        "text": "放弃北伐",
+        "feedback": "不符合史实。"
       },
       {
         "text": "等待朝廷全力支持",
         "feedback": "朝廷支持有限。"
       },
       {
-        "text": "放弃北伐",
-        "feedback": "不符合史实。"
+        "text": "中流击楫，率军北伐",
+        "feedback": "祖逖北伐收复河南失地。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "祖逖闻鸡起舞、中流击楫，是东晋北伐名将。"
   },
   {
@@ -1348,19 +1348,19 @@
     "situation": "岭南局势动荡，如何抉择？",
     "options": [
       {
-        "text": "维护统一，安定岭南",
-        "feedback": "冼夫人协助隋朝统一岭南。"
+        "text": "坐视混乱",
+        "feedback": "她致力于稳定地方。"
       },
       {
         "text": "割据自立",
         "feedback": "不符合史实。"
       },
       {
-        "text": "坐视混乱",
-        "feedback": "她致力于稳定地方。"
+        "text": "维护统一，安定岭南",
+        "feedback": "冼夫人协助隋朝统一岭南。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "冼夫人维护岭南稳定，是真实存在的女性领袖。"
   },
   {
@@ -1370,19 +1370,19 @@
     "situation": "南北分裂多年，隋军准备渡江。",
     "options": [
       {
-        "text": "分路渡江，攻入建康",
-        "feedback": "贺若弼、韩擒虎渡江灭陈。"
-      },
-      {
         "text": "长期隔江对峙",
         "feedback": "隋朝选择进攻。"
+      },
+      {
+        "text": "分路渡江，攻入建康",
+        "feedback": "贺若弼、韩擒虎渡江灭陈。"
       },
       {
         "text": "承认陈朝独立",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "隋灭陈，南北重归一统，为隋唐盛世奠基。"
   },
   {
@@ -1414,19 +1414,19 @@
     "situation": "关中局势未定，李渊起兵。",
     "options": [
       {
-        "text": "散财聚众，组建娘子军响应",
-        "feedback": "平阳公主在关中组织娘子军。"
-      },
-      {
         "text": "闭门不出",
         "feedback": "不符合史实。"
+      },
+      {
+        "text": "散财聚众，组建娘子军响应",
+        "feedback": "平阳公主在关中组织娘子军。"
       },
       {
         "text": "投靠隋朝",
         "feedback": "她响应李渊起义。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "平阳公主组建娘子军，是唐初女性军事代表。"
   },
   {
@@ -1458,19 +1458,19 @@
     "situation": "安史之乱爆发，随行禁军哗变。",
     "options": [
       {
-        "text": "辨析史料，不简单归咎个人",
-        "feedback": "安史之乱原因复杂，不能全归咎于杨玉环。"
-      },
-      {
         "text": "认定她一人导致战乱",
         "feedback": "这是片面的历史观。"
+      },
+      {
+        "text": "辨析史料，不简单归咎个人",
+        "feedback": "安史之乱原因复杂，不能全归咎于杨玉环。"
       },
       {
         "text": "认为与她毫无关系",
         "feedback": "也不能武断切断所有关联。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "杨玉环是史实人物，评价历史应避免简单归因。"
   },
   {
@@ -1480,19 +1480,19 @@
     "situation": "朝廷决定与吐蕃和亲，公主远嫁。",
     "options": [
       {
-        "text": "远嫁吐蕃，带去文化技术",
-        "feedback": "文成公主入藏促进交流。"
+        "text": "发动战争",
+        "feedback": "和亲是当时的政策选择。"
       },
       {
         "text": "拒绝和亲",
         "feedback": "不符合史实。"
       },
       {
-        "text": "发动战争",
-        "feedback": "和亲是当时的政策选择。"
+        "text": "远嫁吐蕃，带去文化技术",
+        "feedback": "文成公主入藏促进交流。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "文成公主入藏促进汉藏交流与民族交融。"
   },
   {
@@ -1524,19 +1524,19 @@
     "situation": "七千人护送元颢北还，敌众我寡。",
     "options": [
       {
-        "text": "连下城池，快速推进洛阳",
-        "feedback": "陈庆之四十七战全胜，直入洛阳。"
+        "text": "立刻撤军",
+        "feedback": "不符合史实。"
       },
       {
         "text": "原地防守",
         "feedback": "北伐需要快速推进。"
       },
       {
-        "text": "立刻撤军",
-        "feedback": "不符合史实。"
+        "text": "连下城池，快速推进洛阳",
+        "feedback": "陈庆之四十七战全胜，直入洛阳。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "陈庆之白袍北伐，以少胜多，连下三十二城。"
   },
   {
@@ -1546,19 +1546,19 @@
     "situation": "叛军势大，两京失守。",
     "options": [
       {
-        "text": "收复两京，联合回纥",
-        "feedback": "郭子仪收复长安洛阳，单骑退回纥。"
-      },
-      {
         "text": "放弃关中",
         "feedback": "不符合史实。"
+      },
+      {
+        "text": "收复两京，联合回纥",
+        "feedback": "郭子仪收复长安洛阳，单骑退回纥。"
       },
       {
         "text": "向叛军称臣",
         "feedback": "郭子仪坚持平叛。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "郭子仪平定安史之乱，功高善终，为唐代名将典范。"
   },
   {
@@ -1590,19 +1590,19 @@
     "situation": "北汉契丹联军来攻，后周军心不稳。",
     "options": [
       {
-        "text": "皇帝亲征，督战击退联军",
-        "feedback": "柴荣亲征高平，大败联军。"
+        "text": "不战而降",
+        "feedback": "柴荣选择迎战。"
       },
       {
         "text": "弃都南逃",
         "feedback": "不符合史实。"
       },
       {
-        "text": "不战而降",
-        "feedback": "柴荣选择迎战。"
+        "text": "皇帝亲征，督战击退联军",
+        "feedback": "柴荣亲征高平，大败联军。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "高平之战柴荣亲征获胜，为后周强盛和北宋统一奠基。"
   },
   {
@@ -1634,19 +1634,19 @@
     "situation": "辽军南下，杨业率少量兵马迎战。",
     "options": [
       {
-        "text": "以少胜多，大破辽军",
-        "feedback": "杨业雁门关以少胜多。"
+        "text": "等待辽军撤退",
+        "feedback": "他主动出击。"
       },
       {
         "text": "弃关而逃",
         "feedback": "不符合史实。"
       },
       {
-        "text": "等待辽军撤退",
-        "feedback": "他主动出击。"
+        "text": "以少胜多，大破辽军",
+        "feedback": "杨业雁门关以少胜多。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "杨业雁门关大捷，是杨家将传说的历史原型。"
   },
   {
@@ -1678,19 +1678,19 @@
     "situation": "金军北返，韩世忠率水军拦截。",
     "options": [
       {
-        "text": "水军围困，梁红玉擂鼓助战",
-        "feedback": "韩世忠困金军四十八天。"
+        "text": "陆军追击",
+        "feedback": "主要是水战。"
       },
       {
         "text": "放金军通过",
         "feedback": "不符合史实。"
       },
       {
-        "text": "陆军追击",
-        "feedback": "主要是水战。"
+        "text": "水军围困，梁红玉擂鼓助战",
+        "feedback": "韩世忠困金军四十八天。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "黄天荡之战梁红玉擂鼓助战，金军受挫，南宋局势稍稳。"
   },
   {
@@ -1722,19 +1722,19 @@
     "situation": "金军主力集结，蒙古骑兵南下。",
     "options": [
       {
-        "text": "集中骑兵突击，各个击破",
-        "feedback": "蒙古军在野狐岭大破金军。"
+        "text": "不战而退",
+        "feedback": "不符合史实。"
       },
       {
         "text": "长期围城",
         "feedback": "蒙古军以机动战见长。"
       },
       {
-        "text": "不战而退",
-        "feedback": "不符合史实。"
+        "text": "集中骑兵突击，各个击破",
+        "feedback": "蒙古军在野狐岭大破金军。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "野狐岭之战金军主力受挫，金朝由盛转衰。"
   },
   {
@@ -1744,19 +1744,19 @@
     "situation": "元军逼近临安，朝廷危急。",
     "options": [
       {
-        "text": "组织义军勤王，兵败不屈",
-        "feedback": "文天祥起兵勤王，被俘后坚贞不屈。"
-      },
-      {
         "text": "立即投降",
         "feedback": "不符合史实。"
+      },
+      {
+        "text": "组织义军勤王，兵败不屈",
+        "feedback": "文天祥起兵勤王，被俘后坚贞不屈。"
       },
       {
         "text": "弃城逃跑",
         "feedback": "他选择勤王。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "文天祥以忠节气节留名，诗句成为中华精神象征。"
   },
   {
@@ -1766,19 +1766,19 @@
     "situation": "陈友谅兵力强盛，双方决战鄱阳湖。",
     "options": [
       {
-        "text": "利用火攻与风向决战",
-        "feedback": "朱元璋火攻击败陈友谅。"
+        "text": "长期围困不战",
+        "feedback": "决战发生在鄱阳湖。"
       },
       {
         "text": "主动撤退",
         "feedback": "不符合史实。"
       },
       {
-        "text": "长期围困不战",
-        "feedback": "决战发生在鄱阳湖。"
+        "text": "利用火攻与风向决战",
+        "feedback": "朱元璋火攻击败陈友谅。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "鄱阳湖之战朱元璋以少胜多，奠定明朝建立基础。"
   },
   {
@@ -1788,19 +1788,19 @@
     "situation": "朱元璋用法严峻，大臣人人自危。",
     "options": [
       {
-        "text": "以仁厚劝谏，保护臣民",
-        "feedback": "马皇后常以仁厚劝谏朱元璋。"
-      },
-      {
         "text": "推动更严酷刑罚",
         "feedback": "与史实相反。"
+      },
+      {
+        "text": "以仁厚劝谏，保护臣民",
+        "feedback": "马皇后常以仁厚劝谏朱元璋。"
       },
       {
         "text": "从不进言",
         "feedback": "她常进言劝谏。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "马皇后以仁厚劝谏，在明初政治中发挥温和影响。"
   },
   {
@@ -1810,19 +1810,19 @@
     "situation": "建文帝削藩，燕王起兵'清君侧'。",
     "options": [
       {
-        "text": "起兵南下，最终攻入南京",
-        "feedback": "朱棣经四年战争即位。"
+        "text": "投降建文帝",
+        "feedback": "朱棣选择起兵。"
       },
       {
         "text": "接受削藩，返回封地",
         "feedback": "不符合史实。"
       },
       {
-        "text": "投降建文帝",
-        "feedback": "朱棣选择起兵。"
+        "text": "起兵南下，最终攻入南京",
+        "feedback": "朱棣经四年战争即位。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "靖难之役后朱棣即位，迁都北京，开创永乐盛世。"
   },
   {
@@ -1854,19 +1854,19 @@
     "situation": "倭寇侵扰东南，官军屡战不利。",
     "options": [
       {
-        "text": "练戚家军，用鸳鸯阵九战九捷",
-        "feedback": "戚继光台州大捷。"
-      },
-      {
         "text": "被动防守",
         "feedback": "戚继光主动出击。"
+      },
+      {
+        "text": "练戚家军，用鸳鸯阵九战九捷",
+        "feedback": "戚继光台州大捷。"
       },
       {
         "text": "弃城撤退",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "戚继光抗倭九战九捷，保卫东南沿海。"
   },
   {
@@ -1898,19 +1898,19 @@
     "situation": "明成祖决定派遣船队远航。",
     "options": [
       {
-        "text": "率庞大船队七下西洋",
-        "feedback": "郑和七下西洋，促进交流。"
+        "text": "只派小船试探",
+        "feedback": "船队规模庞大。"
       },
       {
         "text": "关闭海疆",
         "feedback": "与史实相反。"
       },
       {
-        "text": "只派小船试探",
-        "feedback": "船队规模庞大。"
+        "text": "率庞大船队七下西洋",
+        "feedback": "郑和七下西洋，促进交流。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "郑和下西洋是世界航海史上的壮举，促进中外交流。"
   },
   {
@@ -1920,19 +1920,19 @@
     "situation": "皇帝多年不朝，朝政积弊。",
     "options": [
       {
-        "text": "备棺上疏，直言进谏",
-        "feedback": "海瑞以刚正闻名。"
-      },
-      {
         "text": "沉默不语",
         "feedback": "他选择直言。"
+      },
+      {
+        "text": "备棺上疏，直言进谏",
+        "feedback": "海瑞以刚正闻名。"
       },
       {
         "text": "投靠权臣",
         "feedback": "与史实不符。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "海瑞上疏直言，体现清官的勇气与廉洁。"
   },
   {
@@ -1942,19 +1942,19 @@
     "situation": "财政困难，吏治腐败。",
     "options": [
       {
-        "text": "推行一条鞭法与考成法",
-        "feedback": "张居正改革整顿财政吏治。"
+        "text": "加重赋税不管民生",
+        "feedback": "与改革方向不符。"
       },
       {
         "text": "维持旧制",
         "feedback": "改革才带来回升。"
       },
       {
-        "text": "加重赋税不管民生",
-        "feedback": "与改革方向不符。"
+        "text": "推行一条鞭法与考成法",
+        "feedback": "张居正改革整顿财政吏治。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "张居正改革让明朝一度中兴，体现改革家的魄力。"
   },
   {
@@ -1964,19 +1964,19 @@
     "situation": "明军四路合击后金。",
     "options": [
       {
-        "text": "集中兵力，各个击破",
-        "feedback": "努尔哈赤五日破三路，明军大败。"
-      },
-      {
         "text": "四面分兵迎战",
         "feedback": "他会集中优势兵力。"
+      },
+      {
+        "text": "集中兵力，各个击破",
+        "feedback": "努尔哈赤五日破三路，明军大败。"
       },
       {
         "text": "主动议和",
         "feedback": "不符合史实。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "萨尔浒之战后金获胜，成为明清兴亡转折点。"
   },
   {
@@ -1986,19 +1986,19 @@
     "situation": "后金军围城，明军兵力有限。",
     "options": [
       {
-        "text": "凭城坚守，用红夷大炮反击",
-        "feedback": "袁崇焕守宁远获胜。"
+        "text": "弃城撤退",
+        "feedback": "不符合史实。"
       },
       {
         "text": "主动出城决战",
         "feedback": "明军选择凭城坚守。"
       },
       {
-        "text": "弃城撤退",
-        "feedback": "不符合史实。"
+        "text": "凭城坚守，用红夷大炮反击",
+        "feedback": "袁崇焕守宁远获胜。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "宁远之战明军获胜，袁崇焕以守城战闻名。"
   },
   {
@@ -2008,19 +2008,19 @@
     "situation": "荷兰殖民者占据台湾，凭借坚船利炮。",
     "options": [
       {
-        "text": "渡海围城，断其补给",
-        "feedback": "郑成功围困热兰遮城九个月，荷兰投降。"
-      },
-      {
         "text": "放弃渡海",
         "feedback": "郑成功坚持进攻。"
+      },
+      {
+        "text": "渡海围城，断其补给",
+        "feedback": "郑成功围困热兰遮城九个月，荷兰投降。"
       },
       {
         "text": "只靠谈判",
         "feedback": "最终以军事围困迫使投降。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "郑成功收复台湾，维护国家领土完整，是民族英雄。"
   },
   {
@@ -2030,19 +2030,19 @@
     "situation": "沙俄侵入黑龙江流域，筑城据守。",
     "options": [
       {
-        "text": "两次出兵击败入侵者",
-        "feedback": "清军雅克萨获胜，后订《尼布楚条约》。"
+        "text": "只靠和谈",
+        "feedback": "先有军事反击才有谈判。"
       },
       {
         "text": "放弃黑龙江流域",
         "feedback": "清朝坚决反击。"
       },
       {
-        "text": "只靠和谈",
-        "feedback": "先有军事反击才有谈判。"
+        "text": "两次出兵击败入侵者",
+        "feedback": "清军雅克萨获胜，后订《尼布楚条约》。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "雅克萨之战击败沙俄入侵，《尼布楚条约》划定中俄东段边界。"
   },
   {
@@ -2052,19 +2052,19 @@
     "situation": "幼帝即位，朝局复杂。",
     "options": [
       {
-        "text": "辅佐幼帝，稳定政局",
-        "feedback": "孝庄辅佐顺治、康熙。"
-      },
-      {
         "text": "垂帘专权到底",
         "feedback": "她更多是辅佐角色。"
+      },
+      {
+        "text": "辅佐幼帝，稳定政局",
+        "feedback": "孝庄辅佐顺治、康熙。"
       },
       {
         "text": "退出政治",
         "feedback": "她在清初政治中作用重要。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "resultText": "孝庄太后辅佐两代皇帝，是清初重要女政治家。"
   },
   {
@@ -2096,19 +2096,19 @@
     "situation": "内忧外患，朝廷面临多种选择。",
     "options": [
       {
-        "text": "结合史实分析多种应对",
-        "feedback": "晚清局势复杂，需具体分析。"
+        "text": "认为与她无关",
+        "feedback": "也不能完全割裂。"
       },
       {
         "text": "简单归咎于一人",
         "feedback": "历史评价不能简单化。"
       },
       {
-        "text": "认为与她无关",
-        "feedback": "也不能完全割裂。"
+        "text": "结合史实分析多种应对",
+        "feedback": "晚清局势复杂，需具体分析。"
       }
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "resultText": "慈禧是晚清史实人物，评价应结合具体历史背景。"
   },
   {

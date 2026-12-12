@@ -93,7 +93,7 @@ class _HeroGrowthPageState extends State<HeroGrowthPage> {
           children: [
             Row(
               children: [
-                HeroImage(assetPath: card.image, name: card.name, size: 96, framed: true),
+                HeroImage(assetPath: card.image, name: card.name, size: 96, framed: true, tier: card.tier),
                 const SizedBox(width: 16),
                 Expanded(
                   child: Column(
