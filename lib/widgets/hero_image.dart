@@ -1,34 +1,58 @@
 import 'package:flutter/material.dart';
 
-/// 英雄插画占位组件：专属图片未内置时用色块+首字代替，保证 App 可运行。
+/// 英雄插画组件：专属图片未内置时用色块+首字代替，保证 App 可运行。
+/// framed=true 时加竹青描边 + 米白衬底的水墨画框，用于图鉴/成长/抽卡/商店展示。
 class HeroImage extends StatelessWidget {
   final String assetPath;
   final String name;
   final double? size; // null 表示撑满父容器
+  final bool framed; // 是否加国风描边框
 
   const HeroImage({
     super.key,
     required this.assetPath,
     required this.name,
     this.size = 96,
+    this.framed = false,
   });
 
   @override
   Widget build(BuildContext context) {
-    if (assetPath.isEmpty) return _placeholder();
-    return Image.asset(
-      assetPath,
+    if (!framed) return _image(fill: false);
+    return Container(
       width: size,
       height: size,
-      fit: BoxFit.cover,
-      errorBuilder: (_, __, ___) => _placeholder(),
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: const Color(0xFFF5EFE1), // 米白衬底
+        borderRadius: BorderRadius.circular(10),
+        border: Border.all(color: const Color(0xFF6E8F7D), width: 1.6), // 竹青描边
+        boxShadow: const [
+          BoxShadow(color: Colors.black12, blurRadius: 4, offset: Offset(0, 2)),
+        ],
+      ),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(7),
+        child: _image(fill: true),
+      ),
     );
   }
 
-  Widget _placeholder() {
+  Widget _image({required bool fill}) {
+    if (assetPath.isEmpty) return _placeholder(fill: fill);
+    return Image.asset(
+      assetPath,
+      width: fill ? null : size,
+      height: fill ? null : size,
+      fit: BoxFit.cover,
+      errorBuilder: (_, __, ___) => _placeholder(fill: fill),
+    );
+  }
+
+  Widget _placeholder({required bool fill}) {
     return SizedBox(
-      width: size,
-      height: size,
+      width: fill ? double.infinity : size,
+      height: fill ? double.infinity : size,
       child: Container(
         decoration: BoxDecoration(
           color: const Color(0xFF6E8F7D).withOpacity(0.16),

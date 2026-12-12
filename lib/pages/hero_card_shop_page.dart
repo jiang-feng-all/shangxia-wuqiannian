@@ -88,7 +88,7 @@ class _HeroCardShopPageState extends State<HeroCardShopPage> {
                         margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
                         child: ListTile(
                           leading: HeroImage(
-                              assetPath: card.image, name: card.name, size: 52),
+                              assetPath: card.image, name: card.name, size: 52, framed: true),
                           title: Row(
                             children: [
                               Text('${card.name} · ${card.title}'),

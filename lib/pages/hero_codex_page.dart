@@ -123,7 +123,7 @@ class _HeroCodexPageState extends State<HeroCodexPage> {
           children: [
             Expanded(
               child: owned
-                  ? HeroImage(assetPath: card.image, name: card.name, size: null)
+                  ? HeroImage(assetPath: card.image, name: card.name, size: null, framed: true)
                   : Container(
                       color: Colors.grey.shade300,
                       alignment: Alignment.center,

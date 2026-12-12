@@ -18,6 +18,13 @@ class AppTheme {
       onSurface: ink,
     ),
     scaffoldBackgroundColor: rice,
+    // 全局卡片统一圆角 + 米白宣纸底，呼应水墨国风（自动适配 SDK 的 CardTheme 类型）
+    cardTheme: ThemeData.light().cardTheme.copyWith(
+          elevation: 1,
+          color: const Color(0xFFFDFBF4),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+          margin: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+        ),
     appBarTheme: const AppBarTheme(
       backgroundColor: cinnabar,
       foregroundColor: Colors.white,

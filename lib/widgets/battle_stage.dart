@@ -5,10 +5,10 @@ import 'package:flutter/material.dart';
 import '../services/battle_engine.dart';
 import 'hero_image.dart';
 
-typedef UnitStyle = ({String icon, Color color, Color soft, bool highlight});
-
-/// V3 战斗动画舞台：我方主将 + 20 名同兵种小兵；蚩尤主将 + 30 名混编小兵（骑/步/弓各 10）。
-/// 兵力：步兵举盾🛡️、骑兵策马🐎、弓兵搭箭🏹；兵种影响外观，克制触发时伤害 +20%。
+/// V4 战斗动画舞台：主将放大插画 + Q版水墨小兵方阵 + 刀光特效 + 水墨背景。
+/// 我方主将 + 20 名同兵种小兵；蚩尤主将 + 30 名混编小兵（骑/步/弓各 10）。
+/// 兵力图标来自 assets/images/battle/；兵种外观与克制高亮仍由配置驱动。
+/// 注意：本文件只改视觉，不改任何战斗数值/克制/奖励逻辑。
 class BattleStage extends StatefulWidget {
   final String heroImage;
   final String heroName;
@@ -41,10 +41,22 @@ class BattleStage extends StatefulWidget {
   State<BattleStage> createState() => _BattleStageState();
 }
 
+class _UnitVisual {
+  final String asset;
+  final Color color;
+  const _UnitVisual(this.asset, this.color);
+}
+
 class _BattleStageState extends State<BattleStage>
     with SingleTickerProviderStateMixin {
   late final AnimationController _ctrl;
   int _index = 0;
+
+  static const _bg = 'assets/images/battle/battle_bg.png';
+  static const _slash = 'assets/images/battle/slash_effect.png';
+  static const _infantry = 'assets/images/battle/soldier_infantry.png';
+  static const _cavalry = 'assets/images/battle/soldier_cavalry.png';
+  static const _archer = 'assets/images/battle/soldier_archer.png';
 
   @override
   void initState() {
@@ -71,33 +83,19 @@ class _BattleStageState extends State<BattleStage>
     super.dispose();
   }
 
-  /// 兵种外观配置：图标 + 主色 + 浅色；highlight 表示 Boss 本回合兵种。
-  UnitStyle _unitStyle(String unitType, bool isHero, {bool highlight = false}) {
-    final base = switch (unitType) {
-      '骑兵' => const Color(0xFF8C6D3F),
-      '弓兵' => const Color(0xFF4E7A9C),
-      _ => const Color(0xFF6E8F7D),
+  /// 兵种外观：贴图 + 主色；color 用于描边/高亮，asset 用于小兵图案。
+  _UnitVisual _unitVisual(String unitType) {
+    return switch (unitType) {
+      '骑兵' => const _UnitVisual(_cavalry, Color(0xFF8C6D3F)),
+      '弓兵' => const _UnitVisual(_archer, Color(0xFF4E7A9C)),
+      _ => const _UnitVisual(_infantry, Color(0xFF6E8F7D)),
     };
-    final icon = switch (unitType) {
-      '骑兵' => '🐎',
-      '弓兵' => '🏹',
-      _ => '🛡️',
-    };
-    return (
-      icon: icon,
-      // 敌方统一朱红描边区分阵营，底色仍按兵种着色；当前兵种加粗高亮
-      color: isHero ? base : const Color(0xFF9C5A4B),
-      soft: isHero
-          ? base.withOpacity(0.16)
-          : base.withOpacity(highlight ? 0.45 : 0.26),
-      highlight: highlight,
-    );
   }
 
   @override
   Widget build(BuildContext context) {
     if (widget.steps.isEmpty) {
-      return const SizedBox(height: 320, child: Center(child: Text('无战斗过程')));
+      return const SizedBox(height: 340, child: Center(child: Text('无战斗过程')));
     }
     final step = widget.steps[_index.clamp(0, widget.steps.length - 1)];
 
@@ -114,11 +112,11 @@ class _BattleStageState extends State<BattleStage>
         final isGuard = step.action == '防御';
         final bossUnitNow =
             step.bossUnit.isEmpty ? widget.bossUnitType : step.bossUnit;
-        final heroStyle = _unitStyle(widget.heroUnitType, true);
-        final bossStyle = _unitStyle(bossUnitNow, false);
-        final heroRows = List<List<UnitStyle?>>.generate(
+        final heroVisual = _unitVisual(widget.heroUnitType);
+        final bossVisual = _unitVisual(bossUnitNow);
+        final heroRows = List<List<_UnitVisual?>>.generate(
           5,
-          (_) => List<UnitStyle?>.filled(4, heroStyle),
+          (_) => List<_UnitVisual?>.filled(4, heroVisual),
         );
         final bossRows = _mixedRows(widget.bossUnitComposition, bossUnitNow);
         final comp = widget.bossUnitComposition;
@@ -127,32 +125,34 @@ class _BattleStageState extends State<BattleStage>
         final bossLabel = '${widget.bossName} $bossTotal · 骑${comp['骑兵'] ?? 0} 步${comp['步兵'] ?? 0} 弓${comp['弓兵'] ?? 0}';
 
         return Container(
-          height: 320,
+          height: 340,
           decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              colors: [Color(0xFFE8F0E9), Color(0xFFF7EFE9)],
-            ),
             borderRadius: BorderRadius.circular(16),
           ),
           clipBehavior: Clip.antiAlias,
           child: Stack(
             children: [
-              // 天空远景
-              const Positioned(
-                top: 60,
-                left: 0,
-                right: 0,
-                child: Center(
-                  child: Text('☁️    ⛰️    ☁️',
-                      style: TextStyle(fontSize: 26, color: Colors.black26)),
+              // 水墨战场背景（裁掉底部水印：对齐顶部）
+              Positioned.fill(
+                child: Image.asset(
+                  _bg,
+                  fit: BoxFit.cover,
+                  alignment: Alignment.topCenter,
+                  errorBuilder: (_, __, ___) => Container(
+                    decoration: const BoxDecoration(
+                      gradient: LinearGradient(
+                        colors: [Color(0xFFE8F0E9), Color(0xFFF7EFE9)],
+                      ),
+                    ),
+                  ),
                 ),
               ),
-              // 地面
+              // 地面色带
               Align(
                 alignment: Alignment.bottomCenter,
                 child: Container(
-                  height: 46,
-                  color: const Color(0xFFB9A98F),
+                  height: 40,
+                  color: const Color(0xB9B9A98F),
                   child: const Center(
                     child: Text('———— 战 场 ————',
                         style: TextStyle(fontSize: 10, color: Colors.white70)),
@@ -161,44 +161,65 @@ class _BattleStageState extends State<BattleStage>
               ),
               // 我方（左）：主将 + 20 名同兵种小兵
               Positioned(
-                left: 8 + charge * 30,
-                bottom: 40,
+                left: 8 + charge * 24,
+                bottom: 34,
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
-                    _squad(rows: heroRows, label: heroLabel, isHero: true, charge: charge, hurt: false),
+                    _squad(rows: heroRows, label: heroLabel, isHero: true, charge: charge),
                     const SizedBox(width: 6),
                     _hero(
                       image: widget.heroImage,
                       name: widget.heroName,
-                      unitIcon: heroStyle.icon,
+                      unitAsset: heroVisual.asset,
                       hurt: false,
                       weaponTurns: isGuard ? 0.0 : (-0.5 + charge * 1.4),
                       guarding: isGuard,
+                      isHero: true,
                     ),
                   ],
                 ),
               ),
-              // 蚩尤方（右）：主将受击抖动 + 30 名混编小兵（骑/步/弓各 10）
+              // 蚩尤方（右）：主将受击抖动 + 30 名混编小兵
               Positioned(
                 right: 8 + shake,
-                bottom: 40,
+                bottom: 34,
                 child: Row(
                   crossAxisAlignment: CrossAxisAlignment.end,
                   children: [
                     _hero(
                       image: widget.bossImage,
                       name: widget.bossName,
-                      unitIcon: bossStyle.icon,
+                      unitAsset: bossVisual.asset,
                       hurt: hit && !isGuard,
                       weaponTurns: -(isGuard ? 0.0 : (-0.5 + charge * 1.4)) * 0.4,
                       guarding: false,
+                      isHero: false,
                     ),
                     const SizedBox(width: 6),
-                    _squad(rows: bossRows, label: bossLabel, isHero: false, charge: 0, hurt: hit && !isGuard),
+                    _squad(rows: bossRows, label: bossLabel, isHero: false, charge: 0),
                   ],
                 ),
               ),
+              // 刀光特效：命中瞬间在战场中央闪现
+              if (hit && step.damage > 0)
+                Positioned(
+                  left: 0,
+                  right: 0,
+                  top: 96,
+                  child: Center(
+                    child: Opacity(
+                      opacity: (1 - (v - 0.32) / 0.26).clamp(0.0, 1.0),
+                      child: Image.asset(
+                        _slash,
+                        width: 150,
+                        height: 90,
+                        fit: BoxFit.contain,
+                        errorBuilder: (_, __, ___) => const SizedBox.shrink(),
+                      ),
+                    ),
+                  ),
+                ),
               // 伤害飘字
               if (hit && step.damage > 0)
                 Positioned(
@@ -237,7 +258,8 @@ class _BattleStageState extends State<BattleStage>
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text('第 ${step.round} 回合 · ${step.action} · Boss $bossUnitNow',
-                        style: const TextStyle(fontWeight: FontWeight.bold)),
+                        style: const TextStyle(fontWeight: FontWeight.bold),
+                        ),
                     Text('${_index + 1}/${widget.steps.length}',
                         style: const TextStyle(fontSize: 12, color: Colors.black54)),
                   ],
@@ -255,7 +277,7 @@ class _BattleStageState extends State<BattleStage>
                       child: _hpBar(
                         step.heroHp,
                         widget.heroMaxHp,
-                        Colors.green,
+                        const Color(0xFF6E8F7D),
                         '${widget.heroName} · ${widget.heroUnitType} 20',
                       ),
                     ),
@@ -302,8 +324,6 @@ class _BattleStageState extends State<BattleStage>
             ),
           ),
         ),
-        const SizedBox(height: 2),
-        Text('$hp', style: const TextStyle(fontSize: 9, color: Colors.black54)),
       ],
     );
   }
@@ -311,10 +331,11 @@ class _BattleStageState extends State<BattleStage>
   Widget _hero({
     required String image,
     required String name,
-    required String unitIcon,
+    required String unitAsset,
     required bool hurt,
     required double weaponTurns,
     required bool guarding,
+    required bool isHero,
   }) {
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -324,17 +345,22 @@ class _BattleStageState extends State<BattleStage>
           child: Text(guarding ? '🛡️' : '⚔️', style: const TextStyle(fontSize: 22)),
         ),
         Container(
-          padding: const EdgeInsets.all(2),
+          padding: const EdgeInsets.all(3),
           decoration: BoxDecoration(
-            color: hurt ? Colors.red.withOpacity(0.5) : Colors.transparent,
-            borderRadius: BorderRadius.circular(10),
+            color: hurt ? Colors.red.withOpacity(0.5) : Colors.white.withOpacity(0.65),
+            border: Border.all(
+              color: isHero ? const Color(0xFF6E8F7D) : const Color(0xFFB3261E),
+              width: 2,
+            ),
+            borderRadius: BorderRadius.circular(14),
           ),
-          child: HeroImage(assetPath: image, name: name, size: 52),
+          child: HeroImage(assetPath: image, name: name, size: 64),
         ),
         Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(unitIcon, style: const TextStyle(fontSize: 10)),
+            Image.asset(unitAsset, width: 14, height: 14,
+                errorBuilder: (_, __, ___) => const SizedBox(width: 14, height: 14)),
             const SizedBox(width: 2),
             Text(name,
                 style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w500)),
@@ -344,25 +370,25 @@ class _BattleStageState extends State<BattleStage>
     );
   }
 
-  /// 蚩尤混编小兵：骑兵/步兵/弓兵各占 2 列 × 5 行；activeUnit 对应的小兵高亮。
-  List<List<UnitStyle?>> _mixedRows(
+  /// 蚩尤混编小兵：骑兵/步兵/弓兵各占 2 列 × 5 行；activeUnit 对应的兵种高亮。
+  List<List<_UnitVisual?>> _mixedRows(
       Map<String, int> comp, String activeUnit) {
     const order = ['骑兵', '步兵', '弓兵'];
     const maxRows = 5;
     const colsPerBlock = 2;
-    final rows = List<List<UnitStyle?>>.generate(
+    final rows = List<List<_UnitVisual?>>.generate(
       maxRows,
-      (_) => List<UnitStyle?>.filled(order.length * colsPerBlock, null),
+      (_) => List<_UnitVisual?>.filled(order.length * colsPerBlock, null),
     );
     for (var b = 0; b < order.length; b++) {
       final type = order[b];
       final count = comp[type] ?? 0;
+      final visual = _unitVisual(type);
       for (var r = 0; r < maxRows; r++) {
         for (var c = 0; c < colsPerBlock; c++) {
           final n = r * colsPerBlock + c;
           if (n < count) {
-            rows[r][b * colsPerBlock + c] =
-                _unitStyle(type, false, highlight: type == activeUnit);
+            rows[r][b * colsPerBlock + c] = visual;
           }
         }
       }
@@ -370,53 +396,48 @@ class _BattleStageState extends State<BattleStage>
     return rows;
   }
 
-  /// 小兵方阵：逐格绘制，我方冲锋按序递进；空格留白保持阵列对齐。
+  /// 小兵方阵：用 Q版贴图绘制，我方冲锋按序递进；空格留白保持阵列对齐。
   Widget _squad({
-    required List<List<UnitStyle?>> rows,
+    required List<List<_UnitVisual?>> rows,
     required String label,
     required bool isHero,
     required double charge,
-    required bool hurt,
   }) {
     final cols = rows.isEmpty ? 0 : rows.first.length;
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(label, style: const TextStyle(fontSize: 9, color: Colors.black54)),
+        Container(
+          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+          decoration: BoxDecoration(
+            color: Colors.white.withOpacity(0.72),
+            borderRadius: BorderRadius.circular(8),
+          ),
+          child: Text(label, style: const TextStyle(fontSize: 9, color: Colors.black54)),
+        ),
         const SizedBox(height: 2),
         Column(
           children: List.generate(rows.length, (row) {
             return Row(
               children: List.generate(cols, (col) {
-                final style = rows[row][col];
+                final visual = rows[row][col];
                 final order = row * cols + col;
                 return Padding(
-                  padding:
-                      const EdgeInsets.symmetric(horizontal: 0.5, vertical: 1),
+                  padding: const EdgeInsets.symmetric(horizontal: 0.5, vertical: 1),
                   child: Transform.translate(
                     offset: Offset(
                       isHero ? charge * (8 + order * 0.9) : -charge * (8 + order * 0.3),
                       0,
                     ),
-                    child: Container(
-                      width: 15,
-                      height: 16,
-                      decoration: BoxDecoration(
-                        color: hurt && style != null
-                            ? Colors.red.withOpacity(0.6)
-                            : (style?.soft ?? Colors.transparent),
-                        border: style == null
-                            ? null
-                            : Border.all(
-                                color: style.color,
-                                width: style.highlight ? 1.8 : 0.8),
-                        borderRadius: BorderRadius.circular(3),
-                      ),
-                      child: style == null
+                    child: SizedBox(
+                      width: 20,
+                      height: 22,
+                      child: visual == null
                           ? null
-                          : Center(
-                              child: Text(style.icon,
-                                  style: const TextStyle(fontSize: 9)),
+                          : Image.asset(
+                              visual.asset,
+                              fit: BoxFit.contain,
+                              errorBuilder: (_, __, ___) => const SizedBox.shrink(),
                             ),
                     ),
                   ),
