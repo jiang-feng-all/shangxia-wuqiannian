@@ -87,7 +87,7 @@ class _ShopPageState extends State<ShopPage> {
           if (_msg.isNotEmpty)
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-              child: Text(_msg, style: const TextStyle(fontSize: 13, color: Colors.orange.shade800)),
+              child: Text(_msg, style: TextStyle(fontSize: 13, color: Colors.orange.shade800)),
             ),
           Expanded(child: _body()),
         ],

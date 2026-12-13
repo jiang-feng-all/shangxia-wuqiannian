@@ -268,6 +268,7 @@ class GameEngine {
     state.traps[tileIndex] = Trap(
       type: trap.type,
       name: trap.name,
+      desc: trap.desc,
       cost: trap.cost,
       damage: trap.damage,
       owner: lord.name,
@@ -299,12 +300,12 @@ class GameEngine {
     final city = cityByName(cityName)!;
     double tax = city.baseTax.toDouble();
     // 本城建筑
-    for (final b in state.cityBuildings[cityName] ?? const []) {
+    for (final b in state.cityBuildings[cityName] ?? const <Building>[]) {
       tax = tax * b.taxRate + b.taxBonus;
     }
     // 邻接城的 radius=1 建筑（叠加）
-    for (final adj in kCityAdjacency[cityName] ?? const []) {
-      for (final b in state.cityBuildings[adj] ?? const []) {
+    for (final adj in kCityAdjacency[cityName] ?? const <String>[]) {
+      for (final b in state.cityBuildings[adj] ?? const <Building>[]) {
         if (b.radius > 0) {
           tax = tax * b.taxRate + b.taxBonus;
         }
@@ -321,11 +322,11 @@ class GameEngine {
   int cityEffectiveToll(GameState state, String cityName) {
     final city = cityByName(cityName)!;
     double toll = city.baseToll.toDouble();
-    for (final b in state.cityBuildings[cityName] ?? const []) {
+    for (final b in state.cityBuildings[cityName] ?? const <Building>[]) {
       toll = toll * b.tollRate + b.tollBonus;
     }
-    for (final adj in kCityAdjacency[cityName] ?? const []) {
-      for (final b in state.cityBuildings[adj] ?? const []) {
+    for (final adj in kCityAdjacency[cityName] ?? const <String>[]) {
+      for (final b in state.cityBuildings[adj] ?? const <Building>[]) {
         if (b.radius > 0) {
           toll = toll * b.tollRate + b.tollBonus;
         }
@@ -337,12 +338,12 @@ class GameEngine {
   /// 获取城池受建筑叠加后的守军强度
   int cityEffectiveDefense(GameState state, String cityName) {
     final city = cityByName(cityName)!;
-    var defense = city.defense;
-    for (final b in state.cityBuildings[cityName] ?? const []) {
+    int defense = city.defense;
+    for (final b in state.cityBuildings[cityName] ?? const <Building>[]) {
       defense += b.defenseBonus;
     }
-    for (final adj in kCityAdjacency[cityName] ?? const []) {
-      for (final b in state.cityBuildings[adj] ?? const []) {
+    for (final adj in kCityAdjacency[cityName] ?? const <String>[]) {
+      for (final b in state.cityBuildings[adj] ?? const <Building>[]) {
         if (b.radius > 0) defense += b.defenseBonus;
       }
     }
@@ -356,12 +357,12 @@ class GameEngine {
   /// 获取城池受建筑叠加后的城墙耐久
   int cityEffectiveWall(GameState state, String cityName) {
     final city = cityByName(cityName)!;
-    var wall = city.wall;
-    for (final b in state.cityBuildings[cityName] ?? const []) {
+    int wall = city.wall;
+    for (final b in state.cityBuildings[cityName] ?? const <Building>[]) {
       wall += b.wallBonus;
     }
-    for (final adj in kCityAdjacency[cityName] ?? const []) {
-      for (final b in state.cityBuildings[adj] ?? const []) {
+    for (final adj in kCityAdjacency[cityName] ?? const <String>[]) {
+      for (final b in state.cityBuildings[adj] ?? const <Building>[]) {
         if (b.radius > 0) wall += b.wallBonus;
       }
     }

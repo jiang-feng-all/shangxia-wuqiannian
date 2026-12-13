@@ -139,6 +139,7 @@ String trapDesc(TrapType t) {
 class Trap {
   final TrapType type;
   final String name;
+  final String desc;
   final int cost;   // 布置成本
   final int damage; // 造成的银两损失
   final String owner; // 布置者主公名
@@ -146,6 +147,7 @@ class Trap {
   const Trap({
     required this.type,
     required this.name,
+    required this.desc,
     required this.cost,
     required this.damage,
     required this.owner,

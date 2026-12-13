@@ -229,22 +229,22 @@ const List<Weapon> kDivineWeapons = [
 
 /// 6 种锦囊：一次性计谋道具
 const List<Kit> kKits = [
-  Kit(type: KitType.steal, name: kitName(KitType.steal), desc: kitDesc(KitType.steal), price: 1500),
-  Kit(type: KitType.control, name: kitName(KitType.control), desc: kitDesc(KitType.control), price: 4000),
-  Kit(type: KitType.earthquake, name: kitName(KitType.earthquake), desc: kitDesc(KitType.earthquake), price: 2500),
-  Kit(type: KitType.plague, name: kitName(KitType.plague), desc: kitDesc(KitType.plague), price: 3000),
-  Kit(type: KitType.teleport, name: kitName(KitType.teleport), desc: kitDesc(KitType.teleport), price: 1000),
-  Kit(type: KitType.shield, name: kitName(KitType.shield), desc: kitDesc(KitType.shield), price: 1200),
+  Kit(type: KitType.steal, name: '顺手牵羊', desc: '窃取目标主公 2000 两现金', price: 1500),
+  Kit(type: KitType.control, name: '移花接木', desc: '指定一名敌方武将倒戈加入己方', price: 4000),
+  Kit(type: KitType.earthquake, name: '地震', desc: '指定一座敌方城池税收减半 3 轮', price: 2500),
+  Kit(type: KitType.plague, name: '瘟疫', desc: '指定敌方城池守军减半', price: 3000),
+  Kit(type: KitType.teleport, name: '缩地成寸', desc: '立即前进 6 步', price: 1000),
+  Kit(type: KitType.shield, name: '铜墙铁壁', desc: '本回合免缴过路费与机关伤害', price: 1200),
 ];
 
 /// ============ 机关房（陷阱） ============
 
 /// 4 种机关
 const List<Trap> kTrapTypes = [
-  Trap(type: TrapType.pitfall, name: trapName(TrapType.pitfall), cost: 1000, damage: 1000, owner: ''),
-  Trap(type: TrapType.fireTrap, name: trapName(TrapType.fireTrap), cost: 1500, damage: 1500, owner: ''),
-  Trap(type: TrapType.arrowTrap, name: trapName(TrapType.arrowTrap), cost: 2000, damage: 2000, owner: ''),
-  Trap(type: TrapType.explosive, name: trapName(TrapType.explosive), cost: 3000, damage: 3000, owner: ''),
+  Trap(type: TrapType.pitfall, name: '陷坑', desc: '损失 1000 两', cost: 1000, damage: 1000, owner: ''),
+  Trap(type: TrapType.fireTrap, name: '火雷', desc: '损失 1500 两', cost: 1500, damage: 1500, owner: ''),
+  Trap(type: TrapType.arrowTrap, name: '弩阵', desc: '损失 2000 两', cost: 2000, damage: 2000, owner: ''),
+  Trap(type: TrapType.explosive, name: '滚石', desc: '损失 3000 两', cost: 3000, damage: 3000, owner: ''),
 ];
 
 /// ============ 工匠屋（47 种建筑） ============
