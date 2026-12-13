@@ -1,8 +1,5 @@
 name: Build Android APK
 
-# 触发方式：
-# 1. 手动触发（推荐）：在 GitHub 仓库 Actions 页面点 "Run workflow"
-# 2. 推送 main/master 分支自动构建
 on:
   workflow_dispatch:
   push:
@@ -28,7 +25,6 @@ jobs:
           cache: true
 
       - name: 补齐 Android 平台工程
-        # 交付包里的 android/ 只有空占位目录，云端先生成完整原生工程
         run: flutter create . --platforms android
 
       - name: 拉取依赖
@@ -38,13 +34,11 @@ jobs:
         continue-on-error: true
         run: flutter analyze
 
-      - name: 构建 Release APK
-        # --split-per-abi 按 CPU 架构分包，单个包体积更小
+      - name: 构建 APK（分 ABI）
         run: flutter build apk --release --split-per-abi
 
-      - name: 上传 APK 产物
+      - name: 上传构建产物
         uses: actions/upload-artifact@v4
         with:
-          name: shangxia-wuqiannian-apk
+          name: fujia4-apk
           path: build/app/outputs/flutter-apk/*.apk
-          retention-days: 90
