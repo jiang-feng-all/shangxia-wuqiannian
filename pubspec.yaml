@@ -1,5 +1,5 @@
-name: shangxia_wuqiannian
-description: 上下五千年 - 历史知识冒险游戏（Android）
+name: fujia4
+description: 富甲天下4 复刻——三国大富翁策略游戏（个人学习用途）
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -14,11 +14,12 @@ dependencies:
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_lints: ^3.0.0
 
 flutter:
   uses-material-design: true
   assets:
+    - assets/images/
+    - assets/images/original/
     - assets/data/
-    - assets/images/heroes/
-    - assets/images/ui/
-    - assets/images/battle/
+    - assets/audio/
