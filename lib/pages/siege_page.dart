@@ -171,7 +171,7 @@ class _SiegePageState extends State<SiegePage> {
                     title: Text(g.name),
                     subtitle: Text(
                       '武力 ${g.force} · ${troopName(g.troop)} · 兵力 ${g.troops}'
-                      '${_terrainBonus(g, city)}',
+                      '${_terrainBonus(g, widget.city)}',
                     ),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => _chooseGeneral(g),
