@@ -29,10 +29,10 @@ class ShopPage extends StatefulWidget {
 
 class _ShopPageState extends State<ShopPage> {
   final _rng = Random();
-  General? _selected;      // 选中的武将
   String _msg = '';        // 操作提示
   List<Weapon> _shopWeapons = []; // 武器铺当前展示的武器（含随机刷新的神兵）
   TrapType _pendingTrapType = TrapType.pitfall; // 当前要布置的机关类型
+  final Set<String> _trained = {}; // 本次进店已训练/学习的武将名（限训一次）
 
   Lord get _lord => widget.state.currentLord;
 
@@ -121,38 +121,6 @@ class _ShopPageState extends State<ShopPage> {
     }
   }
 
-  // ===== 武将选择器（通用） =====
-  Widget _generalPicker({required void Function(General) onPick}) {
-    final generals = _lord.generals;
-    return ListView(
-      padding: const EdgeInsets.all(12),
-      children: [
-        const Text('选择武将：',
-            style: TextStyle(fontSize: 14, fontWeight: FontWeight.bold)),
-        const SizedBox(height: 8),
-        for (final g in generals)
-          Card(
-            child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: AppTheme.cinnabar,
-                child: Text(g.name.substring(0, 1),
-                    style: const TextStyle(color: Colors.white)),
-              ),
-              title: Text('${g.name}  ${troopName(g.troop)}'),
-              subtitle: Text('武力${g.force} 智力${g.intel} 体力${g.stamina}/${g.maxStamina} 兵${g.troops}'),
-              trailing: _selected == g
-                  ? const Icon(Icons.check_circle, color: AppTheme.cinnabar)
-                  : null,
-              onTap: () {
-                setState(() => _selected = g);
-                onPick(g);
-              },
-            ),
-          ),
-      ],
-    );
-  }
-
   // ===== 武器铺 =====
   Widget _weaponShop() {
     return Column(
@@ -220,15 +188,10 @@ class _ShopPageState extends State<ShopPage> {
   }
 
   void _buyWeapon(Weapon w) {
-    if (_selected == null) {
-      // 未选武将，引导选择
-      _showPickGeneral('请先选择要装备的武将', (g) {
-        _selected = g;
-        _doBuyWeapon(w, g);
-      });
-      return;
-    }
-    _doBuyWeapon(w, _selected!);
+    // 每次购买都重新选择要装备的武将（支持给不同武将分别买）
+    _showPickGeneral('请选择要装备「${w.name}」的武将', (g) {
+      _doBuyWeapon(w, g);
+    });
   }
 
   void _doBuyWeapon(Weapon w, General g) {
@@ -281,24 +244,52 @@ class _ShopPageState extends State<ShopPage> {
       children: [
         Padding(
           padding: const EdgeInsets.all(16),
-          child: Text('花费 $fee 两，随机提升武将$label +1~+5',
+          child: Text('花费 $fee 两，随机提升武将$label +1~+5（每名武将本次限训一次）',
               style: const TextStyle(fontSize: 14, color: Colors.black54)),
         ),
         Expanded(
-          child: _generalPicker(
-            onPick: (g) {
-              final err = force
-                  ? widget.engine.trainForce(widget.state, g, fee)
-                  : widget.engine.trainIntel(widget.state, g, fee);
-              setState(() {
-                _msg = err ?? '${g.name} 训练完成（当前$label ${force ? g.force : g.intel}）';
-              });
-            },
+          child: ListView(
+            padding: const EdgeInsets.all(12),
+            children: [
+              for (final g in _lord.generals)
+                Card(
+                  child: ListTile(
+                    leading: CircleAvatar(
+                        backgroundColor: AppTheme.cinnabar,
+                        child: Text(g.name.substring(0, 1),
+                            style: const TextStyle(color: Colors.white))),
+                    title: Text('${g.name}  ${troopName(g.troop)}'),
+                    subtitle: Text(
+                        '武力${g.force} 智力${g.intel} 体力${g.stamina}/${g.maxStamina} 兵${g.troops}'),
+                    trailing: _trained.contains(g.name)
+                        ? const Text('已训练',
+                            style: TextStyle(color: Colors.grey, fontSize: 13))
+                        : FilledButton(
+                            onPressed: () => _doTrain(g, force, fee, label),
+                            child: Text('训练 $fee'),
+                          ),
+                  ),
+                ),
+            ],
           ),
         ),
         _doneButton(),
       ],
     );
+  }
+
+  void _doTrain(General g, bool force, int fee, String label) {
+    final err = force
+        ? widget.engine.trainForce(widget.state, g, fee)
+        : widget.engine.trainIntel(widget.state, g, fee);
+    setState(() {
+      if (err == null) {
+        _trained.add(g.name);
+        _msg = '${g.name} 训练完成（当前$label ${force ? g.force : g.intel}）';
+      } else {
+        _msg = err;
+      }
+    });
   }
 
   // ===== 募兵处 =====

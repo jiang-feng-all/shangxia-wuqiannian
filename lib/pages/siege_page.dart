@@ -7,8 +7,8 @@ import '../models/game.dart';
 import '../services/siege_engine.dart';
 import '../theme/app_theme.dart';
 
-/// 攻城战结果回调：true 占领成功，false 失败
-typedef SiegeResult = void Function(bool win, General general);
+/// 攻城战结果回调：win=true 占领成功，false 失败；retreated=true 表示主动撤退（无损）
+typedef SiegeResult = void Function(bool win, General? general, {bool retreated});
 
 class SiegePage extends StatefulWidget {
   final City city;
@@ -66,10 +66,10 @@ class _SiegePageState extends State<SiegePage> {
     });
   }
 
-  /// 撤退
+  /// 撤退（无损，不判阵亡）
   void _retreat() {
     Navigator.pop(context);
-    widget.onResult(false, _selectedGeneral!);
+    widget.onResult(false, _selectedGeneral, retreated: true);
   }
 
   @override
@@ -125,26 +125,52 @@ class _SiegePageState extends State<SiegePage> {
 
   /// 选择出战武将
   Widget _generalSelectView() {
-    return ListView(
-      padding: const EdgeInsets.all(16),
+    return Column(
       children: [
-        const Text('选择出战武将：',
-            style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: Colors.white)),
-        const SizedBox(height: 12),
-        for (final g in widget.availableGenerals)
-          Card(
-            margin: const EdgeInsets.symmetric(vertical: 6),
-            child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: AppTheme.cinnabar,
-                child: Text(g.name.substring(0, 1), style: const TextStyle(color: Colors.white)),
-              ),
-              title: Text(g.name),
-              subtitle: Text('武力 ${g.force} · ${troopName(g.troop)} · 兵力 ${g.troops}'),
-              trailing: const Icon(Icons.chevron_right),
-              onTap: () => _chooseGeneral(g),
+        Expanded(
+          child: ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              const Text('选择出战武将：',
+                  style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: Colors.white)),
+              const SizedBox(height: 12),
+              if (widget.availableGenerals.isEmpty)
+                const Padding(
+                  padding: EdgeInsets.all(16),
+                  child: Text('没有可出战的武将',
+                      style: TextStyle(color: Colors.white70, fontSize: 14)),
+                ),
+              for (final g in widget.availableGenerals)
+                Card(
+                  margin: const EdgeInsets.symmetric(vertical: 6),
+                  child: ListTile(
+                    leading: CircleAvatar(
+                      backgroundColor: AppTheme.cinnabar,
+                      child: Text(g.name.substring(0, 1), style: const TextStyle(color: Colors.white)),
+                    ),
+                    title: Text(g.name),
+                    subtitle: Text('武力 ${g.force} · ${troopName(g.troop)} · 兵力 ${g.troops}'),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => _chooseGeneral(g),
+                  ),
+                ),
+            ],
+          ),
+        ),
+        // 离开按钮：无武将可派或想放弃时退出
+        Padding(
+          padding: const EdgeInsets.all(16),
+          child: SizedBox(
+            width: double.infinity,
+            height: 48,
+            child: OutlinedButton.icon(
+              icon: const Icon(Icons.arrow_back),
+              label: const Text('离开（放弃攻城）'),
+              style: OutlinedButton.styleFrom(foregroundColor: Colors.white),
+              onPressed: () => _retreat(),
             ),
           ),
+        ),
       ],
     );
   }
@@ -343,8 +369,7 @@ class _SiegePageState extends State<SiegePage> {
             onPressed: () {
               Navigator.pop(context);
               widget.onResult(win, _selectedGeneral!);
-            },
-            child: Text(win ? '占领城池' : '撤退'),
+            },            child: Text(win ? '占领城池' : '撤退'),
           ),
         ),
       ],

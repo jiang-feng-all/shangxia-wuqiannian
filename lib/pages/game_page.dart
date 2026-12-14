@@ -117,18 +117,27 @@ class _GamePageState extends State<GamePage> {
         builder: (_) => SiegePage(
           city: _effectiveCity(city),
           availableGenerals: _state.currentLord.generals,
-          onResult: (win, general) {
+          onResult: (win, general, {retreated = false}) {
+            if (retreated) {
+              // 主动撤退/离开：无损，不判阵亡
+              setState(() {
+                _log = '你从「${city.name}」撤军，城池仍在。';
+              });
+              _landedCity = null;
+              _endPlayerTurn();
+              return;
+            }
             if (win) {
               _engine.occupyCity(_state, city.name);
               _landedCity = null; // 占领完成，清空落点状态
               setState(() {
-                _log = '你派 ${general.name} 攻占了「${city.name}」！';
+                _log = '你派 ${general!.name} 攻占了「${city.name}」！';
               });
               // 占城后询问是否驻守
               _askStation(city);
             } else {
               // 攻城失败：兵败即阵亡（体力归零），统一走阵亡判定
-              general.stamina = 0;
+              general!.stamina = 0;
               final died = _engine.killGeneral(_state, general);
               setState(() {
                 if (died != null) {
@@ -169,7 +178,8 @@ class _GamePageState extends State<GamePage> {
               setState(() {
                 _log = '${attacker.name} 单挑击败 ${guard.name}，守将败退，守军大乱！';
               });
-              _startSiege(city); // 继续攻城（守军已减半）
+              // 给玩家选择：继续攻城 or 离开（不强制攻城）
+              _askContinueSiege(city);
             } else {
               // 单挑输：判断攻方武将是否阵亡
               final died = _engine.killGeneral(_state, attacker);
@@ -194,6 +204,35 @@ class _GamePageState extends State<GamePage> {
     final generals = _state.currentLord.generals;
     if (generals.isEmpty) return null;
     return generals.reduce((a, b) => a.force >= b.force ? a : b);
+  }
+
+  /// 单挑胜利后：选择继续攻城还是离开（守军已减半）
+  void _askContinueSiege(City city) {
+    showDialog(
+      context: context,
+      builder: (_) => AlertDialog(
+        title: Text('击败守将「$city」！'),
+        content: const Text('守将已败退，守军大乱（守军城墙减半）。是否乘胜攻城？'),
+        actions: [
+          TextButton(
+            onPressed: () {
+              Navigator.pop(context);
+              // 放弃攻城，直接结束回合
+              _landedCity = null;
+              _endPlayerTurn();
+            },
+            child: const Text('离开'),
+          ),
+          FilledButton(
+            onPressed: () {
+              Navigator.pop(context);
+              _startSiege(city); // 继续攻城（守军已减半）
+            },
+            child: const Text('乘胜攻城'),
+          ),
+        ],
+      ),
+    );
   }
 
   /// 构造建筑加成后的有效城池（守军/城墙叠加建筑效果）
