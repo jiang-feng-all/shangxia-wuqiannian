@@ -53,6 +53,16 @@ class GameEngine {
 
   /// 占领城池
   void occupyCity(GameState state, String cityName) {
+    // 若该城之前有主人，先从旧主人处移除，避免城归属残留
+    final prevOwner = state.cityOwner[cityName];
+    if (prevOwner != null && prevOwner != state.currentLord.name) {
+      for (final l in state.lords) {
+        if (l.name == prevOwner) {
+          l.ownedCities.remove(cityName);
+          break;
+        }
+      }
+    }
     state.cityOwner[cityName] = state.currentLord.name;
     state.currentLord.ownedCities.add(cityName);
   }
@@ -732,10 +742,9 @@ class GameEngine {
 
   /// 检查胜负：破产或占领 12 城
   void checkWin(GameState state) {
-    // 破产判定
-    final bankrupt = state.lords.where((l) => l.money < 0).toList();
-    for (final l in bankrupt) {
-      l.money = 0;
+    // 破产判定：负资产归零（主公不会出局，仍可继续，只是没钱）
+    for (final l in state.lords) {
+      if (l.money < 0) l.money = 0;
     }
     // 占领 12 城胜利（16 城地图）
     for (final lord in state.lords) {
@@ -745,14 +754,9 @@ class GameEngine {
         return;
       }
     }
-    // 只剩一人未破产（money <= 0 视为破产出局）
-    final alive = state.lords.where((l) => l.money > 0).toList();
-    if (alive.length <= 1 && state.lords.isNotEmpty) {
-      state.isOver = true;
-      state.winner = alive.isEmpty
-          ? state.lords.first.name
-          : alive.first.name;
-    }
+    // 胜利条件收敛：只保留「占领 12 城」作为唯一胜负判定，
+    // 避免因主公破产被误判为游戏结束。
+    // （原 alive.length<=1 逻辑在单主公恰好破产时会错误触发结束，已移除）
   }
 
   /// 推进到下一个主公；一圈结束进入下一轮并结算税收 + 钱庄利息

@@ -120,6 +120,7 @@ class _GamePageState extends State<GamePage> {
           onResult: (win, general) {
             if (win) {
               _engine.occupyCity(_state, city.name);
+              _landedCity = null; // 占领完成，清空落点状态
               setState(() {
                 _log = '你派 ${general.name} 攻占了「${city.name}」！';
               });
@@ -437,7 +438,9 @@ class _GamePageState extends State<GamePage> {
   void _endPlayerTurn() {
     _engine.checkWin(_state);
     if (_state.isOver) {
-      setState(() {});
+      setState(() {
+        _diceRolled = false;
+      });
       return;
     }
     final settle = _engine.nextLord(_state);
@@ -449,13 +452,22 @@ class _GamePageState extends State<GamePage> {
   void _runAiTurns() {
     // 收集 AI 日志
     final logs = <String>[];
-    while (!_state.isOver && !_state.currentLord.isPlayer) {
-      final log = _engine.aiTurn(_state);
-      logs.add(log);
-      _engine.checkWin(_state);
-      if (_state.isOver) break;
-      final settle = _engine.nextLord(_state);
-      if (settle.isNotEmpty) logs.add(settle);
+    var safety = 0; // 防死循环上限
+    while (!_state.isOver && !_state.currentLord.isPlayer && safety < 200) {
+      safety++;
+      try {
+        final log = _engine.aiTurn(_state);
+        logs.add(log);
+        _engine.checkWin(_state);
+        if (_state.isOver) break;
+        final settle = _engine.nextLord(_state);
+        if (settle.isNotEmpty) logs.add(settle);
+      } catch (e) {
+        logs.add('(AI 回合异常: $e)');
+        // 异常时强行推进到下一位，避免卡死
+        _engine.nextLord(_state);
+        if (_state.currentLord.isPlayer) break;
+      }
     }
 
     setState(() {
@@ -463,6 +475,7 @@ class _GamePageState extends State<GamePage> {
         _log = logs.join('\n');
       }
       _diceRolled = false;
+      _diceAnimating = false;
       if (_state.currentLord.isPlayer && !_state.isOver) {
         _log = '轮到你了，点击「掷骰」。\n' + _log;
       }
