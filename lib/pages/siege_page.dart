@@ -102,6 +102,23 @@ class _SiegePageState extends State<SiegePage> {
     );
   }
 
+  /// 根据武将地形特长显示兵力加成提示
+  String _terrainBonus(General g, City city) {
+    final apt = g.terrainApt(city.terrain);
+    if (apt >= 85) return ' · 地形精通，出战兵力 +40%';
+    if (apt >= 70) return ' · 地形擅长，出战兵力 +15%';
+    return '';
+  }
+
+  /// 城池地形特点提示
+  String _terrainHint(City city) {
+    switch (city.terrain) {
+      case '水': return '水城：水战值高的武将（如水军）出战兵力大增';
+      case '林': return '林城：林战值高的武将（如弓兵）出战兵力大增';
+      default: return '陆城：陆战值高的武将出战兵力大增';
+    }
+  }
+
   /// 城池与守军信息
   Widget _cityInfoCard(City city) {
     return Container(
@@ -118,6 +135,9 @@ class _SiegePageState extends State<SiegePage> {
           const SizedBox(height: 6),
           Text('守军 ${city.defense} 人 · 城墙耐久 ${city.wall}',
               style: const TextStyle(fontSize: 14, color: AppTheme.cinnabar)),
+          const SizedBox(height: 4),
+          Text(_terrainHint(city),
+              style: const TextStyle(fontSize: 12, color: Colors.black54)),
         ],
       ),
     );
@@ -149,7 +169,10 @@ class _SiegePageState extends State<SiegePage> {
                       child: Text(g.name.substring(0, 1), style: const TextStyle(color: Colors.white)),
                     ),
                     title: Text(g.name),
-                    subtitle: Text('武力 ${g.force} · ${troopName(g.troop)} · 兵力 ${g.troops}'),
+                    subtitle: Text(
+                      '武力 ${g.force} · ${troopName(g.troop)} · 兵力 ${g.troops}'
+                      '${_terrainBonus(g, city)}',
+                    ),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => _chooseGeneral(g),
                   ),

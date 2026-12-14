@@ -23,8 +23,19 @@ class SiegeBattle {
     Random? rng,
   })  : wallHp = city.wall,
         garrison = city.defense,
-        attackerTroops = attacker.troops,
+        attackerTroops = _initialTroops(city, attacker),
         _rng = rng ?? Random();
+
+  /// 根据武将地形特长计算出战兵力：
+  /// 地形适配度 >= 85（精通）兵力 +40%，>= 70（擅长）兵力 +15%
+  /// 例如水战英雄（水战高）攻打水城时野战时带兵更多。
+  static int _initialTroops(City city, General attacker) {
+    final apt = attacker.terrainApt(city.terrain);
+    final base = attacker.troops;
+    if (apt >= 85) return (base * 1.4).round();
+    if (apt >= 70) return (base * 1.15).round();
+    return base;
+  }
 
   bool get isOver =>
       (wallHp <= 0 && garrison <= 0) || attackerTroops <= 0;

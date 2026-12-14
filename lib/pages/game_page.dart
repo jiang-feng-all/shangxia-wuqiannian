@@ -471,9 +471,14 @@ class _GamePageState extends State<GamePage> {
 
   /// 玩家选择缴过路费
   void _choosePayToll() {
+    if (_turnEnding || !_awaitingChoice || _landedCity == null) return; // 防连点/状态错乱
+    final cityName = _landedCity!;
+    final owner = _state.cityOwner[cityName];
+    // 无主城不应缴过路费（按钮本不该出现，这里做兜底）
+    if (owner == null) return;
     setState(() {
-      final toll = _engine.payToll(_state, _landedCity!);
-      _log = '你缴纳过路费 $toll 两给 ${_state.cityOwner[_landedCity]}。';
+      final toll = _engine.payToll(_state, cityName);
+      _log = '你缴纳过路费 $toll 两给 $owner。';
       _landedCity = null;
       _awaitingChoice = false;
     });
@@ -793,6 +798,20 @@ class _GamePageState extends State<GamePage> {
               child: Text(owner.substring(0, 1),
                   style: const TextStyle(fontSize: 9, color: Colors.black54)),
             ),
+          // 城池地形标记：陆/水/林（显示城池特点）
+          if (tile.type == TileType.city && tile.cityName != null)
+            Positioned(
+              bottom: 1,
+              right: 1,
+              child: Text(
+                _cityTerrain(tile.cityName!),
+                style: TextStyle(
+                  fontSize: 8,
+                  fontWeight: FontWeight.bold,
+                  color: _terrainColor(tile.cityName!),
+                ),
+              ),
+            ),
         ],
       ),
     );
@@ -802,6 +821,22 @@ class _GamePageState extends State<GamePage> {
     final idx = _state.lords.indexWhere((l) => l.name == ownerName);
     const colors = [Color(0xFFFFE0E0), Color(0xFFE0E8FF), Color(0xFFE0FFE0)];
     return colors[idx % colors.length];
+  }
+
+  /// 城池地形简称：陆/水/林
+  String _cityTerrain(String cityName) {
+    final c = cityByName(cityName);
+    return c?.terrain ?? '';
+  }
+
+  /// 地形标记颜色：水=蓝，林=绿，陆=棕
+  Color _terrainColor(String cityName) {
+    final c = cityByName(cityName);
+    switch (c?.terrain) {
+      case '水': return const Color(0xFF1565C0);
+      case '林': return const Color(0xFF2E7D32);
+      default: return const Color(0xFF795548);
+    }
   }
 
   /// 日志面板
@@ -837,7 +872,9 @@ class _GamePageState extends State<GamePage> {
     }
 
     if (_awaitingChoice && _landedCity != null) {
-      final isOwn = _state.cityOwner[_landedCity] == _state.currentLord.name;
+      final owner = _state.cityOwner[_landedCity];
+      final isOwn = owner == _state.currentLord.name;
+      // 无主城（owner==null）：只显示"攻打城池"，不显示"缴过路费"
       return Padding(
         padding: const EdgeInsets.all(16),
         child: Row(
@@ -849,12 +886,14 @@ class _GamePageState extends State<GamePage> {
                 label: const Text('攻打城池'),
                 onPressed: _chooseOccupy,
               ),
-              const SizedBox(width: 16),
-              OutlinedButton.icon(
-                icon: const Icon(Icons.payments),
-                label: Text('缴过路费 ${cityByName(_landedCity!)!.baseToll}两'),
-                onPressed: _choosePayToll,
-              ),
+              if (owner != null) ...[
+                const SizedBox(width: 16),
+                OutlinedButton.icon(
+                  icon: const Icon(Icons.payments),
+                  label: Text('缴过路费 ${cityByName(_landedCity!)!.baseToll}两'),
+                  onPressed: _choosePayToll,
+                ),
+              ],
             ],
           ],
         ),

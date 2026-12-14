@@ -57,9 +57,11 @@ List<Lord> buildInitialLords() {
       money: 30000,
       position: 0,
       generals: [
-        kGenerals[0], // 关羽
-        kGenerals[1], // 张飞
-        kGenerals[2], // 赵云
+        kGenerals[0],  // 关羽
+        kGenerals[1],  // 张飞
+        kGenerals[2],  // 赵云
+        kGenerals[10], // 诸葛亮
+        kGenerals[4],  // 黄忠
       ],
     ),
     Lord(
@@ -71,6 +73,8 @@ List<Lord> buildInitialLords() {
         kGenerals[5],  // 典韦
         kGenerals[6],  // 许褚
         kGenerals[11], // 司马懿
+        kGenerals[17], // 夏侯惇
+        kGenerals[15], // 张辽
       ],
     ),
     Lord(
@@ -82,6 +86,8 @@ List<Lord> buildInitialLords() {
         kGenerals[9],  // 陆逊
         kGenerals[13], // 太史慈
         kGenerals[14], // 甘宁
+        kGenerals[12], // 孙策
+        kGenerals[8],  // 周瑜
       ],
     ),
   ];
@@ -91,9 +97,9 @@ List<Lord> buildInitialLords() {
 /// 排除三位主公初始携带的武将
 Set<String> buildInitialWildGenerals() {
   final taken = <String>{
-    '关羽', '张飞', '赵云',
-    '典韦', '许褚', '司马懿',
-    '陆逊', '太史慈', '甘宁',
+    '关羽', '张飞', '赵云', '诸葛亮', '黄忠',
+    '典韦', '许褚', '司马懿', '夏侯惇', '张辽',
+    '陆逊', '太史慈', '甘宁', '孙策', '周瑜',
   };
   return kGenerals.map((g) => g.name).where((n) => !taken.contains(n)).toSet();
 }

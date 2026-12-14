@@ -466,9 +466,11 @@ class GameEngine {
       lord.shieldTurns--;
       return 0;
     }
+    final ownerName = state.cityOwner[cityName];
+    // 无主城不应缴过路费，兜底返回 0
+    if (ownerName == null) return 0;
     final toll = cityEffectiveToll(state, cityName);
     state.currentLord.money -= toll;
-    final ownerName = state.cityOwner[cityName]!;
     final owner = state.lords.firstWhere((l) => l.name == ownerName);
     owner.money += toll;
     return toll;
