@@ -506,10 +506,13 @@ class _ShopPageState extends State<ShopPage> {
                     ),
                     title: Text(kit.name, style: const TextStyle(fontWeight: FontWeight.bold)),
                     subtitle: Text(kit.desc),
-                    trailing: FilledButton(
-                      onPressed: () => _buyKit(kit),
-                      child: Text('${kit.price}两'),
-                    ),
+                    trailing: _ownsKit(kit.type)
+                        ? const Text('已购买',
+                            style: TextStyle(color: Colors.grey, fontSize: 13))
+                        : FilledButton(
+                            onPressed: () => _buyKit(kit),
+                            child: Text('${kit.price}两'),
+                          ),
                   ),
                 ),
             ],
@@ -518,6 +521,10 @@ class _ShopPageState extends State<ShopPage> {
         _doneButton(),
       ],
     );
+  }
+
+  bool _ownsKit(KitType type) {
+    return _lord.kits.any((k) => k.type == type);
   }
 
   void _buyKit(Kit kit) {

@@ -25,6 +25,7 @@ class _GamePageState extends State<GamePage> {
   bool _awaitingChoice = false; // 等待玩家占城/缴过路费选择
   String? _landedCity;
   bool _diceAnimating = false;
+  bool _turnEnding = false; // 防止回合结束被重复触发（快速连点）
 
   @override
   void initState() {
@@ -96,6 +97,7 @@ class _GamePageState extends State<GamePage> {
 
   /// 玩家选择占城：进入攻城战
   void _chooseOccupy() {
+    if (!_awaitingChoice || _landedCity == null) return; // 防连点重复触发
     final city = cityByName(_landedCity!)!;
     setState(() {
       _awaitingChoice = false;
@@ -216,6 +218,7 @@ class _GamePageState extends State<GamePage> {
         actions: [
           TextButton(
             onPressed: () {
+              if (_turnEnding) return;
               Navigator.pop(context);
               // 放弃攻城，直接结束回合
               _landedCity = null;
@@ -225,6 +228,7 @@ class _GamePageState extends State<GamePage> {
           ),
           FilledButton(
             onPressed: () {
+              if (_turnEnding) return;
               Navigator.pop(context);
               _startSiege(city); // 继续攻城（守军已减半）
             },
@@ -265,6 +269,7 @@ class _GamePageState extends State<GamePage> {
         actions: [
           TextButton(
             onPressed: () {
+              if (_turnEnding) return;
               Navigator.pop(context);
               _landedCity = null;
               _endPlayerTurn();
@@ -273,6 +278,7 @@ class _GamePageState extends State<GamePage> {
           ),
           FilledButton(
             onPressed: () {
+              if (_turnEnding) return;
               Navigator.pop(context);
               _pickStationGeneral(city);
             },
@@ -294,6 +300,7 @@ class _GamePageState extends State<GamePage> {
           for (final g in lord.generals)
             SimpleDialogOption(
               onPressed: () {
+                if (_turnEnding) return;
                 Navigator.pop(context);
                 _engine.stationGeneral(_state, g.name, city.name);
                 setState(() {
@@ -475,16 +482,20 @@ class _GamePageState extends State<GamePage> {
 
   /// 结束玩家回合，进入 AI 回合
   void _endPlayerTurn() {
+    if (_turnEnding) return; // 防止快速连点导致重复结束回合
+    _turnEnding = true;
     _engine.checkWin(_state);
     if (_state.isOver) {
       setState(() {
         _diceRolled = false;
       });
+      _turnEnding = false;
       return;
     }
     final settle = _engine.nextLord(_state);
     if (settle.isNotEmpty) _log = '$settle\n$_log';
     _runAiTurns();
+    _turnEnding = false;
   }
 
   /// 依次执行 AI 回合
